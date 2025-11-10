@@ -1,0 +1,93 @@
+# pipe/agent/state.py
+from __future__ import annotations
+from typing import Any, Dict, List, Optional, Sequence
+from typing_extensions import Annotated, TypedDict
+from langchain_core.messages import AnyMessage, HumanMessage, AIMessage
+from operator import add
+
+
+def _merge_chunks(existing: List[Dict[str, Any]] | None, new: List[Dict[str, Any]] | None) -> List[Dict[str, Any]]:
+    """Merge chunks, preferring new ones if provided."""
+    return new if new else (existing or [])
+
+
+def _merge_messages(existing: List[AnyMessage] | None, new: List[AnyMessage] | None) -> List[AnyMessage]:
+    """Append new messages to existing."""
+    if not new:
+        return existing or []
+    return (existing or []) + new
+
+
+def _merge_metadata(existing: Dict[str, Any] | None, new: Dict[str, Any] | None) -> Dict[str, Any]:
+    """Merge metadata dicts, new values override."""
+    merged = existing or {}
+    if new:
+        merged.update(new)
+    return merged
+
+
+class ClinicalState(TypedDict, total=False):
+    """
+    Estado compartilhado do pipeline de processamento clínico com HITL (Human-in-the-Loop).
+    Cada campo representa uma etapa específica do workflow.
+    """
+    
+    # ===== Entrada =====
+    clinical_text_raw: str
+    """Texto clínico original (não processado)"""
+    
+    clinical_text_original: str
+    """Backup do texto original antes de anonimização"""
+    
+    clinical_text: str
+    """Texto anonimizado pronto para processar"""
+    
+    file_path: Optional[str]
+    """Caminho do arquivo se entrada for via arquivo"""
+    
+    session_id: str
+    """ID da sessão para rastreamento"""
+    
+    
+    # ===== Mensagens (LangGraph tracking) =====
+    messages: Annotated[List[AnyMessage], _merge_messages]
+    """Histórico de mensagens (usuario/assistente) para HITL"""
+    
+    
+    # ===== Pipeline Stage: Segmentação =====
+    chunks: Annotated[List[Dict[str, Any]], _merge_chunks]
+    """
+    Lista de chunks segmentados com evolução através do pipeline.
+    Cada dict evolui com novos campos em cada estágio:
+    - id: int (identificador único)
+    - raw: str (texto original)
+    - anon: str (texto anonimizado) [após pre_process]
+    - normalized: str (texto expandido) [após annotate_and_normalize]
+    - concepts_text: str
+    - postcoord: str (expressão SNOMED pós-coordenada) [após snomed_processing]
+    - status: str (segmented|normalized|concepts|postcoord)
+    - error: Optional[str] (mensagem de erro se houver)
+    """
+    
+    normalized_chunks: List[str]
+    """Cache do texto normalizado de cada chunk (para referência rápida)"""
+    
+    
+    # ===== Metadata e Controle =====
+    ran_pipeline: bool
+    """Flag indicando se o pipeline completou com sucesso"""
+    
+    _route_prep: Optional[str]
+    """Indicador interno de roteamento (ex.: 'end' para sair antes do pipeline)"""
+    
+    processing_metadata: Annotated[Dict[str, Any], _merge_metadata]
+    """
+    Metadados de processamento (timestamps, IDs de rastreamento, etc):
+    - started_at: str (ISO timestamp)
+    - completed_at: str (ISO timestamp)
+    - node_timings: Dict[str, float] (tempo por nó)
+    - error_log: List[str] (log de erros acumulativos)
+    """
+    
+    anonimization_config: Dict[str, Any]
+    """Configuração usada para anonimização (preservar para auditoria)"""

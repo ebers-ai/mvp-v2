@@ -1,0 +1,46 @@
+
+{"text":"FA parox\u00edstica controlada com uso de betabloqueador.","entities":[[0,2,"SIGLA_MEDICA"]]}
+
+{"text":"HAS em acompanhamento ambulatorial.","entities":[[0,3,"SIGLA_MEDICA"]]}
+
+{"text":"IC congestiva descompensada em tratamento.","entities":[[0,2,"SIGLA_MEDICA"]]}
+
+{"text":"FE 70%.","entities":[[0,2,"EXAME_LAB"]]}
+
+{"text":"HCTZ 25mg em uso cont\u00ednuo.","entities":[[0,4,"MEDICAMENTO"]]}
+
+{"text":"HDA (21/08): Paciente com queixa de dor tor\u00e1cica.","entities":[[0,3,"SIGLA_MEDICA"]]}
+
+{"text":"ECG com invers\u00e3o de onda T em DII e AVF.","entities":[[0,3,"EXAME_LAB"]]}
+
+{"text":"AngioTC de abdome demonstrando perfura\u00e7\u00e3o.","entities":[[0,7,"EXAME_IMAGEM"]]}
+
+{"text":"Hb 12 >11.9>10,6>8,7>8>5,5","entities":[[0,2,"EXAME_LAB"]]}
+
+{"text":"TC de controle em 48h.","entities":[[0,2,"EXAME_IMAGEM"]]}
+
+{"text":"PPTZ iniciada 28/08 - atual.","entities":[[0,4,"MEDICAMENTO"]]}
+
+{"text":"FA parox\u00edstica pouco prov\u00e1vel no momento.","entities":[[0,2,"SIGLA_MEDICA"]]}
+
+{"text":"Hb recentes: 6,8 -> 7,5 (03/09).","entities":[[0,2,"EXAME_LAB"]]}
+
+{"text":"LRA p\u00f3s-renal ap\u00f3s tracionar nefrostomia.","entities":[[0,3,"SIGLA_MEDICA"]]}
+
+{"text":"ITU presumida com Proteus mirabilis.","entities":[[0,3,"SIGLA_MEDICA"]]}
+
+{"text":"UCA: Pseudomonas NDM, Serratia, Enterococus faecalis.","entities":[[0,3,"EXAME_LAB"]]}
+
+{"text":"HMC: Klebsiella pneumoniae ESBL.","entities":[[0,3,"EXAME_LAB"]]}
+
+{"text":"NTA por Vancomicina: HD de 12 a 17/06.","entities":[[0,3,"SIGLA_MEDICA"]]}
+
+{"text":"TC de abdome descartou abdome agudo.","entities":[[0,2,"EXAME_IMAGEM"]]}
+
+{"text":"MEROPENEM 25/08 - atual (hipoderm\u00f3clise).","entities":[[0,9,"MEDICAMENTO"]]}
+
+{"text":"Polimixina B 25/08 - 30/08.","entities":[[0,11,"MEDICAMENTO"]]}
+
+{"text":"SpO2 97% em AA.","entities":[[0,4,"EXAME_LAB"]]}
+
+{"text":"PAS 110-140 | FC 70-89 | Tm\u00e1x 38,2 (20:00).","entities":[[0,3,"EXAME_LAB"],[14,16,"EXAME_LAB"],[27,31,"EXAME_LAB"]]}
