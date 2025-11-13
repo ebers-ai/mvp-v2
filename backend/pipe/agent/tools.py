@@ -11,7 +11,7 @@ from functools import lru_cache
 import unicodedata
 import pdfplumber
 from langchain.tools import tool
-from langchain_community.chat_models import ChatOllama
+#from langchain_community.chat_models import ChatOllama
 from langchain_core.messages import HumanMessage
 from langchain_openai import OpenAIEmbeddings
 from langchain_experimental.text_splitter import SemanticChunker
@@ -23,32 +23,21 @@ from pipe.agent.ABBR_MAP import ABBR_MAP
 # ---------------------------
 # LLM backend
 # ---------------------------
-USE_OLLAMA = os.getenv("USE_OLLAMA_TOOL", "0") == "1"
-if USE_OLLAMA:
-    _llm = ChatOllama(
-        model=os.getenv("OLLAMA_MODEL", "llama3.2:3b"),
-        base_url=os.getenv("OLLAMA_HOST", "http://127.0.0.1:11434"),
-        temperature=0.0,
-        model_kwargs={
-            "num_gpu": 0,
-            "low_vram": True,
-            "num_ctx": 1024,
-            "num_batch": 8,
-        },
-    )
-else:
-    _llm = ChatOpenAI(
-        model=os.getenv("ANON_MODEL", os.getenv("MODEL", "gpt-5")),
-        temperature=0.0
-    )
+
+from dotenv import load_dotenv
+
+# Carrega as variáveis do arquivo .env
+load_dotenv()
+
+
+_llm = ChatOpenAI(model=os.getenv("ANON_MODEL", os.getenv("MODEL", "gpt-4o-mini")), temperature=0.0)
 
 # ============================================================
 # TOOL 1 — anon_chat_phi
 # ============================================================
 @tool("anon_chat_phi")
 def anon_chat_phi(text: str) -> dict:
-    """
-    Anonimize o texto clínico substituindo QUALQUER PHI por '█'.
+    """Anonimize o texto clínico substituindo QUALQUER PHI por '█'.
     Entrada: text (str)
     Saída: {"redacted_text": str}
     """
@@ -62,8 +51,14 @@ def anon_chat_phi(text: str) -> dict:
         "Devolva APENAS o texto anonimizado, sem explicações, sem marcações extras.\n\n"
         f"Texto:\n{repr(text)}"
     )
-    resp = _llm.invoke([HumanMessage(content=prompt)])
-    redacted = (getattr(resp, "content", "") or "").strip()
+
+    try:
+        resp = _llm.invoke([HumanMessage(content=prompt)])
+        redacted = (getattr(resp, "content", "") or "").strip()
+    except Exception as e:
+        print("⚠️ ERRO NA ANONIMIZAÇÃO:", e)
+        redacted = ""
+
     return {"redacted_text": redacted}
 
 # ============================================================

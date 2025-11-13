@@ -1,41 +1,46 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+# -----------------------------
+# Dependências / build
+# -----------------------------
+node_modules/
+.next/
+out/
+dist/
 
-# dependencies
-/node_modules
-/.pnp
-.pnp.js
-.yarn/install-state.gz
+# -----------------------------
+# Variáveis de ambiente
+# (NÃO ignore o .env.local.example)
+# -----------------------------
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
 
-# testing
-/coverage
-
-# next.js
-/.next/
-/out/
-
-# production
-/build
-
-# misc
-.DS_Store
-*.pem
-
-# debug
+# -----------------------------
+# Logs
+# -----------------------------
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+pnpm-debug.log*
+pnpm-lock.yaml
 
-# local env files
-.env*.local
-.env
+# -----------------------------
+# Ferramentas / coverage
+# -----------------------------
+coverage/
+.turbo/
+.vercel/
 
-# vercel
-.vercel
+# -----------------------------
+# Editor / sistema
+# -----------------------------
+.vscode/
+.idea/
+.DS_Store
 
-# typescript
+# -----------------------------
+# TypeScript
+# -----------------------------
 *.tsbuildinfo
-next-env.d.ts
-
-credentials.json
-.env
-.turbo

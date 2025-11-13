@@ -91,3 +91,34 @@ class ClinicalState(TypedDict, total=False):
     
     anonimization_config: Dict[str, Any]
     """Configuração usada para anonimização (preservar para auditoria)"""
+
+    hitl_stage: Optional[str]
+    """
+    Qual etapa HITL está ativa no momento.
+    Exemplos:
+      - "review_pre_process"
+      - "review_segment"
+      - "review_normalization"
+      - "review_concept"
+      - "review_snomed"
+      - None (quando não tem nada pendente)
+    """
+
+    hitl_ui_schema: Dict[str, Any]
+    """
+    Descreve o que a UI deve renderizar para essa etapa:
+    - tipo de componente (checkbox, textarea, tabela de conceitos, etc.)
+    - labels dos campos
+    - dados que devem ser exibidos (ex: chunks, conceitos, postcoord)
+    """
+
+    hitl_events: List[Dict[str, Any]]
+    """
+    Log estruturado de eventos HITL para métricas, por exemplo:
+    - stage: "review_pre_process"
+    - accepted: bool
+    - feedback: str
+    - created_at / completed_at
+    - duration_seconds
+    - user_id / reviewer_id
+    """

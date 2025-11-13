@@ -3,7 +3,7 @@ from __future__ import annotations
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import StreamingResponse
 
-from app.agent.graph import agent, normalize_session_id
+from pipe.agent.graph import agent, normalize_session_id
 from langchain_core.messages import HumanMessage, AIMessage  # <-- IMPORTANTE
 
 app = FastAPI(title="Clinical Chat (LangGraph puro)")

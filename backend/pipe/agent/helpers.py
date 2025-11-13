@@ -7,8 +7,30 @@ import os
 from pathlib import Path
 
 MODEL_NAME = os.getenv("MODEL", "gpt-4o-mini")
-OUTPUT_DIR = Path("data/test/output")
+OUTPUT_DIR = Path("data/tests/output")
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
+
+from typing import Dict, Any
+from datetime import datetime  # opcional, só se quiser timestamp ISO
+
+def append_hitl_event(state: Dict[str, Any], event: Dict[str, Any]) -> None:
+    """
+    Adiciona um evento HITL estruturado em state['hitl_events'].
+
+    - Garante que sempre seja uma lista.
+    - Preenche timestamp e session_id se não vierem no event.
+    """
+    events = state.get("hitl_events")
+    if not isinstance(events, list):
+        events = []
+
+    # Campos padrão úteis para métricas / auditoria
+    event.setdefault("timestamp", datetime.utcnow().isoformat())
+    event.setdefault("session_id", state.get("session_id"))
+
+    events.append(event)
+    state["hitl_events"] = events
 
 # ==== Tipos do Agent Inbox ====
 class HumanInterruptConfig(TypedDict, total=False):
