@@ -16,7 +16,7 @@ import os
 from typing import List, Dict, Any
 from contextlib import asynccontextmanager
 
-from fastapi import FastAPI, HTTPException, Request
+from fastapi import FastAPI, HTTPException, Request, Header, Query
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse
 
@@ -191,6 +191,80 @@ async def stream(session_id: str, input: str):
 async def health():
     return {"status": "ok"}
 
+
+
+@pipe.get("/threads")
+async def list_threads(
+    request: Request,
+    x_user_id: str | None = Header(default=None, alias="X-User-ID"),
+    limit: int = Query(default=50),
+    summary: bool = Query(default=True),
+):
+    """
+    Stub para compatibilidade com o frontend.
+    Como estamos usando MemorySaver (sem Postgres),
+    vamos só devolver uma lista vazia de threads.
+    """
+    return {"threads": []}
+
+
+@pipe.get("/threads/{thread_id}")
+async def get_thread(
+    request: Request,
+    thread_id: str,
+    x_user_id: str | None = Header(default=None, alias="X-User-ID"),
+):
+    """
+    Stub: ainda não buscamos state por thread_id.
+    Por enquanto, devolvemos 404 amigável.
+    """
+    raise HTTPException(status_code=404, detail="Thread não encontrada (MemorySaver sem persistência).")
+
+@pipe.post("/hitl")
+async def hitl(req: Request):
+    """
+    Endpoint para receber ações de revisão humana (HITL) do frontend.
+
+    Espera um JSON:
+    {
+        "session_id": "frontend-demo",
+        "stage": "review_pre_process",
+        "action": "preprocess_revisar",
+        "args": { ... }  # anon_ok, anon_feedback, anonymized_text, etc.
+    }
+
+    Por enquanto, ele só loga e devolve um estado simplificado.
+    Depois podemos plugar isso de fato no wait_human/make_manual_interrupt.
+    """
+    body = await req.json()
+    session_id = body.get("session_id") or "web:anon"
+    stage = body.get("stage")
+    action = body.get("action")
+    args = body.get("args") or {}
+
+    dbg("[HITL] recebido:", {"session_id": session_id, "stage": stage, "action": action, "args": args})
+
+    # 🔹 Aqui, em uma versão mais avançada:
+    # - você poderia carregar o ClinicalState dessa sessão
+    # - injetar essa ação como resposta do `wait_human`
+    # - rodar o próximo trecho do grafo com `agent.ainvoke(...)`
+    #
+    # Por enquanto, vamos só devolver um "estado" simplificado
+    # para o frontend atualizar a UI.
+
+    backend_state: Dict[str, Any] = {
+        "session_id": session_id,
+        "hitl_stage": None,          # significa: nenhuma revisão ativa neste momento
+        "hitl_ui_schema": None,      # painel some
+        "ran_pipeline": True,
+        "last_hitl": {
+            "stage": stage,
+            "action": action,
+            "args": args,
+        },
+    }
+
+    return backend_state
 
 if __name__ == "__main__":
     import uvicorn

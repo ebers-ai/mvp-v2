@@ -3,7 +3,7 @@ from typing import Optional
 
 from pipe.agent.state import ClinicalState
 from langgraph.graph import StateGraph, END
-from langgraph.checkpoint.memory import MemorySaver
+from langgraph.checkpoint.memory import MemorySaver  # pode até deixar pra uso futuro
 
 from pipe.agent.workflow import (
     pre_process, review_pre_process_node,
@@ -14,7 +14,7 @@ from pipe.agent.workflow import (
 )
 
 
-def build_pipeline(checkpointer: Optional[object] = None):
+def build_pipeline():
     G = StateGraph(ClinicalState)
 
     # início
@@ -44,17 +44,15 @@ def build_pipeline(checkpointer: Optional[object] = None):
     G.add_edge("snomed_processing", "review_snomed")
     G.add_edge("review_snomed", END)
 
-    # 🔹 se vier checkpointer, usa; senão, compila “normal”
-    if checkpointer is not None:
-        return G.compile(checkpointer=checkpointer)
+    # ❗ sem checkpointer aqui
     return G.compile()
 
 
-# 🔹 Checkpointer em memória (perde tudo se reiniciar, mas serve pro CopilotKit)
+# você ainda pode manter isso se quiser usar em outro contexto manualmente
 memory = MemorySaver()
 
-# 🔹 Este é o grafo que o CopilotKit vai usar
-agent = build_pipeline(checkpointer=memory)
+# grafo que o FastAPI, CopilotKit e LangGraph API vão usar
+agent = build_pipeline()
 
 
 def normalize_session_id(s: str | None) -> str:

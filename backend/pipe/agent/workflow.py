@@ -42,6 +42,10 @@ llm = ChatOpenAI(model=MODEL_NAME, temperature=0)
 # ===== Nodos Clínicos com HITL =====
 
 # --- PreProcess: anonimiza e grava em clinical_text ---
+from langchain_core.messages import AIMessage
+# já tem os helpers importados:
+# from .helpers import _get_last_human_text, _get_last_ai_text, _replace_last_ai_text, _append_human, ...
+
 @traceable(name="PreProcess")
 def pre_process(state: ClinicalState) -> ClinicalState:
     # 1) Primeiro tenta usar clinical_text_raw (caso venha de /chat ou teste direto)
@@ -53,7 +57,6 @@ def pre_process(state: ClinicalState) -> ClinicalState:
         last_human = _get_last_human_text(msgs)
         raw = (last_human or "").strip()
         if raw:
-            # já salva pra etapas seguintes enxergarem
             state["clinical_text_raw"] = raw
 
     # 3) Se mesmo assim não tiver nada, aí sim reclama
@@ -63,12 +66,11 @@ def pre_process(state: ClinicalState) -> ClinicalState:
                 content="Não encontrei texto clínico. Envie um texto com estrutura médica (por exemplo, evolução, HDA, exame físico, impressão e conduta)."
             )
         ]
-        # garante que os campos clínicos fiquem "limpos"
         state["clinical_text_original"] = None
         state["clinical_text"] = None
         return state
 
-    # 4) Agora toca a anonimização normalmente
+    # 4) Anonimização
     try:
         res = anon_chat_phi.invoke({"text": raw}) or {}
         anon = (
@@ -86,9 +88,24 @@ def pre_process(state: ClinicalState) -> ClinicalState:
         state["clinical_text"] = None
         return state
 
+    # 5) Atualiza campos clínicos
     state["clinical_text_original"] = raw
     state["clinical_text"] = anon
 
+    # 6) ***AQUI É A MÁGICA DO BALÃO***
+    preview = f"Texto clínico anonimizado:\n\n{anon}"
+
+    msgs = state.get("messages") or []
+
+    # Se quiser sempre criar um novo balão:
+    msgs.append(AIMessage(content=preview))
+
+    # (se depois quiser algo mais sofisticado, dá pra usar _replace_last_ai_text
+    #  para substituir a última resposta genérica do nó de chat pela versão anonimizada)
+
+    state["messages"] = msgs
+
+    # 7) Salva partial state
     save_partial_state(state, "pre_process")
     return state
 
