@@ -35,62 +35,71 @@ _llm = ChatOpenAI(model=os.getenv("ANON_MODEL", os.getenv("MODEL", "gpt-4o-mini"
 # ============================================================
 # TOOL 1 — anon_chat_phi
 # ============================================================
+
 @tool("anon_chat_phi")
 def anon_chat_phi(text: str) -> dict:
-    """Anonimize o texto clínico substituindo QUALQUER PHI por '█'.
-    Entrada: text (str)
-    Saída: {"redacted_text": str}
+    """
+    Anonimize o texto clínico substituindo QUALQUER PHI por <PHI_0001>, <PHI_0002>, ...
+    NÃO anonimiza datas. Retorna também um mapa phi_map para futura desanonimização.
+
+    Saída:
+      {
+        "redacted_text": str,
+        "phi_map": dict[str, str]
+      }
     """
     if not isinstance(text, str) or not text.strip():
-        return {"redacted_text": ""}
+        return {"redacted_text": "", "phi_map": {}}
 
-    prompt = (
-        "Anonimize o texto a seguir substituindo QUALQUER dado pessoal identificável "
-        "(nome, documento, telefone, e-mail, endereço, datas específicas, hospitais, "
-        "clínicas, profissionais, etc.) por caracteres '█'.\n\n"
-        "Devolva APENAS o texto anonimizado, sem explicações, sem marcações extras.\n\n"
-        f"Texto:\n{repr(text)}"
-    )
+    prompt = f"""
+Você é um sistema de ANONIMIZAÇÃO de texto clínico.
+
+TAREFA:
+- Substitua QUALQUER dado pessoal identificável (nome completo ou parcial de paciente,
+  nomes de familiares, nomes de profissionais, telefones, e-mails, números de documento,
+  números de prontuário, endereços, nomes de hospitais/clínicas/serviços, etc.)
+  por placeholders no formato <PHI_0001>, <PHI_0002>, ... (numeração sequencial).
+
+- NÃO ANONIMIZAR DATAS. Exemplo:
+  - "10/05/2024"
+  - "03-01-21"
+  - "março de 2020"
+  - "há 3 dias"
+  Essas datas devem ser mantidas como estão.
+
+- Preserve quebras de linha, pontuação e o restante do texto o mais intacto possível.
+
+FORMATO DA RESPOSTA:
+Responda APENAS um JSON válido, no formato:
+
+{{
+  "redacted_text": "texto com <PHI_0001> etc.",
+  "phi_map": {{
+     "PHI_0001": "texto original 1",
+     "PHI_0002": "texto original 2"
+  }}
+}}
+
+NÃO acrescente comentários, explicações ou texto fora do JSON.
+
+TEXTO DE ENTRADA:
+{text}
+"""
 
     try:
         resp = _llm.invoke([HumanMessage(content=prompt)])
-        redacted = (getattr(resp, "content", "") or "").strip()
+        raw = (resp.content or "").strip()
+        data = json.loads(raw)
+        redacted = (data.get("redacted_text") or "").strip()
+        phi_map = data.get("phi_map") or {}
+        # sanity check
+        if not isinstance(phi_map, dict):
+            phi_map = {}
     except Exception as e:
         print("⚠️ ERRO NA ANONIMIZAÇÃO:", e)
-        redacted = ""
+        redacted, phi_map = "", {}
 
-    return {"redacted_text": redacted}
-
-# ============================================================
-# TOOL 2 — render_side_by_side
-# ============================================================
-@tool("render_side_by_side")
-def render_side_by_side(original: str, anon: str, width: int = 60) -> str:
-    """
-    Gera visualização lado-a-lado do texto original e anonimizado.
-    Retorna string formatada pronta para exibir no chat.
-    """
-    if not original or not anon:
-        return ""
-
-    o_lines = original.splitlines() if original else [""]
-    a_lines = anon.splitlines() if anon else [""]
-    fmt = lambda s: (s[:width]).ljust(width)
-
-    rows = []
-    max_lines = max(len(o_lines), len(a_lines))
-    for i in range(max_lines):
-        ro = fmt(o_lines[i]) if i < len(o_lines) else " " * width
-        ra = fmt(a_lines[i]) if i < len(a_lines) else " " * width
-        rows.append(f"│ {ro} │ {ra} │")
-
-    head = f"""┌{'─'*width}┬{'─'*width}┐
-│ {'ORIGINAL':<{width}}│ {'ANONIMIZADO':<{width}}│
-├{'─'*width}┼{'─'*width}┤
-"""
-    tail = f"""└{'─'*width}┴{'─'*width}┘"""
-    ask = "\n\n❓ Quer estruturar o texto clínico agora? (Responda 'Sim' ou 'Não')"
-    return head + "\n".join(rows) + "\n" + tail + ask
+    return {"redacted_text": redacted, "phi_map": phi_map}
 
 # ============================================================
 # TOOL 3 — clean_text
