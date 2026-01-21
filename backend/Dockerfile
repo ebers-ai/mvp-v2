@@ -6,7 +6,6 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 
 WORKDIR /app
 
-# System deps mínimas (sem FAISS)
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
         build-essential \
@@ -14,12 +13,12 @@ RUN apt-get update \
 
 COPY requirements.txt /app/requirements.txt
 
-# Install Python deps (sem extra-index)
 RUN pip install --no-cache-dir --upgrade pip \
-    && pip install --no-cache-dir -r /app/requirements.txt
+    && pip install --no-cache-dir -r /app/requirements.txt \
+    && python -m pip install --no-cache-dir uvicorn
 
 COPY . /app
 
 EXPOSE 8000
 
-CMD ["uvicorn", "server:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["python", "-m", "uvicorn", "server:app", "--host", "0.0.0.0", "--port", "8000"]
