@@ -25,7 +25,7 @@ from pipe.agent.graph import agent, normalize_session_id
 
 # CopilotKit + LangGraphAgent
 #from copilotkit import CopilotKitSDK, LangGraphAgent
-from copilotkit.integrations.fastapi import add_fastapi_endpoint
+#from copilotkit.integrations.fastapi import add_fastapi_endpoint
 
 # ----------------- Configuração básica -----------------
 ALLOW_ORIGINS = os.getenv("ALLOW_ORIGINS", "*")
