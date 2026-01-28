@@ -24,7 +24,7 @@ from langchain_core.messages import HumanMessage, AIMessage
 from pipe.agent.graph import agent, normalize_session_id
 
 # CopilotKit + LangGraphAgent
-from copilotkit import CopilotKitSDK, LangGraphAgent
+#from copilotkit import CopilotKitSDK, LangGraphAgent
 from copilotkit.integrations.fastapi import add_fastapi_endpoint
 
 # ----------------- Configuração básica -----------------
