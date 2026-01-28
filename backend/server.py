@@ -96,6 +96,8 @@ pipe = FastAPI(
     title="Clinical Chat (LangGraph + CopilotKit)",
     lifespan=lifespan,
 )
+# Uvicorn default expects `app` in module; keep alias for compatibility.
+app = pipe
 
 origins = (
     [o.strip() for o in ALLOW_ORIGINS.split(",") if o.strip()]
@@ -270,4 +272,4 @@ if __name__ == "__main__":
     import uvicorn
 
     port = int(os.getenv("PORT", "8000"))
-    uvicorn.run("server:pipe", host="0.0.0.0", port=port, reload=True)
+    uvicorn.run("server:app", host="0.0.0.0", port=port, reload=True)
