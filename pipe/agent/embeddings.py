@@ -29,6 +29,7 @@ def _embed_query(text: str) -> np.ndarray:
 def search_snomed_embeddings(
     embeddings: np.ndarray,
     k: int = 10,
+    distance_threshold: float | None = None,
 ):
     if embeddings.ndim == 2:
         embeddings = embeddings[0]
@@ -36,15 +37,27 @@ def search_snomed_embeddings(
     conn = psycopg2.connect(DATABASE_URL)
     cur = conn.cursor()
 
-    cur.execute(
-        """
-        SELECT concept_id
-        FROM snomed_vectors
-        ORDER BY embedding <=> %s
-        LIMIT %s
-        """,
-        (embeddings.tolist(), k),
-    )
+    if distance_threshold is None:
+        cur.execute(
+            """
+            SELECT concept_id
+            FROM snomed_vectors
+            ORDER BY embedding <=> %s
+            LIMIT %s
+            """,
+            (embeddings.tolist(), k),
+        )
+    else:
+        cur.execute(
+            """
+            SELECT concept_id
+            FROM snomed_vectors
+            WHERE (embedding <=> %s) <= %s
+            ORDER BY embedding <=> %s
+            LIMIT %s
+            """,
+            (embeddings.tolist(), distance_threshold, embeddings.tolist(), k),
+        )
 
     rows = cur.fetchall()
 
@@ -62,20 +75,30 @@ def search_snomed_embeddings(
 def search_snomed_text(
     query: str,
     k: int = 10,
+    distance_threshold: float | None = None,
 ):
     emb = _embed_query(query)
-    return search_snomed_embeddings(embeddings=emb, k=k)
+    return search_snomed_embeddings(
+        embeddings=emb,
+        k=k,
+        distance_threshold=distance_threshold,
+    )
 
 
 def search_snomed(
     query: str | np.ndarray,
     k: int = 10,
+    distance_threshold: float | None = None,
 ):
     if isinstance(query, str):
-        return search_snomed_text(query, k=k)
+        return search_snomed_text(query, k=k, distance_threshold=distance_threshold)
 
     if isinstance(query, np.ndarray):
-        return search_snomed_embeddings(query, k=k)
+        return search_snomed_embeddings(
+            query,
+            k=k,
+            distance_threshold=distance_threshold,
+        )
 
     raise TypeError(
         f"search_snomed esperava str ou np.ndarray, recebeu {type(query)}"
