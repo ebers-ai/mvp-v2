@@ -62,15 +62,29 @@ class ClinicalState(TypedDict, total=False):
     - id: int (identificador único)
     - raw: str (texto original)
     - anon: str (texto anonimizado) [após pre_process]
+    - clinical_category: str (categoria clínica inferida) [após extract_corpus]
     - normalized: str (texto expandido) [após annotate_and_normalize]
     - concepts_text: str
+    - fhir_type: str (tipo de recurso FHIR) [após clinical_structuring]
+    - fhir_structured: Dict[str, Any] (metadados de estrutura clínica/FHIR)
     - postcoord: str (expressão SNOMED pós-coordenada) [após snomed_processing]
-    - status: str (segmented|normalized|concepts|postcoord)
+    - primary_snomed: Dict[str, str] (coding SNOMED principal)
+    - fhir_resource: Dict[str, Any] (recurso FHIR pronto) [após fhir_envelope_builder]
+    - status: str (segmented|classified|normalized|concepts|structured|postcoord|fhir_ready)
     - error: Optional[str] (mensagem de erro se houver)
     """
     
     normalized_chunks: List[str]
     """Cache do texto normalizado de cada chunk (para referência rápida)"""
+
+    chunk_categories: List[str]
+    """Categorias clínicas inferidas em extract_corpus"""
+
+    fhir_resources: List[Dict[str, Any]]
+    """Recursos FHIR produzidos por chunk"""
+
+    fhir_bundle: Dict[str, Any]
+    """Bundle FHIR final com resources em formato interoperável"""
     
     
     # ===== Metadata e Controle =====
