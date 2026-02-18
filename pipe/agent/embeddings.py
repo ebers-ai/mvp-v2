@@ -26,6 +26,17 @@ def _embed_query(text: str) -> np.ndarray:
     return vec  # shape (1, 384)
 
 
+def _to_pgvector_literal(embeddings: np.ndarray) -> str:
+    """
+    Converte um vetor numpy para o literal esperado pelo pgvector:
+    '[0.1,0.2,...]'.
+    """
+    if embeddings.ndim == 2:
+        embeddings = embeddings[0]
+    vals = embeddings.astype(np.float32).tolist()
+    return "[" + ",".join(f"{float(v):.8f}" for v in vals) + "]"
+
+
 def search_snomed_embeddings(
     embeddings: np.ndarray,
     k: int = 10,
@@ -33,6 +44,9 @@ def search_snomed_embeddings(
 ):
     if embeddings.ndim == 2:
         embeddings = embeddings[0]
+    
+    # Esta string virá formatada como '[v1, v2, ...]'
+    vector_literal = _to_pgvector_literal(embeddings)
 
     conn = psycopg2.connect(DATABASE_URL)
     cur = conn.cursor()
@@ -42,21 +56,23 @@ def search_snomed_embeddings(
             """
             SELECT concept_id
             FROM snomed_vectors
-            ORDER BY embedding <=> %s
+            -- ADICIONADO ::vector AQUI
+            ORDER BY embedding <=> %s::vector
             LIMIT %s
             """,
-            (embeddings.tolist(), k),
+            (vector_literal, k),
         )
     else:
         cur.execute(
             """
             SELECT concept_id
             FROM snomed_vectors
-            WHERE (embedding <=> %s) <= %s
-            ORDER BY embedding <=> %s
+            -- ADICIONADO ::vector NOS TRÊS LOCAIS ABAIXO
+            WHERE (embedding <=> %s::vector) <= %s
+            ORDER BY embedding <=> %s::vector
             LIMIT %s
             """,
-            (embeddings.tolist(), distance_threshold, embeddings.tolist(), k),
+            (vector_literal, distance_threshold, vector_literal, k),
         )
 
     rows = cur.fetchall()

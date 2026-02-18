@@ -2,7 +2,7 @@ from __future__ import annotations
 from dotenv import load_dotenv 
 load_dotenv() 
 import os
-from typing import Dict, Any
+from typing import Dict, Any, Optional
 from langchain_openai import ChatOpenAI
 from langchain_core.messages import HumanMessage, AIMessage, SystemMessage, AnyMessage
 from langsmith import traceable
@@ -38,6 +38,60 @@ from .tools import (
 # ← DEPOIS define variáveis
 MODEL_NAME = os.getenv("MODEL", "gpt-4o-mini")
 llm = ChatOpenAI(model=MODEL_NAME, temperature=0)
+
+FHIR_CATEGORY_TO_RESOURCE = {
+    "diagnosis": "Condition",
+    "symptom": "Condition",
+    "procedure": "Procedure",
+    "medication": "MedicationStatement",
+    "exam_result": "Observation",
+    "exam": "Observation",
+    "organism": "Observation",
+    "family_history": "FamilyMemberHistory",
+    "plan": "CarePlan",
+    "demographic": "Patient",
+    "non_clinical": "Basic",
+}
+
+
+def _infer_clinical_category(text: str) -> str:
+    t = (text or "").lower()
+    if not t:
+        return "non_clinical"
+
+    keyword_map = {
+        "diagnosis": ["diagnos", "carcinoma", "cancer", "neoplas", "cid", "impress", "hipotese"],
+        "symptom": ["dor", "febre", "tosse", "dispneia", "nausea", "vomito", "queixa", "sintoma"],
+        "procedure": ["cirurg", "proced", "biops", "cateter", "intub", "drenagem"],
+        "medication": ["mg", "comprim", "medica", "droga", "prescri", "dose", "tomar", "iv"],
+        "exam_result": ["exame", "resultado", "laudo", "achado", "hemograma", "creatinina", "tc", "rm"],
+        "family_history": ["historia familiar", "mae", "pai", "irmao", "hereditar"],
+        "plan": ["conduta", "plano", "retorno", "acompanhar", "encaminhar"],
+        "demographic": ["idade", "sexo", "masculino", "feminino", "nasc"],
+    }
+    for category, keywords in keyword_map.items():
+        if any(k in t for k in keywords):
+            return category
+    return "non_clinical"
+
+
+def _first_non_empty_line(text: str) -> str:
+    for line in (text or "").splitlines():
+        if line.strip():
+            return line.strip()
+    return ""
+
+
+def _default_fhir_status(resource_type: str) -> Optional[str]:
+    if resource_type in {"Condition", "MedicationStatement"}:
+        return "active"
+    if resource_type in {"Procedure", "FamilyMemberHistory"}:
+        return "completed"
+    if resource_type == "Observation":
+        return "final"
+    if resource_type == "CarePlan":
+        return "active"
+    return None
 
 # ===== Nodos Clínicos com HITL =====
 
@@ -279,6 +333,30 @@ def review_segment_node(state: ClinicalState) -> ClinicalState:
 
 
 # ---
+@traceable(name="Extract Corpus Node")
+def extract_corpus(state: dict) -> dict:
+    chunks = state.get("chunks", []) or []
+    out = []
+    for chunk in chunks:
+        src = chunk.get("anon") or chunk.get("raw") or ""
+        category = _infer_clinical_category(src)
+        out.append(
+            {
+                **chunk,
+                "clinical_category": category,
+                "is_clinical": category != "non_clinical",
+                "status": "classified",
+            }
+        )
+
+    state["chunks"] = out
+    state["chunk_categories"] = [c.get("clinical_category") for c in out]
+    save_partial_state(state, "extract_corpus")
+    return state
+
+
+# --- import NORMALIZE_PROMPT from prompt
+
 @traceable(name="Annotate and Normalize Node")
 def annotate_and_normalize(state: dict) -> dict:
     chunks = state.get("chunks", []) or []
@@ -453,6 +531,42 @@ def review_concept_node(state: ClinicalState) -> ClinicalState:
     return state
 
 # ---
+@traceable(name="Clinical Structuring Node")
+def clinical_structuring(state: dict) -> dict:
+    chunks = state.get("chunks", []) or []
+    out = []
+    for chunk in chunks:
+        category = (chunk.get("clinical_category") or "").strip() or _infer_clinical_category(
+            chunk.get("normalized") or chunk.get("anon") or chunk.get("raw") or ""
+        )
+        fhir_type = FHIR_CATEGORY_TO_RESOURCE.get(category, "Basic")
+        concepts_text = (chunk.get("concepts_text") or "").strip()
+        code_text = _first_non_empty_line(concepts_text) or (
+            chunk.get("normalized") or chunk.get("anon") or chunk.get("raw") or "clinical statement"
+        )
+        clinical_status = _default_fhir_status(fhir_type)
+        fhir_structured = {
+            "fhir_type": fhir_type,
+            "code_text": code_text,
+            "clinical_status": clinical_status,
+            "clinical_category": category,
+        }
+        out.append(
+            {
+                **chunk,
+                "clinical_category": category,
+                "fhir_type": fhir_type,
+                "fhir_structured": fhir_structured,
+                "status": "structured",
+            }
+        )
+
+    state["chunks"] = out
+    save_partial_state(state, "clinical_structuring")
+    return state
+
+
+# ---
 @traceable(name="Snomed Processing Node")
 def snomed_processing(state: dict) -> dict:
     print("[INFO] Iniciando etapa de pós-coordenação SNOMED...")
@@ -463,6 +577,8 @@ def snomed_processing(state: dict) -> dict:
     out = []
     for chunk in chunks:
         concepts_text = (chunk.get("concepts_text") or "").replace("\r", "").strip()
+        snomed_candidates = []
+        primary_snomed = None
 
         if concepts_text:
             lines = [ln.strip() for ln in concepts_text.split("\n") if ln.strip()]
@@ -476,6 +592,14 @@ def snomed_processing(state: dict) -> dict:
                 # Pós-coordenação simples por linha (apenas conceito principal)
                 if best:
                     post_blocks.append(f"{best.get('conceptId','???')} |{best.get('term','N/A')}|")
+                    coding = {
+                        "system": "http://snomed.info/sct",
+                        "code": best.get("conceptId", ""),
+                        "display": best.get("term", ""),
+                    }
+                    snomed_candidates.append(coding)
+                    if primary_snomed is None:
+                        primary_snomed = coding
                 else:
                     # fallback: mantém o termo textual caso não encontre
                     post_blocks.append(ln)
@@ -483,16 +607,99 @@ def snomed_processing(state: dict) -> dict:
             out.append({
                 **chunk,
                 "postcoord": " \n ".join(post_blocks),
+                "snomed_candidates": snomed_candidates,
+                "primary_snomed": primary_snomed,
                 "status": "postcoord",
             })
             continue
 
         # Se não houver concepts_text, não faz busca: postcoord vazio
-        out.append({**chunk, "postcoord": "", "status": "postcoord"})
+        out.append(
+            {
+                **chunk,
+                "postcoord": "",
+                "snomed_candidates": [],
+                "primary_snomed": None,
+                "status": "postcoord",
+            }
+        )
 
     state["chunks"] = out
     state["ran_pipeline"] = True
     save_partial_state(state, "snomed_processing")
+    return state
+
+
+# ---
+@traceable(name="FHIR Envelope Builder Node")
+def fhir_envelope_builder(state: dict) -> dict:
+    chunks = state.get("chunks", []) or []
+    patient_ref = state.get("subject_ref") or "Patient/123"
+    encounter_ref = state.get("encounter_ref") or "Encounter/enc-1"
+
+    resources = []
+    out = []
+
+    for chunk in chunks:
+        fhir_structured = chunk.get("fhir_structured") or {}
+        resource_type = fhir_structured.get("fhir_type") or chunk.get("fhir_type") or "Basic"
+        code_text = (
+            fhir_structured.get("code_text")
+            or _first_non_empty_line(chunk.get("concepts_text") or "")
+            or chunk.get("normalized")
+            or chunk.get("anon")
+            or chunk.get("raw")
+            or "clinical statement"
+        )
+        status = fhir_structured.get("clinical_status") or _default_fhir_status(resource_type)
+        coding = chunk.get("primary_snomed")
+
+        code_obj = {"text": code_text}
+        if coding and coding.get("code"):
+            code_obj["coding"] = [coding]
+
+        resource_id = f"{resource_type.lower()}-{chunk.get('id', len(resources))}"
+        resource = {
+            "resourceType": resource_type,
+            "id": resource_id,
+            "code": code_obj,
+        }
+
+        if resource_type == "FamilyMemberHistory":
+            resource["patient"] = {"reference": patient_ref}
+        elif resource_type == "Patient":
+            resource["id"] = patient_ref.split("/")[-1]
+        else:
+            resource["subject"] = {"reference": patient_ref}
+
+        if resource_type not in {"Patient"}:
+            resource["encounter"] = {"reference": encounter_ref}
+
+        if status:
+            resource["status"] = status
+        if resource_type == "Condition" and status:
+            resource["clinicalStatus"] = {
+                "coding": [
+                    {
+                        "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+                        "code": status,
+                    }
+                ]
+            }
+        if resource_type == "Observation":
+            resource["valueString"] = chunk.get("normalized") or code_text
+
+        resources.append(resource)
+        out.append({**chunk, "fhir_resource": resource, "status": "fhir_ready"})
+
+    state["chunks"] = out
+    state["fhir_resources"] = resources
+    state["fhir_bundle"] = {
+        "resourceType": "Bundle",
+        "type": "collection",
+        "entry": [{"resource": r} for r in resources],
+    }
+    save_partial_state(state, "fhir_envelope_builder")
     return state
 
 
