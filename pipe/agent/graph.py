@@ -6,11 +6,12 @@ from langgraph.graph import StateGraph, END
 from langgraph.checkpoint.memory import MemorySaver  # pode até deixar pra uso futuro
 
 from pipe.agent.workflow import (
-    pre_process, review_pre_process_node,
-    ingest_and_segment, review_segment_node, extract_corpus,
-    annotate_and_normalize, review_normalization_node,
-    concept_clinical_node, review_concept_node, clinical_structuring,
-    snomed_processing, review_snomed_node, fhir_envelope_builder,
+    preprocess,
+    anonymize,
+    segment, categorize,
+    normalize,
+    concepts, structure,
+    snomed, fhir,
 )
 
 
@@ -18,37 +19,29 @@ def build_pipeline():
     G = StateGraph(ClinicalState)
 
     # início
-    G.add_node("pre_process", pre_process)
-    G.add_node("review_pre_process", review_pre_process_node)
+    G.add_node("preprocess", preprocess)
+    G.add_node("anonymize", anonymize)
 
     # resto da linha
-    G.add_node("ingest_and_segment", ingest_and_segment)
-    G.add_node("review_segment", review_segment_node)
-    G.add_node("extract_corpus", extract_corpus)
-    G.add_node("annotate_and_normalize", annotate_and_normalize)
-    G.add_node("review_normalization", review_normalization_node)
-    G.add_node("concept_clinical", concept_clinical_node)
-    G.add_node("review_concept", review_concept_node)
-    G.add_node("clinical_structuring", clinical_structuring)
-    G.add_node("snomed_processing", snomed_processing)
-    G.add_node("review_snomed", review_snomed_node)
-    G.add_node("fhir_envelope_builder", fhir_envelope_builder)
+    G.add_node("segment", segment)
+    G.add_node("categorize", categorize)
+    G.add_node("normalize", normalize)
+    G.add_node("concepts", concepts)
+    G.add_node("structure", structure)
+    G.add_node("snomed", snomed)
+    G.add_node("fhir", fhir)
 
     # edges lineares
-    G.set_entry_point("pre_process")
-    G.add_edge("pre_process", "review_pre_process")
-    G.add_edge("review_pre_process", "ingest_and_segment")
-    G.add_edge("ingest_and_segment", "review_segment")
-    G.add_edge("review_segment", "extract_corpus")
-    G.add_edge("extract_corpus", "annotate_and_normalize")
-    G.add_edge("annotate_and_normalize", "review_normalization")
-    G.add_edge("review_normalization", "concept_clinical")
-    G.add_edge("concept_clinical", "review_concept")
-    G.add_edge("review_concept", "clinical_structuring")
-    G.add_edge("clinical_structuring", "snomed_processing")
-    G.add_edge("snomed_processing", "review_snomed")
-    G.add_edge("review_snomed", "fhir_envelope_builder")
-    G.add_edge("fhir_envelope_builder", END)
+    G.set_entry_point("preprocess")
+    G.add_edge("preprocess", "anonymize")
+    G.add_edge("anonymize", "segment")
+    G.add_edge("segment", "categorize")
+    G.add_edge("categorize", "normalize")
+    G.add_edge("normalize", "concepts")
+    G.add_edge("concepts", "structure")
+    G.add_edge("structure", "snomed")
+    G.add_edge("snomed", "fhir")
+    G.add_edge("fhir", END)
 
     # ❗ sem checkpointer aqui
     return G.compile()

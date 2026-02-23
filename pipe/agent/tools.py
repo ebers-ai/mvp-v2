@@ -6,34 +6,121 @@ from __future__ import annotations
 import os
 import re
 import json
+from itertools import groupby
 from pathlib import Path
 from functools import lru_cache
-import unicodedata
+from typing import Optional
+
 import pdfplumber
 from langchain.tools import tool
-#from langchain_community.chat_models import ChatOllama
-from langchain_core.messages import HumanMessage
+from langchain_core.messages import HumanMessage, SystemMessage
 from langchain_openai import OpenAIEmbeddings
 from langchain_experimental.text_splitter import SemanticChunker
 from langchain_openai import ChatOpenAI
-import spacy
 
-from pipe.agent.ABBR_MAP import ABBR_MAP
-
-# ---------------------------
-# LLM backend
-# ---------------------------
+from pipe.agent.prompts import (
+    ANON_CHAT_PHI_PROMPT_TEMPLATE,
+    INTL_CLINICAL_TERMS_PROMPT_TEMPLATE,
+    SEGMENTAR_EM_BLOCOS_IA_PROMPT_TEMPLATE,
+)
 
 from dotenv import load_dotenv
 
 # Carrega as variáveis do arquivo .env
 load_dotenv()
 
-
 _llm = ChatOpenAI(model=os.getenv("ANON_MODEL", os.getenv("MODEL", "gpt-4o-mini")), temperature=0.0)
 
 # ============================================================
-# TOOL 1 — anon_chat_phi
+# (NODE categorize/structure/fhir)
+# ============================================================
+@tool("infer_clinical_category")
+def _infer_clinical_category(text: str) -> str:
+    t = (text or "").lower()
+    if not t:
+        return "non_clinical"
+
+    keyword_map = {
+        "diagnosis": ["diagnos", "carcinoma", "cancer", "neoplas", "cid", "impress", "hipotese"],
+        "symptom": ["dor", "febre", "tosse", "dispneia", "nausea", "vomito", "queixa", "sintoma"],
+        "procedure": ["cirurg", "proced", "biops", "cateter", "intub", "drenagem"],
+        "medication": ["mg", "comprim", "medica", "droga", "prescri", "dose", "tomar", "iv"],
+        "exam_result": ["exame", "resultado", "laudo", "achado", "hemograma", "creatinina", "tc", "rm"],
+        "family_history": ["historia familiar", "mae", "pai", "irmao", "hereditar"],
+        "plan": ["conduta", "plano", "retorno", "acompanhar", "encaminhar"],
+        "demographic": ["idade", "sexo", "masculino", "feminino", "nasc"],
+    }
+    for category, keywords in keyword_map.items():
+        if any(k in t for k in keywords):
+            return category
+    return "non_clinical"
+
+
+@tool("default_fhir_status")
+def _default_fhir_status(resource_type: str) -> Optional[str]:
+    if resource_type in {"Condition", "MedicationStatement"}:
+        return "active"
+    if resource_type in {"Procedure", "FamilyMemberHistory"}:
+        return "completed"
+    if resource_type == "Observation":
+        return "final"
+    if resource_type == "CarePlan":
+        return "active"
+    return None
+
+
+# ============================================================
+# (NODE preprocess)TOOL 1 — ler_e_segmentar
+# ============================================================
+
+@tool("ler_e_segmentar")
+def ler_e_segmentar(caminho_arquivo: str) -> list[str]:
+    """
+    Lê um arquivo texto e segmenta por quebras de linha.
+    Compacta múltiplas linhas vazias consecutivas em uma única linha vazia.
+    """
+    with open(caminho_arquivo, "r", encoding="utf-8") as f:
+        texto = f.read()
+
+    linhas = re.split(r"(?:\r\n|\r|\n)", texto)
+    linhas = [l.strip() for l in linhas]
+
+    resultado: list[str] = []
+    for is_vazia, grupo in groupby(linhas, key=lambda x: x == ""):
+        if is_vazia:
+            resultado.append("")
+        else:
+            resultado.extend(grupo)
+
+    return resultado
+
+# ============================================================
+# (NODE preprocess)TOOL 2 — segmentar_em_blocos_ia
+# ============================================================
+@tool("segmentar_em_blocos_ia")
+def segmentar_em_blocos_ia(lista_linhas: list[str]) -> dict:
+    """
+    Agrupa linhas de prontuário em blocos clínicos coerentes usando LLM.
+    Retorna JSON no formato {"blocos": [{"titulo_detectado": str, "linhas": list[str]}]}.
+    """
+    try:
+        msg = _llm.bind(response_format={"type": "json_object"}).invoke(
+            [
+                SystemMessage(content=SEGMENTAR_EM_BLOCOS_IA_PROMPT_TEMPLATE),
+                HumanMessage(content=json.dumps(lista_linhas, ensure_ascii=False)),
+            ]
+        )
+        raw = (msg.content or "").strip()
+        if isinstance(raw, list):
+            raw = "".join(str(x) for x in raw)
+        data = json.loads(raw) if isinstance(raw, str) else raw
+        return data if isinstance(data, dict) else {"blocos": []}
+    except Exception as e:
+        return {"erro": str(e)}
+
+
+# ============================================================
+# (NODE anonymize)TOOL 1 — anon_chat_phi
 # ============================================================
 
 @tool("anon_chat_phi")
@@ -51,40 +138,7 @@ def anon_chat_phi(text: str) -> dict:
     if not isinstance(text, str) or not text.strip():
         return {"redacted_text": "", "phi_map": {}}
 
-    prompt = f"""
-Você é um sistema de ANONIMIZAÇÃO de texto clínico.
-
-TAREFA:
-- Substitua QUALQUER dado pessoal identificável (nome completo ou parcial de paciente,
-  nomes de familiares, nomes de profissionais, telefones, e-mails, números de documento,
-  números de prontuário, endereços, nomes de hospitais/clínicas/serviços, etc.)
-  por placeholders no formato <PHI_0001>, <PHI_0002>, ... (numeração sequencial).
-
-- NÃO ANONIMIZAR DATAS. Exemplo:
-  - "10/05/2024"
-  - "03-01-21"
-  - "março de 2020"
-  - "há 3 dias"
-  Essas datas devem ser mantidas como estão.
-
-- Preserve quebras de linha, pontuação e o restante do texto o mais intacto possível.
-
-FORMATO DA RESPOSTA:
-Responda APENAS um JSON válido, no formato:
-
-{{
-  "redacted_text": "texto com <PHI_0001> etc.",
-  "phi_map": {{
-     "PHI_0001": "texto original 1",
-     "PHI_0002": "texto original 2"
-  }}
-}}
-
-NÃO acrescente comentários, explicações ou texto fora do JSON.
-
-TEXTO DE ENTRADA:
-{text}
-"""
+    prompt = ANON_CHAT_PHI_PROMPT_TEMPLATE.format(text=text)
 
     try:
         resp = _llm.invoke([HumanMessage(content=prompt)])
@@ -102,79 +156,7 @@ TEXTO DE ENTRADA:
     return {"redacted_text": redacted, "phi_map": phi_map}
 
 # ============================================================
-# TOOL 3 — clean_text
-# ============================================================
-# TOOL 3 — clean_text  (substitua só o bloco final)
-@tool("clean_text")
-def clean_text(text: str) -> str:
-    """Limpeza profunda de prontuário: normaliza acentuação, preserva ':', ';', '>', remove ruído e espaços extras."""
-    if not isinstance(text, str):
-        return ""
-    text = unicodedata.normalize("NFKC", text)
-
-    # NÃO remova ':' ';' '>' (delimitadores bons)
-    text = re.sub(r"[#=\-]{2,}", " ", text)
-    text = re.sub(r"\bRegistro:\s*\d+", "", text, flags=re.IGNORECASE)
-    text = re.sub(r"\bHPP:", "Histórico de doenças prévias:", text, flags=re.IGNORECASE)
-
-    text = re.sub(r"[.,;:]{2,}", ".", text)
-    text = re.sub(r"\s+", " ", text)
-
-    # permita : ; > (e pontuação básica) na whitelist
-    text = re.sub(r"[^\w\s,.()/:;>\-]", "", text)
-
-    return text.strip()
-
-# ============================================================
-# HELPER — extract_and_split_file (base)
-# ============================================================
-@tool("extract_and_split_file")
-def extract_and_split_file(
-    file_path: str,
-    snomed_terms: list[str] | None = None,
-    breakpoint_type: str = "percentile",
-    breakpoint_amount: float = 60.0
-) -> list[str]:
-    """
-    Lê PDF/TXT, aplica `clean_text` e divide com `SemanticChunker`.
-    Depois, força corte por sentença para unidades menores.
-    """
-    snomed_terms = snomed_terms or []
-    ext = os.path.splitext(file_path)[1].lower()
-    text = ""
-
-    if ext == ".pdf":
-        with pdfplumber.open(file_path) as pdf:
-            text = " ".join(page.extract_text() or "" for page in pdf.pages)
-    elif ext == ".txt":
-        with open(file_path, "r", encoding="utf-8") as f:
-            text = f.read()
-    else:
-        raise ValueError(f"Formato de arquivo não suportado: {ext}")
-
-    # usa a TOOL de limpeza (invocação direta)
-    text = clean_text.invoke(text)
-
-    embeddings = OpenAIEmbeddings()
-    text_splitter = SemanticChunker(
-        embeddings,
-        breakpoint_threshold_type=breakpoint_type,
-        breakpoint_threshold_amount=breakpoint_amount,
-    )
-
-    docs = text_splitter.create_documents([text])
-    chunks = [doc.page_content for doc in docs]
-
-    # força divisão por sentenças curtas
-    refined_chunks: list[str] = []
-    for c in chunks:
-        sentences = re.split(r'(?<=[.!?])\s+', c)
-        refined_chunks.extend([s for s in sentences if len(s.split()) > 3])
-
-    return refined_chunks
-
-# ============================================================
-# TOOL 4 — ingest_semantic_chunks (wrapper para o helper)
+# (NODE segment)TOOL 1 — 
 # ============================================================
 @tool("segment_text")
 def segment_text(
@@ -186,18 +168,12 @@ def segment_text(
 ) -> list[str]:
     """
     Pipeline:
-      1) clean_text -> remove '█' -> marca cabeçalhos/bullets
-      2) (opcional) SemanticChunker para cortes coerentes (coarse)
+      2) SemanticChunker para cortes coerentes (coarse)
       3) split clínico por frases + pseudo-delimitadores (: ; |) e cabeçalhos
       4) mescla/força corte por tamanho; remove vazios; sem '\\n'
     """
     if not isinstance(text, str) or not text.strip():
         return []
-
-    # ---------- 1) Limpeza padronizada ----------
-    cleaned = clean_text.invoke({"text": text})
-    cleaned = (cleaned or "").replace("█", "")
-
     # Marcar cabeçalhos e bullets ANTES de achatar
     HEADER_TERMS = [
         r"PRÉVIO", r"HDA(?:\s*\d{1,2}/\d{1,2})?", r"ATUAL",
@@ -316,111 +292,11 @@ def segment_text(
     chunks = [re.sub(r"\s+", " ", c).strip() for c in merged if c and c.strip()]
     return chunks
 
+
+
 # ============================================================
-# NER / Normalização
+# (NODE concepts)TOOL 1 — ingest_semantic_chunks (wrapper para o helper)
 # ============================================================
-DISABLE_CLINICAL_NER = os.getenv("DISABLE_CLINICAL_NER", "0") == "1"
-
-@lru_cache(maxsize=1)
-def get_nlp_clinical():
-    """
-    Carrega o pipeline spaCy:
-    - Se DISABLE_CLINICAL_NER=1, usa spacy.blank('pt') com sentencizer.
-    - Senão tenta seu modelo custom; se falhar, tenta 'pt_core_news_lg';
-      se falhar, cai no blank('pt').
-    """
-    if DISABLE_CLINICAL_NER:
-        try:
-            nlp = spacy.blank("pt")
-            if "sentencizer" not in nlp.pipe_names:
-                nlp.add_pipe("sentencizer")
-            print("[INFO] NER desativado por env var. Usando spacy.blank('pt').")
-            return nlp
-        except Exception as e:
-            print("[WARN] spaCy indisponível; usando stub NER:", e)
-            return None
-
-    # 1) tenta modelo custom
-    try:
-        model_dir = Path(__file__).parent / "models" / "clinical_ner_model" / "model-best"
-        if model_dir.exists():
-            print("[INFO] Carregando modelo clínico custom:", model_dir)
-            return spacy.load(str(model_dir))
-    except Exception as e:
-        print("[WARN] Falha no custom:", e)
-
-    # 2) tenta 'pt_core_news_lg'
-    try:
-        print("[WARN] Custom ausente. Tentando 'pt_core_news_lg'…")
-        return spacy.load("pt_core_news_lg")
-    except Exception as e:
-        print("[WARN] 'pt_core_news_lg' indisponível:", e)
-
-    # 3) fallback blank
-    try:
-        print("[WARN] Usando spaCy blank('pt') sem NER — seguirá sem entidades.")
-        nlp = spacy.blank("pt")
-        if "sentencizer" not in nlp.pipe_names:
-            nlp.add_pipe("sentencizer")
-        return nlp
-    except Exception as e:
-        print("[WARN] spaCy indisponível; usando stub NER:", e)
-        return None
-
-@tool("detect_abbreviations")
-def detect_abbreviations(chunks: list[str]) -> list[dict]:
-    """
-    Detecta possíveis 'abreviações'/entidades via NER (quando disponível).
-    Retorna lista com {chunk, abbreviations:[{text,label},...]}.
-    """
-    nlp_clinical = get_nlp_clinical()
-    results = []
-    for chunk in chunks:
-        if nlp_clinical is None:
-            ents = []
-        else:
-            doc = nlp_clinical(chunk)
-            ents = getattr(doc, "ents", [])
-        abbreviations = [
-            {"text": ent.text.strip(), "label": getattr(ent, "label_", "")}
-            for ent in ents
-            if getattr(ent, "text", "").strip()
-        ]
-        results.append({"chunk": chunk, "abbreviations": abbreviations})
-    return results
-
-@tool("normalize_text")
-def normalize_text_tool(abbrev_chunks: list[dict]) -> list[str]:
-    """
-    Expande siglas médicas com base no ABBR_MAP e faz normalização leve.
-    Entrada: [{"chunk": str, "abbreviations":[{"text":..., "label":...}, ...]}, ...]
-    Retorna lista de strings normalizadas.
-    """
-    normalized = []
-    for item in abbrev_chunks:
-        text = item.get("chunk", "")
-
-        # 1) Expande tudo do mapa (mesmo não detectado)
-        for abbr, expanded in ABBR_MAP.items():
-            text = re.sub(rf"\b{re.escape(abbr)}\b", expanded, text, flags=re.IGNORECASE)
-
-        # 2) Expande o que o NER detectou (reforço)
-        for abbr_info in item.get("abbreviations", []):
-            abbr = (abbr_info.get("text") or "").strip()
-            if not abbr:
-                continue
-            expanded = ABBR_MAP.get(abbr, abbr)
-            text = re.sub(rf"\b{re.escape(abbr)}\b", expanded, text, flags=re.IGNORECASE)
-
-        # 3) Higienização leve
-        text = re.sub(r"[#=\-]{2,}", " ", text)
-        text = re.sub(r"\s+", " ", text)
-        text = re.sub(r"\bnao\b", "não", text, flags=re.IGNORECASE)
-
-        normalized.append(text.strip())
-
-    return normalized
-
 @tool("intl_clinical_terms")
 def intl_clinical_terms(text: str, max_terms: int = 8) -> str:
     """
@@ -431,20 +307,7 @@ def intl_clinical_terms(text: str, max_terms: int = 8) -> str:
     if not isinstance(text, str) or not text.strip():
         return "Clinical finding (finding)"
 
-    prompt = f"""You are a medical terminologist. Read the normalized Portuguese clinical sentence and output ONLY the international medical terms in English, formatted in a SNOMED CT-like style (preferred term + semantic tag in parentheses). 
-
-Rules:
-- Output ONLY the terms, one per line. No bullets, no numbering, no extra text.
-- Use concise, standardized, professional wording (international medical literature).
-- Expand abbreviations.
-- Prefer disorder/finding/procedure/observable/body structure/medication tags when appropriate.
-- Do not invent codes. Do not include IDs. Only '<Preferred term> (semantic tag)'.
-- Maximum {max_terms} lines.
-- If nothing is clearly identifiable, output exactly: Clinical finding (finding)
-
-Portuguese input:
-{text}
-"""
+    prompt = INTL_CLINICAL_TERMS_PROMPT_TEMPLATE.format(text=text, max_terms=max_terms)
     try:
         resp = _llm.invoke([HumanMessage(content=prompt)])
         out = (resp.content or "").strip()

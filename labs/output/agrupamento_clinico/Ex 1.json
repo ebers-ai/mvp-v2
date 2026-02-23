@@ -1,0 +1,80 @@
+{
+    "blocos": [
+        {
+            "titulo_detectado": "MEDICINA INTERNA ##",
+            "linhas": [
+                "",
+                "EDERSON PEREIRA SENNA, 46 anos",
+                "E-HNSC 29/10 | MEI 31/10",
+                "Registro: 26018527",
+                ""
+            ]
+        },
+        {
+            "titulo_detectado": "PRÉVIO:",
+            "linhas": [
+                "# Cirurgia de hérnia inguinal bilateral há 2 anos",
+                "# Nega comorbidades",
+                "# Nega alergias",
+                ""
+            ]
+        },
+        {
+            "titulo_detectado": "HDA 29/10:",
+            "linhas": [
+                "paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo. Nega dispneia, dor torácica ou outras queixas no momento. Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação. Realizou viagem de voo recente para visitar a mãe internada nesta instituição.",
+                ""
+            ]
+        },
+        {
+            "titulo_detectado": "ATUAL",
+            "linhas": [
+                "# Tromboses pós viagem aérea- a/e",
+                "# TVP em MIE",
+                "> Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea.",
+                "# TEP bilateral",
+                "> AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda. Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica.",
+                "# Trombose vasos ilíacos e femorais a E",
+                "> AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+                ""
+            ]
+        },
+        {
+            "titulo_detectado": "Subjetivo:",
+            "linhas": [
+                "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente. Paciente relata melhora importante de edema MIE. Relata lesões eritematosas em pé esquerdo e em região plantar a direita. Nega prurido associado, nega episódios semelhantes prévios, nega traumas.",
+                ""
+            ]
+        },
+        {
+            "titulo_detectado": "Objetivo:",
+            "linhas": [
+                "BEG, LOC, mucosas hipocoradas, afebril",
+                "SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA",
+                "AP: MVUD, SRA",
+                "AC: RR 2T BNF",
+                "ABD: distendido, RHA+, sem dor à palpação",
+                "Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+                ""
+            ]
+        },
+        {
+            "titulo_detectado": "Impressão:",
+            "linhas": [
+                "Paciente interna devido edema assimétrico em MMII. Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais . No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.",
+                ""
+            ]
+        },
+        {
+            "titulo_detectado": "Conduta:",
+            "linhas": [
+                "-Solicito labs",
+                "- Ag consultoria de cx vascular",
+                "- Ajusto dese de anticoagulação conforme peso de paciente",
+                "- Manter membro elevado",
+                "- Em caso de instabilidade Bipar plantão MEI",
+                ""
+            ]
+        }
+    ]
+}
