@@ -11,6 +11,29 @@ app = FastAPI(title="Clinical Chat (LangGraph puro)")
 def cfg(session_id: str):
     return {"configurable": {"thread_id": session_id}}
 
+# -------- helpers --------
+def _to_human_messages(text: str):
+    """
+    Converte o input para o que o grafo espera.
+    Preferimos HumanMessage do LangChain.
+    """
+    if not isinstance(text, str):
+        text = str(text or "")
+    text = text.strip()
+    return [HumanMessage(content=text)]
+
+def _last_ai_text(messages):
+    # funciona p/ HumanMessage/AIMessage ou dicts serializados
+    for m in reversed(messages or []):
+        if isinstance(m, AIMessage):
+            return m.content or ""
+        if isinstance(m, dict):
+            if m.get("type") in ("ai", "assistant"):
+                return m.get("content", "") or ""
+            if m.get("role") in ("assistant", "ai"):
+                return m.get("content", "") or ""
+    return ""
+
 
 # -------- endpoints --------
 @app.post("/chat")
