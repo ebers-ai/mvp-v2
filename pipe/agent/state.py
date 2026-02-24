@@ -15,13 +15,20 @@ def _merge_messages(
 ) -> List[AnyMessage]:
     return (existing or []) + (new or [])
 
-
 def _merge_chunks(
     existing: List[Dict[str, Any]] | None,
     new: List[Dict[str, Any]] | None
 ) -> List[Dict[str, Any]]:
-    return new if new is not None else (existing or [])
-
+    # Se o nodo não retornou a chave 'chunks' ou retornou None, mantenha o que existe
+    if new is None:
+        return existing if existing is not None else []
+    
+    # Se o novo for uma lista vazia, mas já tínhamos dados, 
+    # ignore o 'vazio' para evitar limpeza acidental por erro de nodo
+    if not new and existing:
+        return existing
+        
+    return new
 
 # =============================
 # Estruturas auxiliares

@@ -20,6 +20,7 @@ from langchain_experimental.text_splitter import SemanticChunker
 
 from .embeddings import search_snomed
 from .tools import (
+    postcoord_sn,
     intl_clinical_terms,
     expand_medical_terms,
     infer_clinical_category,
@@ -27,7 +28,6 @@ from .tools import (
     anon_chat_phi,
     ler_e_segmentar,
     segmentar_em_blocos_ia,
-    _default_fhir_status,
 )
 
 MODEL_NAME = os.getenv("MODEL", "gpt-4o-mini")
@@ -75,24 +75,49 @@ def save_partial_state_to_file(state: Dict[str, Any], stage: str) -> None:
 # ok
 @traceable(name="PreProcess")
 def preprocess(state: ClinicalState) -> ClinicalState:
-    # Pego o input recebido
+    # 1. Validação de entrada
     clinical_text = (state.get("clinical_text_raw") or "").strip()
-   # Se estiver vazio retorno a mensagem abaixo
     if not clinical_text:
         raise ValueError("clinical_text_raw está vazio.")
     
-   # Existe texto? Sim -> utilizo a tool para retirar quebras de linha
+    # 2. Segmentação física de linhas (Regex/Geralmente infalível)
     segmented_lines = ler_e_segmentar.invoke({
         "texto": clinical_text
     })
    
-   # Aplico a tool para segmentar o texto em blocos 
-    structured_blocks_response = segmentar_em_blocos_ia.invoke({
-        "lista_linhas": segmented_lines
-    }) or {}
+    # 3. Tentativa de segmentação por IA
+    try:
+        structured_blocks_response = segmentar_em_blocos_ia.invoke({
+            "lista_linhas": segmented_lines
+        }) or {}
+        
+        # Extrai os blocos da resposta
+        blocos = structured_blocks_response.get("blocos", [])
+        
+        # LOG DE DEBUG: Se a IA respondeu mas não trouxe blocos
+        if not blocos:
+            print("⚠️ Tool segmentar_em_blocos_ia retornou sucesso mas sem blocos.")
+            
+    except Exception as e:
+        print(f"❌ Erro crítico na Tool de IA: {e}")
+        blocos = []
    
-    # Adiciono as mudanças na key blocos
-    state["blocos"] = structured_blocks_response.get("blocos", [])
+    # 4. ESTRATÉGIA DE FALLBACK (O "Pulo do Gato")
+    # Se 'blocos' estiver vazio (por erro ou resposta vazia da IA), 
+    # criamos um bloco manual para o pipeline não morrer.
+    if not blocos:
+        print("🚀 Aplicando Fallback: Criando bloco único 'Geral' para processamento.")
+        blocos = [
+            {
+                "titulo_detectado": "Geral",
+                "linhas": segmented_lines
+            }
+        ]
+   
+    # 5. Atualização do estado
+    state["blocos"] = blocos
+    
+    # Salvamos para conferência
     save_partial_state_to_file(state, "preprocess")
    
     return state
@@ -201,6 +226,7 @@ def segment(state: ClinicalState) -> ClinicalState:
                 "anon": final_text,
                 "normalized": "",
                 "clinical_category": "",
+                "concepts_text": "",
                 "fhir_structured": {},
                 "primary_snomed": {},
                 "status": "segmented",
@@ -211,45 +237,27 @@ def segment(state: ClinicalState) -> ClinicalState:
     state["chunks"] = processed_chunks
     save_partial_state_to_file(state, "segment")
     return state
-
-
-    chunks = state.get("chunks", [])
-    
-    for chunk in chunks:
-        # Só categoriza se houver conteúdo e ainda não tiver sido categorizado
-        if chunk.get("anon") and not chunk.get("clinical_category"):
-            categoria = infer_clinical_category.invoke(chunk["anon"])
-            
-            chunk["clinical_category"] = categoria
-            chunk["status"] = "categorized"
-            
-    state["chunks"] = chunks
-    save_partial_state_to_file(state, "categorize")
-    return state
 # ok
 @traceable(name="Normalize")
 def normalize(state: ClinicalState) -> ClinicalState:
     """
-    Nodo que expande siglas e normaliza o texto dos chunks categorizados 
-    como Clinical ou Diagnostics.
+    Nodo que expande siglas e normaliza o texto e os títulos dos parágrafos.
     """
     chunks = state.get("chunks", [])
     
-    # Categorias que precisam de expansão de termos técnicos
-    target_categories = ["Clinical", "Diagnostics"]
-    
     for chunk in chunks:
-        categoria = chunk.get("clinical_category", "")
-        
-        # Só normaliza se for das categorias alvo e tiver texto
-        if categoria in target_categories and chunk.get("anon"):
-            # Chamada da IA para expandir siglas
+        # 1. Expandir o parágrafo (ex: "HDA" -> "História da Doença Atual")
+        if chunk.get("paragrafo"):
+            # Aplicamos a expansão também ao título do parágrafo
+            paragrafo_expandido = expand_medical_terms.invoke(chunk["paragrafo"])
+            chunk["paragrafo"] = paragrafo_expandido
+
+        # 2. Expandir o corpo do texto (anon)
+        if chunk.get("anon"):
             texto_normalizado = expand_medical_terms.invoke(chunk["anon"])
-            
             chunk["normalized"] = texto_normalizado
             chunk["status"] = "normalized"
         else:
-            # Para outras categorias, o normalized é apenas o anon original
             chunk["normalized"] = chunk.get("anon", "")
 
     state["chunks"] = chunks
@@ -272,19 +280,99 @@ def categorize(state: ClinicalState) -> ClinicalState:
     state["chunks"] = chunks
     save_partial_state_to_file(state, "categorize")
     return state
-
+# ok
 @traceable(name="Concepts")
 def concepts(state: Dict[str, Any]) -> Dict[str, Any]:
-    pass
+    """
+    Nodo que identifica termos clínicos internacionais (estilo SNOMED CT)
+    apenas para chunks das categorias Clinical e Diagnostics.
+    """
+    chunks = state.get("chunks", [])
+    if not chunks:
+        return state
 
+    # Categorias alvo para extração de conceitos técnicos
+    target_categories = ["Clinical", "Diagnostics"]
+
+    for chunk in chunks:
+        categoria = chunk.get("clinical_category", "")
+        
+        # Só extraímos conceitos se for das categorias alvo e houver texto normalizado
+        if categoria in target_categories and chunk.get("normalized"):
+            try:
+                # Chamamos a tool passando o texto já normalizado (sem siglas)
+                # O texto normalizado facilita muito a identificação correta pela IA
+                terms = intl_clinical_terms.invoke({
+                    "text": chunk["normalized"],
+                    "max_terms": 8
+                })
+                
+                chunk["concepts_text"] = terms
+                chunk["status"] = "concepts_extracted"
+            except Exception as e:
+                chunk["error"] = f"Erro na extração de conceitos: {str(e)}"
+                chunk["concepts_text"] = "Clinical finding (finding)"
+        else:
+            # Para categorias não clínicas, mantemos vazio ou fallback
+            chunk["concepts_text"] = ""
+
+    # Atualiza o estado com os chunks processados
+    state["chunks"] = chunks
+    
+    # Salva o progresso para conferência (debug)
+    save_partial_state_to_file(state, "concepts")
+    
+    return state
+# Não implementado
 @traceable(name="Structure")
-def structure(state: dict) -> dict:
-    pass
-
+def structure(state: ClinicalState) -> ClinicalState:
+    return state # Sempre retorne o state!
+# ok
 @traceable(name="Snomed")
-def snomed(state: dict) -> dict:
-    pass
+def snomed(state: ClinicalState) -> ClinicalState:
+    chunks = state.get("chunks", [])
+    if not chunks:
+        return state
 
+    for chunk in chunks:
+        # Filtramos categorias clínicas
+        if chunk.get("concepts_text") and chunk.get("clinical_category") in ["Clinical", "Diagnostics"]:
+            
+            raw_concepts = chunk["concepts_text"].strip().split('\n')
+            # Limpeza de numeração (1. Termo, 2. Termo)
+            clean_concepts = [re.sub(r'^\d+[\.\s\-]+', '', c).strip() for c in raw_concepts if c.strip()]
+            
+            snomed_codings = []
+
+            for concept in clean_concepts:
+                try:
+                    # 1. Busca no banco (Retorna lista de dicts: [{'conceptId': ...}, ...])
+                    search_results = search_snomed(concept, k=1) 
+                    
+                    # 2. Chama a tool passando o conceito e a LISTA de dicionários
+                    final_mapping = postcoord_sn.invoke({
+                        "original_concept": concept,
+                        "precoord_chunks": search_results 
+                    })
+                    
+                    snomed_codings.append(final_mapping)
+                    
+                except Exception as e:
+                    print(f"Erro no termo '{concept}': {e}")
+                    continue
+
+            # 3. Atualização do Chunk
+            chunk["primary_snomed"] = {
+                "codings": snomed_codings,
+                "count": len(snomed_codings)
+            }
+            chunk["status"] = "snomed_coded"
+
+    state["chunks"] = chunks
+    save_partial_state_to_file(state, "snomed")
+    return state
+
+# Não implementado
 @traceable(name="Fhir")
-def fhir(state: dict) -> dict:
-    pass
+def fhir(state: ClinicalState) -> ClinicalState:
+    return state

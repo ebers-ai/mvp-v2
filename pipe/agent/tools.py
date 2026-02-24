@@ -22,6 +22,7 @@ from pipe.agent.prompts import (
     INTL_CLINICAL_TERMS_PROMPT_TEMPLATE,
     SEGMENTAR_EM_BLOCOS_IA_PROMPT_TEMPLATE,
 )
+from pipe.agent.constants import MEDICAL_DICT
 
 from dotenv import load_dotenv
 from typing import List, Dict
@@ -33,7 +34,6 @@ _llm = ChatOpenAI(model=os.getenv("ANON_MODEL", os.getenv("MODEL", "gpt-4o-mini"
 # ============================================================
 # (NODE preprocess)TOOL 1 — ler_e_segmentar
 # ============================================================
-
 @tool("ler_e_segmentar")
 def ler_e_segmentar(texto: str) -> list[str]:
     """
@@ -56,7 +56,6 @@ def ler_e_segmentar(texto: str) -> list[str]:
 # ============================================================
 # (NODE preprocess)TOOL 2 — segmentar_em_blocos_ia
 # ============================================================
-
 @tool("segmentar_em_blocos_ia")
 def segmentar_em_blocos_ia(lista_linhas: list[str]) -> dict:
     """
@@ -80,68 +79,55 @@ def segmentar_em_blocos_ia(lista_linhas: list[str]) -> dict:
     except Exception as e:
         return {"erro": str(e)}
 
-
 # ============================================================
 # (NODE anonymize)TOOL 1 — anon_chat_phi
 # ============================================================
-
 @tool("anon_chat_phi")
 def anon_chat_phi(text: str) -> dict:
     """
-    Anonimize o texto clínico substituindo QUALQUER PHI por <PHI_0001>, <PHI_0002>, ...
-    NÃO anonimiza datas. Retorna também um mapa phi_map para futura desanonimização.
-
-    Saída:
-      {
-        "redacted_text": str,
-        "phi_map": dict[str, str]
-      }
+    Anonimiza PHI em texto clínico e retorna JSON com texto redigido e mapa de substituições.
     """
     if not isinstance(text, str) or not text.strip():
         return {"redacted_text": "", "phi_map": {}}
 
     prompt = ANON_CHAT_PHI_PROMPT_TEMPLATE.format(text=text)
+    raw = ""  # Inicialização preventiva
 
     try:
         resp = _llm.invoke([
-            SystemMessage(content="Você responde APENAS JSON válido."),
+            SystemMessage(content="Você responde APENAS JSON válido sem comentários."),
             HumanMessage(content=prompt)
-            ])
+        ])
         
         raw = (resp.content or "").strip()
-        print("========== RAW ANON ==========")
-        print(raw)
-        print("================================")
-        # remove blocos ```json
-        if raw.startswith("```"):
-            raw = raw.strip("```json").strip("```").strip()
+        
+        # Limpeza robusta de Markdown e espaços
+        json_clean = raw
+        if "```" in json_clean:
+            json_clean = re.sub(r'```(?:json)?|```', '', json_clean).strip()
 
-        # tenta extrair JSON mesmo se vier texto extra
-        start = raw.find("{")
-        end = raw.rfind("}") + 1
-        raw_json = raw[start:end]
-
-        data = json.loads(raw_json)
-
-        redacted = data.get("redacted_text", text)
-        phi_map = data.get("phi_map", {})
-
-        if not isinstance(phi_map, dict):
-            phi_map = {}
+        # Localiza o objeto JSON real
+        start = json_clean.find("{")
+        end = json_clean.rfind("}") + 1
+        if start == -1:
+            raise ValueError("Nenhum objeto JSON encontrado na resposta.")
+            
+        data = json.loads(json_clean[start:end])
 
         return {
-            "redacted_text": redacted,
-            "phi_map": phi_map
+            "redacted_text": data.get("redacted_text", text),
+            "phi_map": data.get("phi_map", {})
         }
 
     except Exception as e:
-        print("⚠️ ERRO NA ANONIMIZAÇÃO:", e)
-        print("RAW RECEBIDO:", raw)
+        print(f"⚠️ ERRO NA ANONIMIZAÇÃO: {e}")
+        if raw:
+            print(f"RAW QUE CAUSOU O ERRO: {raw[:200]}...") # Print seguro
         return {
             "redacted_text": text,
             "phi_map": {}
         }
-        
+
 # ============================================================
 # (NODE segment)TOOL 1 — clean_anon
 # ============================================================
@@ -169,28 +155,34 @@ def clean_anon(linhas: List[str], phi_map: Dict[str, str]) -> str:
 @tool("expand_medical_terms")
 def expand_medical_terms(text: str) -> str:
     """
-    Expande apenas siglas e abreviações médicas para seus nomes completos.
-    Mantém o restante do texto exatamente igual ao original.
+    Expande siglas e abreviações médicas usando um dicionário base e 
+    inteligência artificial para garantir contexto (ex: 'O' pode ser Objetivo ou Oxigênio).
     """
-    llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+    # Limpeza simples para checar no dicionário (ex: "O:" -> "O")
+    clean_text = text.strip().replace(":", "")
+    if clean_text in MEDICAL_DICT:
+        return MEDICAL_DICT[clean_text]
     
-    # Prompt restritivo para evitar parafrasear o texto
-    prompt = f"""Você é um editor técnico de prontuários.
-    Sua única tarefa é substituir siglas e abreviações médicas pelo termo por extenso em português.
-    
-    REGRAS CRÍTICAS:
-    1. Não altere nenhuma palavra que não seja uma sigla ou abreviação.
-    2. Mantenha a pontuação e a estrutura original do texto.
-    3. Não adicione comentários, explicações ou saudações.
-    4. Não tente melhorar o estilo do texto.
-    5. Exemplo: "HDA de IAM" -> "História da Doença Atual de Infarto Agudo do Miocárdio".
+    prompt = f"""Você é um especialista em transcrição de prontuários médicos.
+    Sua tarefa é expandir siglas e abreviações, garantindo que o significado esteja correto conforme o contexto clínico.
 
-    Texto original: {text}
+    REGRAS DE OURO:
+    1. CONTEXTO: Diferencie siglas iguais com significados diferentes (ex: "O" no início de frase como exame OBJETIVO vs "O2" como OXIGÊNIO).
+    2. INTEGRIDADE: Não altere termos que já estão por extenso. Não parafraseie.
+    3. PONTUAÇÃO: Mantenha todos os símbolos (| , : - /) e valores numéricos exatamente como estão.
+    4. FOCO: Retorne APENAS o texto processado.
+
+    Exemplos de expansão:
+    - "AR: MV+, SEM RA" -> "Aparelho Respiratório: Murmúrio Vesicular presente, sem Ruídos Adventícios"
+    - "ACV: RR 2T SS" -> "Aparelho Cardiovascular: Ritmo Regular em 2 Tempos, Sem Sopro"
+    - "ABD: indolor à palp." -> "Abdomen: indolor à palpação"
+
+    Texto para processar: {text}
     
     Texto resultante:"""
     
-    response = llm.predict(prompt)
-    return response.strip()
+    response = _llm.invoke(prompt)
+    return response.content.strip()
 
 # ============================================================
 # (NODE categorize)TOOL 1 — _infer_clinical_category
@@ -249,28 +241,30 @@ def intl_clinical_terms(text: str, max_terms: int = 8) -> str:
     except Exception:
         return "Clinical finding (finding)"
 
+# ============================================================
+# (NODE snomed)TOOL 1 — postcoord_sn
+# ============================================================
 @tool("postcoord_sn")
-def postcoord_sn(precoord_chunks: list[str]) -> list[str]:
+def postcoord_sn(original_concept: str, precoord_chunks: list[dict]) -> dict:
     """
-    Pós-coordenação SNOMED (mock):
-    Substitui ocorrências do conceito textual por um código SNOMED formatado.
-
-    Parâmetros
-    ----------
-    precoord_chunks : list[str]
-        Lista de trechos (frases/chunks) pré-coordenados.
-
-    Retorna
-    -------
-    list[str]
-        Lista com os chunks transformados.
+    Pós-coordenação SNOMED.
+    Recebe o conceito original e os resultados da busca (lista de dicts com IDs).
     """
-    target = "Chest pain (finding)"
-    replacement = "22253000 |Chest pain (finding)|"
-    return [c.replace(target, replacement) for c in precoord_chunks]
+    # Se houver resultados na busca, pegamos o primeiro como o código principal
+    if precoord_chunks and len(precoord_chunks) > 0:
+        main_code = str(precoord_chunks[0].get("conceptId", ""))
+        display = original_concept
+        return {
+            "code": main_code,
+            "display": display,
+            "full": f"{main_code} | {display} |"
+        }
+    
+    # Fallback caso a busca venha vazia
+    return {"code": "363714003", "display": "Interpretação clínica (finding)", "full": "363714003 |Interpretação clínica|"}
 
 @tool("default_fhir_status")
-def _default_fhir_status(resource_type: str) -> Optional[str]:
+def default_fhir_status(resource_type: str) -> Optional[str]:
     """
     Classificação FHIR por status.
     """
@@ -283,4 +277,3 @@ def _default_fhir_status(resource_type: str) -> Optional[str]:
     if resource_type == "CarePlan":
         return "active"
     return None
-

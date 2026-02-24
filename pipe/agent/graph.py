@@ -35,9 +35,9 @@ def build_pipeline():
     G.set_entry_point("preprocess")
     G.add_edge("preprocess", "anonymize")
     G.add_edge("anonymize", "segment")
-    G.add_edge("segment", "normalize")
-    G.add_edge("normalize", "categorize")
-    G.add_edge("categorize", "concepts")
+    G.add_edge("segment", "categorize") # Categoriza primeiro
+    G.add_edge("categorize", "normalize") # Normaliza sabendo a categoria
+    G.add_edge("normalize", "concepts") # Extrai conceitos do texto limpo
     G.add_edge("concepts", "structure")
     G.add_edge("structure", "snomed")
     G.add_edge("snomed", "fhir")
