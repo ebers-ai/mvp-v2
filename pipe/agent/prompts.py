@@ -108,6 +108,5 @@ A resposta DEVE ser um JSON válido.
 Não invente títulos.
 Use apenas o que aparece no texto.
 Se algo não parecer título, mantenha no bloco atual.
-{text}
 """
 
