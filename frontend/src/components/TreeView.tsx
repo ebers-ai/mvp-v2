@@ -65,6 +65,21 @@ const TreeNode = ({ label, icon, children, content, depth = 0, onSelect }: TreeN
 
 const TreeView = ({ data }: TreeViewProps) => {
   const [selectedContent, setSelectedContent] = useState<string | null>(null);
+  const getBlockTitle = (bloco: unknown, index: number) => {
+    if (bloco && typeof bloco === "object" && "titulo_detectado" in bloco) {
+      return String((bloco as { titulo_detectado?: unknown }).titulo_detectado || `Bloco ${index + 1}`);
+    }
+    if (typeof bloco === "string") return bloco || `Bloco ${index + 1}`;
+    return `Bloco ${index + 1}`;
+  };
+  const getBlockText = (bloco: unknown) => {
+    if (bloco && typeof bloco === "object" && "linhas" in bloco) {
+      const linhas = (bloco as { linhas?: unknown }).linhas;
+      if (Array.isArray(linhas)) return linhas.map((linha) => String(linha ?? "")).join("\n");
+    }
+    if (typeof bloco === "string") return bloco;
+    return "";
+  };
 
   return (
     <div className="flex flex-col md:flex-row gap-4 h-full">
@@ -87,6 +102,16 @@ const TreeView = ({ data }: TreeViewProps) => {
               icon={<Layers className="h-3.5 w-3.5" />}
               depth={2}
             >
+              {data.blocos.map((bloco, index) => (
+                <TreeNode
+                  key={`${getBlockTitle(bloco, index)}-${index}`}
+                  label={getBlockTitle(bloco, index)}
+                  icon={<FileText className="h-3.5 w-3.5" />}
+                  depth={3}
+                  content={getBlockText(bloco)}
+                  onSelect={setSelectedContent}
+                />
+              ))}
               {data.chunks.map((chunk) => (
                 <TreeNode
                   key={chunk.id}

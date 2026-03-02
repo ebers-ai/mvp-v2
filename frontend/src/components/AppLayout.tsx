@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
-import { Bell, Menu, Search, UserRound, X } from "lucide-react";
+import { AlertTriangle, Bell, CheckCircle2, Menu, Search, UserRound, X } from "lucide-react";
 import { Outlet, useLocation, useNavigate } from "react-router-dom";
 import { getCurrentUser, subscribeAuth } from "@/lib/auth";
 import { loadThreadHistory, ThreadHistoryEntry } from "@/lib/threadHistory";
+import { getPipelineRuntimeState, subscribePipelineRuntime } from "@/lib/pipelineRuntime";
 
 const formatDateTime = (value: string): string => {
   const date = new Date(value);
@@ -24,9 +25,21 @@ const formatDuration = (durationMs: number): string => {
 };
 
 const AppLayout = () => {
+  const [notifications, setNotifications] = useState<
+    Array<{
+      id: string;
+      kind: "success" | "error";
+      title: string;
+      description: string;
+      createdAt: string;
+      threadId: string;
+    }>
+  >([]);
   const [threads, setThreads] = useState<ThreadHistoryEntry[]>([]);
   const [isHistoryOpen, setIsHistoryOpen] = useState(false);
+  const [isNotificationsOpen, setIsNotificationsOpen] = useState(false);
   const [photo, setPhoto] = useState<string | null>(null);
+  const [hasRunningPipeline, setHasRunningPipeline] = useState(getPipelineRuntimeState().isRunning);
   const navigate = useNavigate();
   const location = useLocation();
 
@@ -48,7 +61,48 @@ const AppLayout = () => {
 
   useEffect(() => {
     setIsHistoryOpen(false);
+    setIsNotificationsOpen(false);
   }, [location.pathname]);
+
+  useEffect(() => {
+    const addNotification = (item: {
+      kind: "success" | "error";
+      title: string;
+      description: string;
+      threadId: string;
+    }) => {
+      setNotifications((prev) => [
+        {
+          id: crypto.randomUUID(),
+          createdAt: new Date().toISOString(),
+          ...item,
+        },
+        ...prev,
+      ]);
+    };
+
+    return subscribePipelineRuntime((snapshot, event) => {
+      setHasRunningPipeline(snapshot.isRunning);
+
+      if (event?.type === "completed") {
+        addNotification({
+          kind: "success",
+          title: "Pipeline concluída",
+          description: `Thread ${event.sessionId} finalizada com sucesso.`,
+          threadId: event.sessionId,
+        });
+      }
+
+      if (event?.type === "error") {
+        addNotification({
+          kind: "error",
+          title: "Pipeline interrompida",
+          description: event.error,
+          threadId: event.sessionId,
+        });
+      }
+    });
+  }, []);
 
   const activeThreadId = useMemo(() => {
     const match = location.pathname.match(/^\/threads\/([^/]+)/);
@@ -80,10 +134,16 @@ const AppLayout = () => {
           <div className="flex items-center gap-1">
             <button
               type="button"
+              onClick={() => setIsNotificationsOpen(true)}
               className="inline-flex h-8 w-8 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
               aria-label="Notificações"
             >
-              <Bell className="h-4 w-4" />
+              <span className="relative inline-flex">
+                <Bell className="h-4 w-4" />
+                {hasRunningPipeline ? (
+                  <span className="absolute -right-0.5 -top-0.5 h-2 w-2 rounded-full bg-status-warning" />
+                ) : null}
+              </span>
             </button>
             <button
               type="button"
@@ -107,9 +167,14 @@ const AppLayout = () => {
 
       <div
         className={`fixed inset-0 z-50 bg-black/45 backdrop-blur-[2px] transition-opacity duration-300 ${
-          isHistoryOpen ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0"
+          isHistoryOpen || isNotificationsOpen
+            ? "pointer-events-auto opacity-100"
+            : "pointer-events-none opacity-0"
         }`}
-        onClick={() => setIsHistoryOpen(false)}
+        onClick={() => {
+          setIsHistoryOpen(false);
+          setIsNotificationsOpen(false);
+        }}
       />
 
       <aside
@@ -180,6 +245,66 @@ const AppLayout = () => {
               </div>
             )}
           </div>
+        </div>
+      </aside>
+
+      <aside
+        className={`fixed right-0 top-0 z-[60] h-full w-[88%] max-w-[380px] border-l border-border bg-card transition-transform duration-300 sm:w-[360px] ${
+          isNotificationsOpen ? "translate-x-0" : "translate-x-full"
+        }`}
+      >
+        <div className="flex h-14 items-center justify-between border-b border-border px-4">
+          <div className="inline-flex items-center gap-2">
+            <Bell className="h-4 w-4 text-muted-foreground" />
+            <p className="text-sm font-semibold tracking-tight">Notificações</p>
+          </div>
+          <button
+            type="button"
+            onClick={() => setIsNotificationsOpen(false)}
+            className="inline-flex h-8 w-8 items-center justify-center rounded-md text-muted-foreground hover:bg-accent hover:text-foreground"
+            aria-label="Fechar notificações"
+          >
+            <X className="h-4 w-4" />
+          </button>
+        </div>
+
+        <div className="h-[calc(100%-56px)] overflow-y-auto p-4">
+          {notifications.length === 0 ? (
+            <p className="rounded-md border border-dashed border-border p-3 text-xs font-mono text-muted-foreground">
+              Nenhuma notificação ainda.
+            </p>
+          ) : (
+            <div className="space-y-2">
+              {notifications.map((notification) => (
+                <button
+                  key={notification.id}
+                  type="button"
+                  onClick={() => {
+                    navigate(`/threads/${notification.threadId}`);
+                    setIsNotificationsOpen(false);
+                  }}
+                  className="w-full rounded-md border border-border bg-background p-3 text-left hover:border-foreground/25"
+                >
+                  <div className="flex items-start gap-2">
+                    {notification.kind === "success" ? (
+                      <CheckCircle2 className="mt-0.5 h-4 w-4 text-status-success" />
+                    ) : (
+                      <AlertTriangle className="mt-0.5 h-4 w-4 text-status-error" />
+                    )}
+                    <div className="min-w-0">
+                      <p className="text-xs font-medium text-foreground">{notification.title}</p>
+                      <p className="mt-1 text-[11px] font-mono text-muted-foreground">
+                        {notification.description}
+                      </p>
+                      <p className="mt-2 text-[10px] font-mono text-muted-foreground">
+                        {formatDateTime(notification.createdAt)}
+                      </p>
+                    </div>
+                  </div>
+                </button>
+              ))}
+            </div>
+          )}
         </div>
       </aside>
     </div>

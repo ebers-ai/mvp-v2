@@ -22,10 +22,15 @@ export interface ClinicalChunk {
   error: string | null;
 }
 
+export interface ClinicalBlock {
+  titulo_detectado: string;
+  linhas: string[];
+}
+
 export interface ClinicalData {
   clinical_text_raw: string;
   clinical_text: string;
-  blocos: string[];
+  blocos: ClinicalBlock[];
   chunks: ClinicalChunk[];
 }
 

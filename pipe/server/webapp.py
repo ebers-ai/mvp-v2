@@ -1,5 +1,9 @@
 # app/server/webapp.py
 from __future__ import annotations
+import asyncio
+import math
+import os
+import re
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import StreamingResponse
 from fastapi.middleware.cors import CORSMiddleware
@@ -25,6 +29,23 @@ app.add_middleware(
 
 def cfg(session_id: str):
     return {"configurable": {"thread_id": session_id}}
+
+
+def _is_rate_limit_error(err: Exception) -> bool:
+    msg = str(err).lower()
+    return "rate limit" in msg or "rate_limit_exceeded" in msg or "error code: 429" in msg
+
+
+def _retry_after_seconds(err: Exception, default: float) -> float:
+    msg = str(err)
+    match = re.search(r"try again in\s*([0-9]+(?:\.[0-9]+)?)s", msg, flags=re.IGNORECASE)
+    if match:
+        try:
+            value = float(match.group(1))
+            return max(0.2, min(10.0, value))
+        except ValueError:
+            return default
+    return default
 
 # -------- helpers --------
 def _to_human_messages(text: str):
@@ -64,18 +85,44 @@ async def chat(req: Request):
 
     init_session_status(sid)
 
-    try:
-        # >>> AQUI: manda HumanMessage (ou poderia mandar {"type":"human", "content": text})
-        state_in = {
-            "messages": _to_human_messages(text),
-            "session_id": sid,
-            "clinical_text_raw": text,
-        }
-        result = await agent.ainvoke(state_in, config=cfg(sid))
-        mark_completed(sid, "Pipeline concluída")
-    except Exception as e:
-        mark_error(sid, str(e))
-        raise HTTPException(status_code=500, detail=f"Erro ao invocar agente: {e}")
+    max_attempts = max(1, int(os.getenv("PIPELINE_RATE_LIMIT_MAX_ATTEMPTS", "3")))
+    result = None
+    last_error: Exception | None = None
+    rate_limited = False
+    retry_after = 1.0
+
+    # >>> AQUI: manda HumanMessage (ou poderia mandar {"type":"human", "content": text})
+    state_in = {
+        "messages": _to_human_messages(text),
+        "session_id": sid,
+        "clinical_text_raw": text,
+    }
+
+    for attempt in range(max_attempts):
+        try:
+            result = await agent.ainvoke(state_in, config=cfg(sid))
+            mark_completed(sid, "Pipeline concluída")
+            last_error = None
+            break
+        except Exception as e:
+            last_error = e
+            rate_limited = _is_rate_limit_error(e)
+
+            if not rate_limited or attempt >= max_attempts - 1:
+                break
+
+            retry_after = _retry_after_seconds(e, default=min(2.0 * (attempt + 1), 5.0))
+            await asyncio.sleep(retry_after)
+
+    if last_error is not None:
+        mark_error(sid, str(last_error))
+        if rate_limited:
+            raise HTTPException(
+                status_code=429,
+                detail=f"Rate limit da OpenAI durante a pipeline: {last_error}",
+                headers={"Retry-After": str(max(1, math.ceil(retry_after)))},
+            )
+        raise HTTPException(status_code=500, detail=f"Erro ao invocar agente: {last_error}")
 
     reply = _last_ai_text(result.get("messages") or [])
     return {"reply_text": reply, "trace_id": result.get("run_id", "")}
