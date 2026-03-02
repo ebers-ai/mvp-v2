@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { ClinicalData } from "@/types/clinical";
-import { mockClinicalData } from "@/data/mockData";
+import { mockClinicalData } from "../data/mockData";
 import PipelineView from "./PipelineView";
 import TreeView from "./TreeView";
 import { FolderTree, Send, Workflow } from "lucide-react";
