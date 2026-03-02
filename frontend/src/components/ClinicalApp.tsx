@@ -37,7 +37,7 @@ const ClinicalApp = () => {
             className="h-8 w-8 rounded-sm object-cover"
           />
           <h1 className="text-sm font-semibold tracking-tight text-foreground">
-            Estruturação Clínica
+            Ebers
           </h1>
         </div>
 
@@ -51,16 +51,7 @@ const ClinicalApp = () => {
             )
           ) : (
             <div className="flex-1 flex items-center justify-center h-full">
-              <div className="text-center space-y-2">
-                <img
-                  src="/img/icon.jpg"
-                  alt="Ícone do Ebers"
-                  className="h-20 w-20 rounded-md object-cover opacity-30 mx-auto"
-                />
-                <p className="text-sm text-muted-foreground font-mono">
-                  Cole o texto clínico e pressione Enviar
-                </p>
-              </div>
+
             </div>
           )}
         </div>

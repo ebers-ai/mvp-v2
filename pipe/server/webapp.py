@@ -49,7 +49,11 @@ async def chat(req: Request):
 
     try:
         # >>> AQUI: manda HumanMessage (ou poderia mandar {"type":"human", "content": text})
-        state_in = {"messages": _to_human_messages(text)}
+        state_in = {
+            "messages": _to_human_messages(text),
+            "session_id": sid,
+            "clinical_text_raw": text,
+        }
         result = await agent.ainvoke(state_in, config=cfg(sid))
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"Erro ao invocar agente: {e}")
@@ -64,7 +68,11 @@ async def stream(session_id: str, input: str):
     # input = input + ("\n/pipeline_executar" if "/pipeline_executar" not in input else "")
 
     async def gen():
-        state_in = {"messages": _to_human_messages(input)}
+        state_in = {
+            "messages": _to_human_messages(input),
+            "session_id": sid,
+            "clinical_text_raw": input,
+        }
         async for chunk in agent.astream(state_in, config=cfg(sid)):
             yield f"data: {chunk}\n\n"
         yield "event: done\ndata: {}\n\n"

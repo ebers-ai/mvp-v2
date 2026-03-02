@@ -21,6 +21,7 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_experimental.text_splitter import SemanticChunker
 
 from .embeddings import search_snomed
+from .persistence import persist_pipeline_state
 from .tools import (
     postcoord_sn,
     intl_clinical_terms,
@@ -377,4 +378,9 @@ def snomed(state: ClinicalState) -> ClinicalState:
 # Não implementado
 @traceable(name="Fhir")
 def fhir(state: ClinicalState) -> ClinicalState:
+    persistence_result = persist_pipeline_state(state)
+    metadata = dict(state.get("processing_metadata") or {})
+    metadata["persistence"] = persistence_result
+    state["processing_metadata"] = metadata
+    save_partial_state_to_file(state, "fhir")
     return state
