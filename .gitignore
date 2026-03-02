@@ -18,6 +18,8 @@ __pycache__/
 # -------------------------------
 realeases/
 data/
+!frontend/src/data/
+!frontend/src/data/**
 models/
 data/data.zip
 data/vector.zip
