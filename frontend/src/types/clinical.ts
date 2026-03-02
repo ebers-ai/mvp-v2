@@ -5,7 +5,7 @@ export interface SnomedCode {
 }
 
 export interface FhirResource {
-  resourceType: string;
+  resourceType?: string;
   [key: string]: unknown;
 }
 
@@ -16,9 +16,9 @@ export interface ClinicalChunk {
   normalized: string;
   clinical_category: string;
   concepts_text: string;
-  primary_snomed: SnomedCode;
+  primary_snomed: Record<string, unknown>;
   fhir_structured: FhirResource;
-  status: "snomed_coded" | "categorized" | "error";
+  status: string;
   error: string | null;
 }
 

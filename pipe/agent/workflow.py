@@ -22,6 +22,7 @@ from langchain_experimental.text_splitter import SemanticChunker
 
 from .embeddings import search_snomed
 from .persistence import persist_pipeline_state
+from .runtime_status import mark_stage
 from .tools import (
     postcoord_sn,
     intl_clinical_terms,
@@ -78,6 +79,7 @@ def save_partial_state_to_file(state: Dict[str, Any], stage: str) -> None:
 # ok
 @traceable(name="PreProcess")
 def preprocess(state: ClinicalState) -> ClinicalState:
+    mark_stage(state.get("session_id"), "preprocess", "Pré-processando texto clínico")
     # 1. Validação de entrada
     clinical_text = (state.get("clinical_text_raw") or "").strip()
     if not clinical_text:
@@ -127,6 +129,7 @@ def preprocess(state: ClinicalState) -> ClinicalState:
 # ok
 @traceable(name="Anonymize")
 def anonymize(state: ClinicalState) -> ClinicalState:
+    mark_stage(state.get("session_id"), "anonymize", "Anonimizando PHI")
     blocos = state.get("blocos", [])
     
     if not blocos:
@@ -168,6 +171,7 @@ def anonymize(state: ClinicalState) -> ClinicalState:
 # ok
 @traceable(name="Segment")
 def segment(state: ClinicalState) -> ClinicalState:
+    mark_stage(state.get("session_id"), "segment", "Segmentando em chunks semânticos")
     """
     Nodo híbrido: 
     1. Usa RecursiveSplitter para normalizar quebras de linha e limpar o texto.
@@ -243,6 +247,7 @@ def segment(state: ClinicalState) -> ClinicalState:
 # ok
 @traceable(name="Normalize")
 def normalize(state: ClinicalState) -> ClinicalState:
+    mark_stage(state.get("session_id"), "normalize", "Normalizando termos clínicos")
     """
     Nodo que expande siglas e normaliza o texto e os títulos dos parágrafos.
     """
@@ -270,6 +275,7 @@ def normalize(state: ClinicalState) -> ClinicalState:
 # Level 4 Record-keeping and Data Exchange for the healthcare process
 @traceable(name="Categorize")
 def categorize(state: ClinicalState) -> ClinicalState:
+    mark_stage(state.get("session_id"), "categorize", "Classificando categorias clínicas")
     chunks = state.get("chunks", [])
     
     for chunk in chunks:
@@ -286,6 +292,7 @@ def categorize(state: ClinicalState) -> ClinicalState:
 # ok
 @traceable(name="Concepts")
 def concepts(state: Dict[str, Any]) -> Dict[str, Any]:
+    mark_stage(state.get("session_id"), "concepts", "Extraindo conceitos clínicos")
     """
     Nodo que identifica termos clínicos internacionais (estilo SNOMED CT)
     apenas para chunks das categorias Clinical e Diagnostics.
@@ -329,10 +336,12 @@ def concepts(state: Dict[str, Any]) -> Dict[str, Any]:
 # Não implementado
 @traceable(name="Structure")
 def structure(state: ClinicalState) -> ClinicalState:
+    mark_stage(state.get("session_id"), "structure", "Estruturando recursos clínicos")
     return state # Sempre retorne o state!
 # ok
 @traceable(name="Snomed")
 def snomed(state: ClinicalState) -> ClinicalState:
+    mark_stage(state.get("session_id"), "snomed", "Codificando conceitos em SNOMED")
     chunks = state.get("chunks", [])
     if not chunks:
         return state
@@ -378,6 +387,7 @@ def snomed(state: ClinicalState) -> ClinicalState:
 # Não implementado
 @traceable(name="Fhir")
 def fhir(state: ClinicalState) -> ClinicalState:
+    mark_stage(state.get("session_id"), "fhir", "Gerando bundle FHIR e persistindo estado")
     persistence_result = persist_pipeline_state(state)
     metadata = dict(state.get("processing_metadata") or {})
     metadata["persistence"] = persistence_result

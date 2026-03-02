@@ -2,11 +2,26 @@
 from __future__ import annotations
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import StreamingResponse
+from fastapi.middleware.cors import CORSMiddleware
 
 from pipe.agent.graph import agent, normalize_session_id
+from pipe.agent.persistence import load_latest_pipeline_state
+from pipe.agent.runtime_status import (
+    get_session_status,
+    init_session_status,
+    mark_completed,
+    mark_error,
+)
 from langchain_core.messages import HumanMessage, AIMessage  # <-- IMPORTANTE
 
 app = FastAPI(title="Clinical Chat (LangGraph puro)")
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 def cfg(session_id: str):
     return {"configurable": {"thread_id": session_id}}
@@ -47,6 +62,8 @@ async def chat(req: Request):
     # (opcional) força a pipeline quando quiser
     # text = text + ("\n/pipeline_executar" if "/pipeline_executar" not in text else "")
 
+    init_session_status(sid)
+
     try:
         # >>> AQUI: manda HumanMessage (ou poderia mandar {"type":"human", "content": text})
         state_in = {
@@ -55,7 +72,9 @@ async def chat(req: Request):
             "clinical_text_raw": text,
         }
         result = await agent.ainvoke(state_in, config=cfg(sid))
+        mark_completed(sid, "Pipeline concluída")
     except Exception as e:
+        mark_error(sid, str(e))
         raise HTTPException(status_code=500, detail=f"Erro ao invocar agente: {e}")
 
     reply = _last_ai_text(result.get("messages") or [])
@@ -78,3 +97,21 @@ async def stream(session_id: str, input: str):
         yield "event: done\ndata: {}\n\n"
 
     return StreamingResponse(gen(), media_type="text/event-stream")
+
+
+@app.get("/pipeline/latest")
+async def pipeline_latest(session_id: str | None = None):
+    sid = normalize_session_id(session_id) if session_id else None
+    result = load_latest_pipeline_state(session_id=sid)
+    if not result.get("ok"):
+        reason = str(result.get("reason") or "unknown_error")
+        if reason in {"not_found", "sqlite_db_not_found"}:
+            raise HTTPException(status_code=404, detail=result)
+        raise HTTPException(status_code=500, detail=result)
+    return result
+
+
+@app.get("/pipeline/status")
+async def pipeline_status(session_id: str):
+    sid = normalize_session_id(session_id)
+    return get_session_status(sid)

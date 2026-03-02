@@ -21,10 +21,12 @@ const SECTION_LABELS: Record<Section, string> = {
 };
 
 const ChunkCard = ({ chunk }: ChunkCardProps) => {
-  const [expanded, setExpanded] = useState<Section | null>(null);
+  const [expandedSections, setExpandedSections] = useState<Section[]>([]);
 
   const toggle = (section: Section) => {
-    setExpanded(expanded === section ? null : section);
+    setExpandedSections((prev) =>
+      prev.includes(section) ? prev.filter((item) => item !== section) : [...prev, section],
+    );
   };
 
   const getContent = (section: Section): string => {
@@ -71,12 +73,12 @@ const ChunkCard = ({ chunk }: ChunkCardProps) => {
             >
               <ChevronRight
                 className={`h-3 w-3 transition-transform duration-200 ${
-                  expanded === section ? "rotate-90" : ""
+                  expandedSections.includes(section) ? "rotate-90" : ""
                 }`}
               />
               {SECTION_LABELS[section]}
             </button>
-            {expanded === section && (
+            {expandedSections.includes(section) && (
               <div className="px-4 pb-3 animate-fade-in">
                 <pre
                   className={`text-xs leading-relaxed p-3 rounded bg-secondary/50 overflow-x-auto ${

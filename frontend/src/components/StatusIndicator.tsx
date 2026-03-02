@@ -5,6 +5,11 @@ interface StatusIndicatorProps {
 const StatusIndicator = ({ status }: StatusIndicatorProps) => {
   const getStatusColor = () => {
     switch (status) {
+      case "segmented":
+      case "normalized":
+      case "fhir_structured":
+      case "postcoord":
+        return "bg-status-warning";
       case "snomed_coded":
         return "bg-status-success";
       case "categorized":
@@ -18,6 +23,14 @@ const StatusIndicator = ({ status }: StatusIndicatorProps) => {
 
   const getLabel = () => {
     switch (status) {
+      case "segmented":
+        return "Segmentado";
+      case "normalized":
+        return "Normalizado";
+      case "fhir_structured":
+        return "FHIR";
+      case "postcoord":
+        return "SNOMED";
       case "snomed_coded":
         return "Codificado";
       case "categorized":

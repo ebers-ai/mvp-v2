@@ -26,6 +26,7 @@ data/vector.zip
 data/vectors
 # Logs
 *.log
+sql3.lite
 
 # -------------------------------
 # IDE / sistema
