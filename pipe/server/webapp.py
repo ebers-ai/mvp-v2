@@ -19,12 +19,12 @@ from pipe.agent.runtime_status import (
 from langchain_core.messages import HumanMessage, AIMessage  # <-- IMPORTANTE
 
 app = FastAPI(title="Clinical Chat (LangGraph puro)")
+
+FRONTEND_URL = os.getenv("FRONTEND_URL")
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "https://mvp-v2-97an.vercel.app",
-        "https://mvp-v2-97an-git-main-databox-ai.vercel.app",
-    ],
+    allow_origins=[FRONTEND_URL],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
