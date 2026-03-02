@@ -1,6 +1,7 @@
 from __future__ import annotations
+from dotenv import load_dotenv
+load_dotenv()
 from typing import Optional
-
 from pipe.agent.state import ClinicalState
 from langgraph.graph import StateGraph, END
 from langgraph.checkpoint.memory import MemorySaver  # pode até deixar pra uso futuro

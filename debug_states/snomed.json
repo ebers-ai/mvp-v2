@@ -1,0 +1,652 @@
+{
+  "clinical_text_raw": "MEDICINA INTERNA ##\n\nEDERSON PEREIRA SENNA, 46 anos\nE-HNSC 29/10 | MEI 31/10\nRegistro: 26018527\n\nPRÉVIO:\n# Cirurgia de hérnia inguinal bilateral há 2 anos\n# Nega comorbidades\n# Nega alergias\n\nHDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo. Nega dispneia, dor torácica ou outras queixas no momento. Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação. Realizou viagem de voo recente para visitar a mãe internada nesta instituição.\n\nATUAL \n# Tromboses pós viagem aérea- a/e\n# TVP em MIE \n> Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea.\n# TEP bilateral \n> AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda. Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica.\n# Trombose vasos ilíacos e femorais a E \n> AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda.\n\nSubjetivo:\nEncontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente. Paciente relata melhora importante de edema MIE. Relata lesões eritematosas em pé esquerdo e em região plantar a direita. Nega prurido associado, nega episódios semelhantes prévios, nega traumas. \n\nObjetivo:\nBEG, LOC, mucosas hipocoradas, afebril\nSV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA \nAP: MVUD, SRA\nAC: RR 2T BNF\nABD: distendido, RHA+, sem dor à palpação\nExt: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável\n\nImpressão:\nPaciente interna devido edema assimétrico em MMII. Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais . No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica. \n\nConduta:\n-Solicito labs \n- Ag consultoria de cx vascular \n- Ajusto dese de anticoagulação conforme peso de paciente \n- Manter membro elevado\n- Em caso de instabilidade Bipar plantão MEI\n",
+  "clinical_text": "<PHI_0001>, 46 anos\nE-<PHI_0002> 29/10 | MEI 31/10\nRegistro: <PHI_0003>\n\n# Cirurgia de hérnia inguinal bilateral há 2 anos\n# Nega comorbidades\n# Nega alergias\npaciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo. Nega dispneia, dor torácica ou outras queixas no momento. Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação. Realizou viagem de voo recente para visitar a <PHI_0001> internada nesta <PHI_0002>.\n# Tromboses pós viagem aérea- a/e\n# TVP em MIE\n> Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea.\n# TEP bilateral\n> AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda. Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica.\n# Trombose vasos ilíacos e femorais a E\n> AngioTC <PHI_0001>: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda.\nEncontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente. Paciente relata melhora importante de edema MIE. Relata lesões eritematosas em pé esquerdo e em região plantar a direita. Nega prurido associado, nega episódios semelhantes prévios, nega traumas.\n<PHI_0001>, <PHI_0002>, mucosas hipocoradas, afebril\nSV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA\nAP: MVUD, SRA\nAC: RR 2T BNF\nABD: distendido, RHA+, sem dor à palpação\nExt: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável\nPaciente interna devido edema assimétrico em MMII. Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais . No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.\n-Solicito labs\n- <PHI_0001>\n- Ajusto dese de anticoagulação conforme peso de paciente\n- Manter membro elevado\n- Em caso de instabilidade <PHI_0002>",
+  "blocos": [
+    {
+      "titulo_detectado": "MEDICINA INTERNA ##",
+      "linhas": [
+        "<PHI_0001>, 46 anos",
+        "E-<PHI_0002> 29/10 | MEI 31/10",
+        "Registro: <PHI_0003>",
+        ""
+      ]
+    },
+    {
+      "titulo_detectado": "PRÉVIO:",
+      "linhas": [
+        "# Cirurgia de hérnia inguinal bilateral há 2 anos",
+        "# Nega comorbidades",
+        "# Nega alergias"
+      ]
+    },
+    {
+      "titulo_detectado": "HDA 29/10:",
+      "linhas": [
+        "paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo. Nega dispneia, dor torácica ou outras queixas no momento. Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação. Realizou viagem de voo recente para visitar a <PHI_0001> internada nesta <PHI_0002>."
+      ]
+    },
+    {
+      "titulo_detectado": "ATUAL",
+      "linhas": [
+        "# Tromboses pós viagem aérea- a/e",
+        "# TVP em MIE",
+        "> Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea.",
+        "# TEP bilateral",
+        "> AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda. Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica.",
+        "# Trombose vasos ilíacos e femorais a E",
+        "> AngioTC <PHI_0001>: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda."
+      ]
+    },
+    {
+      "titulo_detectado": "Subjetivo:",
+      "linhas": [
+        "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente. Paciente relata melhora importante de edema MIE. Relata lesões eritematosas em pé esquerdo e em região plantar a direita. Nega prurido associado, nega episódios semelhantes prévios, nega traumas."
+      ]
+    },
+    {
+      "titulo_detectado": "Objetivo:",
+      "linhas": [
+        "<PHI_0001>, <PHI_0002>, mucosas hipocoradas, afebril",
+        "SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA",
+        "AP: MVUD, SRA",
+        "AC: RR 2T BNF",
+        "ABD: distendido, RHA+, sem dor à palpação",
+        "Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável"
+      ]
+    },
+    {
+      "titulo_detectado": "Impressão:",
+      "linhas": [
+        "Paciente interna devido edema assimétrico em MMII. Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais . No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica."
+      ]
+    },
+    {
+      "titulo_detectado": "Conduta:",
+      "linhas": [
+        "-Solicito labs",
+        "- <PHI_0001>",
+        "- Ajusto dese de anticoagulação conforme peso de paciente",
+        "- Manter membro elevado",
+        "- Em caso de instabilidade <PHI_0002>"
+      ]
+    }
+  ],
+  "messages": [],
+  "chunks": [
+    {
+      "id": 0,
+      "paragrafo": "Medicina Interna ##",
+      "raw": "['<PHI_0001>, 46 anos', 'E-<PHI_0002> 29/10 | MEI 31/10', 'Registro: <PHI_0003>', '']",
+      "anon": ", 46 anos E- 29/10 | MEI 31/10 Registro:",
+      "normalized": ", 46 anos Evolução- 29/10 | Melhora do Estado Inicial 31/10 Registro:",
+      "clinical_category": "Non-Clinical",
+      "concepts_text": "",
+      "fhir_structured": {},
+      "primary_snomed": {},
+      "status": "normalized",
+      "error": null
+    },
+    {
+      "id": 1,
+      "paragrafo": "Prévio:",
+      "raw": "['# Cirurgia de hérnia inguinal bilateral há 2 anos', '# Nega comorbidades', '# Nega alergias']",
+      "anon": "# Cirurgia de hérnia inguinal bilateral há 2 anos # Nega comorbidades # Nega alergias",
+      "normalized": "# Cirurgia de hérnia inguinal bilateral há 2 anos # Nega comorbidades # Nega alergias",
+      "clinical_category": "Clinical",
+      "concepts_text": "Bilateral inguinal hernia surgery (procedure)\nAbsence of comorbidities (finding)\nAbsence of allergies (finding)",
+      "fhir_structured": {},
+      "primary_snomed": {
+        "codings": [
+          {
+            "code": "89548004",
+            "display": "Bilateral inguinal hernia surgery (procedure)",
+            "full": "89548004 | Bilateral inguinal hernia surgery (procedure) |"
+          },
+          {
+            "code": "300178009",
+            "display": "Absence of comorbidities (finding)",
+            "full": "300178009 | Absence of comorbidities (finding) |"
+          },
+          {
+            "code": "137650007",
+            "display": "Absence of allergies (finding)",
+            "full": "137650007 | Absence of allergies (finding) |"
+          }
+        ],
+        "count": 3
+      },
+      "status": "snomed_coded",
+      "error": null
+    },
+    {
+      "id": 2,
+      "paragrafo": "História da Doença Atual 29/10:",
+      "raw": "['paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo. Nega dispneia, dor torácica ou outras queixas no momento. Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação. Realizou viagem de voo recente para visitar a <PHI_0001> internada nesta <PHI_0002>.']",
+      "anon": "paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo . Nega dispneia, dor torácica ou outras queixas no momento .",
+      "normalized": "paciente procura atendimento por dor intensa associada a edema em Membro Inferior Esquerdo, de início há 2 dias, com quadro progressivo . Nega dispneia, dor torácica ou outras queixas no momento .",
+      "clinical_category": "Clinical",
+      "concepts_text": "Intense pain (finding)\nEdema (finding)\nLeft lower limb (body structure)\nProgressive condition (finding)\nDyspnea (finding)\nChest pain (finding)",
+      "fhir_structured": {},
+      "primary_snomed": {
+        "codings": [
+          {
+            "code": "367206007",
+            "display": "Intense pain (finding)",
+            "full": "367206007 | Intense pain (finding) |"
+          },
+          {
+            "code": "423666004",
+            "display": "Edema (finding)",
+            "full": "423666004 | Edema (finding) |"
+          },
+          {
+            "code": "744847008",
+            "display": "Left lower limb (body structure)",
+            "full": "744847008 | Left lower limb (body structure) |"
+          },
+          {
+            "code": "255314001",
+            "display": "Progressive condition (finding)",
+            "full": "255314001 | Progressive condition (finding) |"
+          },
+          {
+            "code": "49233005",
+            "display": "Dyspnea (finding)",
+            "full": "49233005 | Dyspnea (finding) |"
+          },
+          {
+            "code": "139228007",
+            "display": "Chest pain (finding)",
+            "full": "139228007 | Chest pain (finding) |"
+          }
+        ],
+        "count": 6
+      },
+      "status": "snomed_coded",
+      "error": null
+    },
+    {
+      "id": 3,
+      "paragrafo": "História da Doença Atual 29/10:",
+      "raw": "['paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo. Nega dispneia, dor torácica ou outras queixas no momento. Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação. Realizou viagem de voo recente para visitar a <PHI_0001> internada nesta <PHI_0002>.']",
+      "anon": "Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação . Realizou viagem de voo recente para visitar a internada nesta .",
+      "normalized": "Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação . Realizou viagem de voo recente para visitar a internada nesta .",
+      "clinical_category": "Clinical",
+      "concepts_text": "Absence of defecation (finding)\nConstipation (disorder)\nRecent hospital admission (procedure)\nAir travel (event)",
+      "fhir_structured": {},
+      "primary_snomed": {
+        "codings": [
+          {
+            "code": "76499000",
+            "display": "Absence of defecation (finding)",
+            "full": "76499000 | Absence of defecation (finding) |"
+          },
+          {
+            "code": "236069009",
+            "display": "Constipation (disorder)",
+            "full": "236069009 | Constipation (disorder) |"
+          },
+          {
+            "code": "32485007",
+            "display": "Recent hospital admission (procedure)",
+            "full": "32485007 | Recent hospital admission (procedure) |"
+          },
+          {
+            "code": "445000002",
+            "display": "Air travel (event)",
+            "full": "445000002 | Air travel (event) |"
+          }
+        ],
+        "count": 4
+      },
+      "status": "snomed_coded",
+      "error": null
+    },
+    {
+      "id": 4,
+      "paragrafo": "Atual",
+      "raw": "['# Tromboses pós viagem aérea- a/e', '# TVP em MIE', '> Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea.', '# TEP bilateral', '> AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda. Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica.', '# Trombose vasos ilíacos e femorais a E', '> AngioTC <PHI_0001>: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda.']",
+      "anon": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea. # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda .",
+      "normalized": "# Tromboses pós viagem aérea- acima e abaixo # Trombose Venosa Profunda em Membro Inferior Esquerdo > Ecografia com Doppler de Membro Inferior Esquerdo: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea. # Tromboembolismo Pulmonar bilateral > Angiotomografia Computadorizada pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda.",
+      "clinical_category": "Diagnostics",
+      "concepts_text": "Air travel-related thrombosis (disorder)\nDeep Vein Thrombosis in Left Lower Limb (disorder)\nDoppler Ultrasound of Left Lower Limb (procedure)\nCommon femoral vein thrombosis (disorder)\nSuperficial femoral vein thrombosis (disorder)\nDeep femoral vein thrombosis (disorder)\nPopliteal vein thrombosis (disorder)\nBilateral Pulmonary Thromboembolism (disorder)\nComputed Tomography Angiography of the lung (procedure)",
+      "fhir_structured": {},
+      "primary_snomed": {
+        "codings": [
+          {
+            "code": "366830006",
+            "display": "Air travel-related thrombosis (disorder)",
+            "full": "366830006 | Air travel-related thrombosis (disorder) |"
+          },
+          {
+            "code": "15711401000119105",
+            "display": "Deep Vein Thrombosis in Left Lower Limb (disorder)",
+            "full": "15711401000119105 | Deep Vein Thrombosis in Left Lower Limb (disorder) |"
+          },
+          {
+            "code": "449922004",
+            "display": "Doppler Ultrasound of Left Lower Limb (procedure)",
+            "full": "449922004 | Doppler Ultrasound of Left Lower Limb (procedure) |"
+          },
+          {
+            "code": "155492003",
+            "display": "Common femoral vein thrombosis (disorder)",
+            "full": "155492003 | Common femoral vein thrombosis (disorder) |"
+          },
+          {
+            "code": "275517008",
+            "display": "Superficial femoral vein thrombosis (disorder)",
+            "full": "275517008 | Superficial femoral vein thrombosis (disorder) |"
+          },
+          {
+            "code": "710167004",
+            "display": "Deep femoral vein thrombosis (disorder)",
+            "full": "710167004 | Deep femoral vein thrombosis (disorder) |"
+          },
+          {
+            "code": "87239004",
+            "display": "Popliteal vein thrombosis (disorder)",
+            "full": "87239004 | Popliteal vein thrombosis (disorder) |"
+          },
+          {
+            "code": "707412000",
+            "display": "Bilateral Pulmonary Thromboembolism (disorder)",
+            "full": "707412000 | Bilateral Pulmonary Thromboembolism (disorder) |"
+          },
+          {
+            "code": "169034002",
+            "display": "Computed Tomography Angiography of the lung (procedure)",
+            "full": "169034002 | Computed Tomography Angiography of the lung (procedure) |"
+          }
+        ],
+        "count": 9
+      },
+      "status": "snomed_coded",
+      "error": null
+    },
+    {
+      "id": 5,
+      "paragrafo": "Atual",
+      "raw": "['# Tromboses pós viagem aérea- a/e', '# TVP em MIE', '> Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea.', '# TEP bilateral', '> AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda. Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica.', '# Trombose vasos ilíacos e femorais a E', '> AngioTC <PHI_0001>: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda.']",
+      "anon": "Também há trombos segmentares para o lobo inferior direito . Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica. # Trombose vasos ilíacos e femorais a E > AngioTC : Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita . Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "normalized": "Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica. # Trombose vasos ilíacos e femorais a Esquerda > Angiografia por Tomografia Computadorizada: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "clinical_category": "Diagnostics",
+      "concepts_text": "Segmental thrombus (finding)\nRight lower lobe (body structure)\nOpacity (finding)\nSoft tissue density (observable entity)\nIliac vessel thrombosis (disorder)\nFemoral vessel thrombosis (disorder)\nComputed Tomography Angiography (procedure)\nPartial subtotal thrombosis of the inferior vena cava (disorder)\nPartial thrombosis of the right common iliac vein (disorder)\nComplete thrombosis of the left iliac and femoral veins (disorder)",
+      "fhir_structured": {},
+      "primary_snomed": {
+        "codings": [
+          {
+            "code": "418727003",
+            "display": "Segmental thrombus (finding)",
+            "full": "418727003 | Segmental thrombus (finding) |"
+          },
+          {
+            "code": "729741008",
+            "display": "Right lower lobe (body structure)",
+            "full": "729741008 | Right lower lobe (body structure) |"
+          },
+          {
+            "code": "127361004",
+            "display": "Opacity (finding)",
+            "full": "127361004 | Opacity (finding) |"
+          },
+          {
+            "code": "181607009",
+            "display": "Soft tissue density (observable entity)",
+            "full": "181607009 | Soft tissue density (observable entity) |"
+          },
+          {
+            "code": "297152004",
+            "display": "Iliac vessel thrombosis (disorder)",
+            "full": "297152004 | Iliac vessel thrombosis (disorder) |"
+          },
+          {
+            "code": "52156004",
+            "display": "Femoral vessel thrombosis (disorder)",
+            "full": "52156004 | Femoral vessel thrombosis (disorder) |"
+          },
+          {
+            "code": "371575001",
+            "display": "Computed Tomography Angiography (procedure)",
+            "full": "371575001 | Computed Tomography Angiography (procedure) |"
+          },
+          {
+            "code": "15712441000119103",
+            "display": "Partial subtotal thrombosis of the inferior vena cava (disorder)",
+            "full": "15712441000119103 | Partial subtotal thrombosis of the inferior vena cava (disorder) |"
+          },
+          {
+            "code": "293481000119109",
+            "display": "Partial thrombosis of the right common iliac vein (disorder)",
+            "full": "293481000119109 | Partial thrombosis of the right common iliac vein (disorder) |"
+          },
+          {
+            "code": "293481000119109",
+            "display": "Complete thrombosis of the left iliac and femoral veins (disorder)",
+            "full": "293481000119109 | Complete thrombosis of the left iliac and femoral veins (disorder) |"
+          }
+        ],
+        "count": 10
+      },
+      "status": "snomed_coded",
+      "error": null
+    },
+    {
+      "id": 6,
+      "paragrafo": "Subjetivo:",
+      "raw": "['Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente. Paciente relata melhora importante de edema MIE. Relata lesões eritematosas em pé esquerdo e em região plantar a direita. Nega prurido associado, nega episódios semelhantes prévios, nega traumas.']",
+      "anon": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente. Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita.",
+      "normalized": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente. Paciente relata melhora importante de edema em Membros Inferiores Esquerdos. Relata lesões eritematosas em pé esquerdo e em região plantar a direita.",
+      "clinical_category": "Clinical",
+      "concepts_text": "Patient encounter (procedure)\nHospital bed (body structure)\nUnaccompanied (finding)\nConsciousness clear (finding)\nOrientation normal (finding)\nBreathing normally (finding)\nImprovement (finding)\nEdema of lower limb (disorder)\nErythematous lesion (disorder)\nLeft foot (body structure)\nRight plantar region (body structure)",
+      "fhir_structured": {},
+      "primary_snomed": {
+        "codings": [
+          {
+            "code": "308335008",
+            "display": "Patient encounter (procedure)",
+            "full": "308335008 | Patient encounter (procedure) |"
+          },
+          {
+            "code": "469682009",
+            "display": "Hospital bed (body structure)",
+            "full": "469682009 | Hospital bed (body structure) |"
+          },
+          {
+            "code": "262241003",
+            "display": "Unaccompanied (finding)",
+            "full": "262241003 | Unaccompanied (finding) |"
+          },
+          {
+            "code": "248221007",
+            "display": "Consciousness clear (finding)",
+            "full": "248221007 | Consciousness clear (finding) |"
+          },
+          {
+            "code": "301921008",
+            "display": "Orientation normal (finding)",
+            "full": "301921008 | Orientation normal (finding) |"
+          },
+          {
+            "code": "139213007",
+            "display": "Breathing normally (finding)",
+            "full": "139213007 | Breathing normally (finding) |"
+          },
+          {
+            "code": "152877003",
+            "display": "Improvement (finding)",
+            "full": "152877003 | Improvement (finding) |"
+          },
+          {
+            "code": "312836001",
+            "display": "Edema of lower limb (disorder)",
+            "full": "312836001 | Edema of lower limb (disorder) |"
+          },
+          {
+            "code": "200726000",
+            "display": "Erythematous lesion (disorder)",
+            "full": "200726000 | Erythematous lesion (disorder) |"
+          },
+          {
+            "code": "761970008",
+            "display": "Left foot (body structure)",
+            "full": "761970008 | Left foot (body structure) |"
+          },
+          {
+            "code": "372225004",
+            "display": "Right plantar region (body structure)",
+            "full": "372225004 | Right plantar region (body structure) |"
+          }
+        ],
+        "count": 11
+      },
+      "status": "snomed_coded",
+      "error": null
+    },
+    {
+      "id": 7,
+      "paragrafo": "Subjetivo:",
+      "raw": "['Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente. Paciente relata melhora importante de edema MIE. Relata lesões eritematosas em pé esquerdo e em região plantar a direita. Nega prurido associado, nega episódios semelhantes prévios, nega traumas.']",
+      "anon": "Nega prurido associado, nega episódios semelhantes prévios, nega traumas.",
+      "normalized": "Nega prurido associado, nega episódios semelhantes prévios, nega traumas.",
+      "clinical_category": "Clinical",
+      "concepts_text": "Pruritus (finding)\nTrauma (event)",
+      "fhir_structured": {},
+      "primary_snomed": {
+        "codings": [
+          {
+            "code": "271588004",
+            "display": "Pruritus (finding)",
+            "full": "271588004 | Pruritus (finding) |"
+          },
+          {
+            "code": "1332133006",
+            "display": "Trauma (event)",
+            "full": "1332133006 | Trauma (event) |"
+          }
+        ],
+        "count": 2
+      },
+      "status": "snomed_coded",
+      "error": null
+    },
+    {
+      "id": 8,
+      "paragrafo": "Objetivo:",
+      "raw": "['<PHI_0001>, <PHI_0002>, mucosas hipocoradas, afebril', 'SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA', 'AP: MVUD, SRA', 'AC: RR 2T BNF', 'ABD: distendido, RHA+, sem dor à palpação', 'Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável']",
+      "anon": ", , mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF ABD: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "normalized": ", , mucosas hipocoradas, afebril Sinais Vitais 24 Horas: Pressão Arterial Sistólica 95 - 108 | Pressão Arterial Diastólica 60 - 70 | Frequência Cardíaca 80 - 87 | eupneico | afebril | saturação de Oxigênio 93-97% Ar Ambiente Aparelho Pulmonar: Murmúrio Vesicular Unilateral Direito, sem Ruídos Adventícios Aparelho Cardiovascular: Ritmo Regular em 2 Tempos, Bulhas Normofonéticas Abdomen: distendido, Ruídos Hidroaéreos presentes, sem dor à palpação Extremidades: quentes, bem perfundidas; Membro Inferior Esquerdo aquecido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "clinical_category": "Diagnostics",
+      "concepts_text": "Pallor (finding)\nAfebrile (finding)\nSystolic blood pressure measurement (observable entity)\nDiastolic blood pressure measurement (observable entity)\nHeart rate measurement (observable entity)\nEupnea (finding)\nOxygen saturation measurement (observable entity)\nUnilateral vesicular breath sounds (finding)\nRegular heart rhythm (finding)\nAbdominal distension (finding)\nBowel sounds present (finding)\nWarm extremities (finding)\nLower limb edema (finding)",
+      "fhir_structured": {},
+      "primary_snomed": {
+        "codings": [
+          {
+            "code": "158254001",
+            "display": "Pallor (finding)",
+            "full": "158254001 | Pallor (finding) |"
+          },
+          {
+            "code": "11421009",
+            "display": "Afebrile (finding)",
+            "full": "11421009 | Afebrile (finding) |"
+          },
+          {
+            "code": "716579001",
+            "display": "Systolic blood pressure measurement (observable entity)",
+            "full": "716579001 | Systolic blood pressure measurement (observable entity) |"
+          },
+          {
+            "code": "716632005",
+            "display": "Diastolic blood pressure measurement (observable entity)",
+            "full": "716632005 | Diastolic blood pressure measurement (observable entity) |"
+          },
+          {
+            "code": "310612008",
+            "display": "Heart rate measurement (observable entity)",
+            "full": "310612008 | Heart rate measurement (observable entity) |"
+          },
+          {
+            "code": "81458001",
+            "display": "Eupnea (finding)",
+            "full": "81458001 | Eupnea (finding) |"
+          },
+          {
+            "code": "390770009",
+            "display": "Oxygen saturation measurement (observable entity)",
+            "full": "390770009 | Oxygen saturation measurement (observable entity) |"
+          },
+          {
+            "code": "77047003",
+            "display": "Unilateral vesicular breath sounds (finding)",
+            "full": "77047003 | Unilateral vesicular breath sounds (finding) |"
+          },
+          {
+            "code": "788877005",
+            "display": "Regular heart rhythm (finding)",
+            "full": "788877005 | Regular heart rhythm (finding) |"
+          },
+          {
+            "code": "41931001",
+            "display": "Abdominal distension (finding)",
+            "full": "41931001 | Abdominal distension (finding) |"
+          },
+          {
+            "code": "274612001",
+            "display": "Bowel sounds present (finding)",
+            "full": "274612001 | Bowel sounds present (finding) |"
+          },
+          {
+            "code": "248420006",
+            "display": "Warm extremities (finding)",
+            "full": "248420006 | Warm extremities (finding) |"
+          },
+          {
+            "code": "449707004",
+            "display": "Lower limb edema (finding)",
+            "full": "449707004 | Lower limb edema (finding) |"
+          }
+        ],
+        "count": 13
+      },
+      "status": "snomed_coded",
+      "error": null
+    },
+    {
+      "id": 9,
+      "paragrafo": "Impressão:",
+      "raw": "['Paciente interna devido edema assimétrico em MMII. Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais . No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.']",
+      "anon": "Paciente interna devido edema assimétrico em MMII . Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "normalized": "Paciente interna devido edema assimétrico em Membros Inferiores . Constatado Trombose Venosa Profunda extenso de Membro Inferior Esquerdo, além de Tromboembolismo Pulmonar extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "clinical_category": "Clinical",
+      "concepts_text": "Hospital admission (procedure)\nAsymmetric edema (finding)\nLower limb structure (body structure)\nDeep Vein Thrombosis (disorder)\nLeft lower limb structure (body structure)\nPulmonary Embolism (disorder)\nIliac vessel thrombosis (disorder)\nFemoral vessel thrombosis (disorder)",
+      "fhir_structured": {},
+      "primary_snomed": {
+        "codings": [
+          {
+            "code": "32485007",
+            "display": "Hospital admission (procedure)",
+            "full": "32485007 | Hospital admission (procedure) |"
+          },
+          {
+            "code": "445054000",
+            "display": "Asymmetric edema (finding)",
+            "full": "445054000 | Asymmetric edema (finding) |"
+          },
+          {
+            "code": "281244004",
+            "display": "Lower limb structure (body structure)",
+            "full": "281244004 | Lower limb structure (body structure) |"
+          },
+          {
+            "code": "710167004",
+            "display": "Deep Vein Thrombosis (disorder)",
+            "full": "710167004 | Deep Vein Thrombosis (disorder) |"
+          },
+          {
+            "code": "744847008",
+            "display": "Left lower limb structure (body structure)",
+            "full": "744847008 | Left lower limb structure (body structure) |"
+          },
+          {
+            "code": "280964006",
+            "display": "Pulmonary Embolism (disorder)",
+            "full": "280964006 | Pulmonary Embolism (disorder) |"
+          },
+          {
+            "code": "297152004",
+            "display": "Iliac vessel thrombosis (disorder)",
+            "full": "297152004 | Iliac vessel thrombosis (disorder) |"
+          },
+          {
+            "code": "52156004",
+            "display": "Femoral vessel thrombosis (disorder)",
+            "full": "52156004 | Femoral vessel thrombosis (disorder) |"
+          }
+        ],
+        "count": 8
+      },
+      "status": "snomed_coded",
+      "error": null
+    },
+    {
+      "id": 10,
+      "paragrafo": "Impressão:",
+      "raw": "['Paciente interna devido edema assimétrico em MMII. Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais . No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.']",
+      "anon": "No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.",
+      "normalized": "No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.",
+      "clinical_category": "Clinical",
+      "concepts_text": "Anticoagulation therapy (procedure)\nClinical stability (finding)\nHemodynamic stability (finding)\nEtiological investigation (procedure)",
+      "fhir_structured": {},
+      "primary_snomed": {
+        "codings": [
+          {
+            "code": "51167001",
+            "display": "Anticoagulation therapy (procedure)",
+            "full": "51167001 | Anticoagulation therapy (procedure) |"
+          },
+          {
+            "code": "139894006",
+            "display": "Clinical stability (finding)",
+            "full": "139894006 | Clinical stability (finding) |"
+          },
+          {
+            "code": "422773005",
+            "display": "Hemodynamic stability (finding)",
+            "full": "422773005 | Hemodynamic stability (finding) |"
+          },
+          {
+            "code": "252142004",
+            "display": "Etiological investigation (procedure)",
+            "full": "252142004 | Etiological investigation (procedure) |"
+          }
+        ],
+        "count": 4
+      },
+      "status": "snomed_coded",
+      "error": null
+    },
+    {
+      "id": 11,
+      "paragrafo": "Conduta:",
+      "raw": "['-Solicito labs', '- <PHI_0001>', '- Ajusto dese de anticoagulação conforme peso de paciente', '- Manter membro elevado', '- Em caso de instabilidade <PHI_0002>']",
+      "anon": "-Solicito labs - - Ajusto dese de anticoagulação conforme peso de paciente - Manter membro elevado - Em caso de instabilidade",
+      "normalized": "-Solicito laboratórios - - Ajusto dose de anticoagulação conforme peso de paciente - Manter membro elevado - Em caso de instabilidade",
+      "clinical_category": "Clinical",
+      "concepts_text": "Laboratory procedure (procedure)\nAdjustment of anticoagulation dosage (procedure)\nBody weight (observable entity)\nElevation of limb (procedure)\nInstability (finding)",
+      "fhir_structured": {},
+      "primary_snomed": {
+        "codings": [
+          {
+            "code": "397820001",
+            "display": "Laboratory procedure (procedure)",
+            "full": "397820001 | Laboratory procedure (procedure) |"
+          },
+          {
+            "code": "309633003",
+            "display": "Adjustment of anticoagulation dosage (procedure)",
+            "full": "309633003 | Adjustment of anticoagulation dosage (procedure) |"
+          },
+          {
+            "code": "27113001",
+            "display": "Body weight (observable entity)",
+            "full": "27113001 | Body weight (observable entity) |"
+          },
+          {
+            "code": "449680007",
+            "display": "Elevation of limb (procedure)",
+            "full": "449680007 | Elevation of limb (procedure) |"
+          },
+          {
+            "code": "250108003",
+            "display": "Instability (finding)",
+            "full": "250108003 | Instability (finding) |"
+          }
+        ],
+        "count": 5
+      },
+      "status": "snomed_coded",
+      "error": null
+    }
+  ]
+}

@@ -2,11 +2,13 @@ import os
 import numpy as np
 import psycopg2
 from sentence_transformers import SentenceTransformer
+from dotenv import load_dotenv
 
+load_dotenv()
 # -------------------------------------------------
 # Config
 # -------------------------------------------------
-DATABASE_URL = os.environ["DATABASE_URL"]
+DATABASE_URL_VECTOR = os.environ["DATABASE_URL_VECTOR"]
 
 _ST_MODEL: SentenceTransformer | None = None
 
@@ -48,7 +50,7 @@ def search_snomed_embeddings(
     # Esta string virá formatada como '[v1, v2, ...]'
     vector_literal = _to_pgvector_literal(embeddings)
 
-    conn = psycopg2.connect(DATABASE_URL)
+    conn = psycopg2.connect(DATABASE_URL_VECTOR)
     cur = conn.cursor()
 
     if distance_threshold is None:

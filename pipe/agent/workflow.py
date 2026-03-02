@@ -15,6 +15,8 @@ from pipe.agent.state import ClinicalState
 from pipe.agent.prompts import (NORMALIZE_PROMPT)
 from pipe.agent.constants import (FHIR_CATEGORY_TO_RESOURCE)
 
+
+
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_experimental.text_splitter import SemanticChunker
 
@@ -99,7 +101,7 @@ def preprocess(state: ClinicalState) -> ClinicalState:
             print("⚠️ Tool segmentar_em_blocos_ia retornou sucesso mas sem blocos.")
             
     except Exception as e:
-        print(f"❌ Erro crítico na Tool de IA: {e}")
+        print(f"Erro crítico na Tool de IA: {e}")
         blocos = []
    
     # 4. ESTRATÉGIA DE FALLBACK (O "Pulo do Gato")
