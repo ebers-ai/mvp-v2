@@ -21,8 +21,10 @@ from langchain_core.messages import HumanMessage, AIMessage  # <-- IMPORTANTE
 app = FastAPI(title="Clinical Chat (LangGraph puro)")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
-    allow_credentials=False,
+    allow_origins=[
+        "https://mvp-v2-97an.vercel.app",
+    ],
+    allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
