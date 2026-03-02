@@ -20,7 +20,7 @@ from langchain_core.messages import HumanMessage, AIMessage  # <-- IMPORTANTE
 
 app = FastAPI(title="Clinical Chat (LangGraph puro)")
 
-FRONTEND_URL = os.getenv("FRONTEND_URL")
+FRONTEND_URL = "https://mvp-v2-97an.vercel.app"
 
 app.add_middleware(
     CORSMiddleware,
