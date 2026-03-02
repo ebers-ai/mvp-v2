@@ -5,16 +5,14 @@ import TreeView from "./TreeView";
 import { FolderTree, Send, Workflow } from "lucide-react";
 import { useIsMobile } from "@/hooks/use-mobile";
 import {
-  fetchPipelineStatus,
   PipelineRuntimeStatus,
-  processPipelineInput,
-  waitLatestPipelineState,
 } from "@/lib/api";
 import {
-  createThreadHistoryEntry,
-  getThreadHistoryEntry,
-  upsertThreadHistoryEntry,
-} from "@/lib/threadHistory";
+  getPipelineRuntimeState,
+  startPipelineExecution,
+  subscribePipelineRuntime,
+} from "@/lib/pipelineRuntime";
+import { getThreadHistoryEntry } from "@/lib/threadHistory";
 
 type ViewMode = "pipeline" | "tree";
 
@@ -28,8 +26,8 @@ const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
   const [data, setData] = useState<ClinicalData | null>(null);
   const [processed, setProcessed] = useState(false);
   const [submittedTexts, setSubmittedTexts] = useState<string[]>([]);
-  const [isLoading, setIsLoading] = useState(false);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
+  const [runtime, setRuntime] = useState(getPipelineRuntimeState());
   const [pipelineStatus, setPipelineStatus] = useState<PipelineRuntimeStatus | null>(null);
   const isMobile = useIsMobile();
 
@@ -61,82 +59,57 @@ const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
     });
   }, [initialThreadId]);
 
+  useEffect(() => {
+    return subscribePipelineRuntime((snapshot, event) => {
+      setRuntime(snapshot);
+
+      const isCurrentThreadRuntime =
+        !!snapshot.sessionId &&
+        ((initialThreadId && snapshot.sessionId === initialThreadId) || !initialThreadId);
+
+      if (isCurrentThreadRuntime) {
+        setPipelineStatus(snapshot.status);
+      }
+
+      if (event?.type === "started" && isCurrentThreadRuntime && snapshot.inputPreview) {
+        setSubmittedTexts((prev) => [...prev, snapshot.inputPreview as string]);
+        setErrorMessage(null);
+      }
+
+      if (event?.type === "completed") {
+        const entry = getThreadHistoryEntry(event.sessionId);
+        if (entry && ((initialThreadId && entry.id === initialThreadId) || !initialThreadId)) {
+          setData(entry.data);
+          setProcessed(true);
+          setSubmittedTexts([entry.inputPreview]);
+          setErrorMessage(null);
+        }
+      }
+
+      if (event?.type === "error" && isCurrentThreadRuntime) {
+        setErrorMessage(event.error);
+      }
+    });
+  }, [initialThreadId]);
+
   const handleProcess = async () => {
     const trimmedInput = inputText.trim();
     if (!trimmedInput) return;
 
-    const executionId = `web:${crypto.randomUUID()}`;
-    const startedAt = Date.now();
-
-    setIsLoading(true);
-    setErrorMessage(null);
-    setPipelineStatus({
-      session_id: executionId,
-      status: "running",
-      stage: "preprocess",
-      action: "Iniciando pipeline",
-      progress: 0,
-      error: null,
-      updated_at: new Date().toISOString(),
-    });
-    setSubmittedTexts((prev) => [...prev, trimmedInput]);
-
-    let stopPolling = false;
-    const statusPolling = (async () => {
-      while (!stopPolling) {
-        try {
-          const status = await fetchPipelineStatus(executionId);
-          setPipelineStatus(status);
-          if (status.status === "completed" || status.status === "error") {
-            break;
-          }
-        } catch {
-          // mantém polling até o processamento terminar
-        }
-        await new Promise((resolve) => setTimeout(resolve, 350));
-      }
-    })();
-
     try {
-      await processPipelineInput(trimmedInput, executionId);
-      const finalStatus = await fetchPipelineStatus(executionId);
-      setPipelineStatus(finalStatus);
-      const latestData = await waitLatestPipelineState(executionId);
-      if (!latestData) {
-        throw new Error("A pipeline foi executada, mas não retornou estado persistido para esta sessão.");
-      }
-
-      const durationMs = Date.now() - startedAt;
-      const historyEntry = createThreadHistoryEntry({
-        id: executionId,
+      startPipelineExecution({
         input: trimmedInput,
-        durationMs,
-        data: latestData,
+        preferredSessionId: initialThreadId || undefined,
       });
-
-      upsertThreadHistoryEntry(historyEntry);
-      setData(latestData);
-      setProcessed(true);
       setInputText("");
+      setErrorMessage(null);
     } catch (error) {
-      const message = error instanceof Error ? error.message : "Erro desconhecido ao processar texto clínico.";
+      const message = error instanceof Error ? error.message : "Erro ao iniciar pipeline.";
       setErrorMessage(message);
-      setPipelineStatus((prev) => ({
-        session_id: executionId,
-        status: "error",
-        stage: prev?.stage || "unknown",
-        action: prev?.action || "Falha durante execução",
-        progress: prev?.progress || 0,
-        error: message,
-        updated_at: new Date().toISOString(),
-      }));
-    } finally {
-      stopPolling = true;
-      await statusPolling;
-      setIsLoading(false);
     }
   };
 
+  const isLoading = runtime.isRunning;
   const showProgress = !!pipelineStatus && (isLoading || pipelineStatus.status !== "idle");
   const progressValue = Math.min(100, Math.max(0, pipelineStatus?.progress || 0));
 
@@ -193,6 +166,7 @@ const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
                   if (e.key === "Enter") handleProcess();
                 }}
                 placeholder="Cole o texto clínico..."
+                disabled={isLoading}
                 className="h-9 w-full rounded-md border border-border bg-card px-3 font-mono text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-1 focus:ring-ring"
               />
               <button
@@ -295,6 +269,7 @@ const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
                   if (e.key === "Enter") handleProcess();
                 }}
                 placeholder="Digite ou cole o texto clínico..."
+                disabled={isLoading}
                 className="h-9 w-full rounded-md border border-border bg-background px-3 font-mono text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-1 focus:ring-ring"
               />
               <button
@@ -348,9 +323,9 @@ const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
           <div className="flex flex-1 items-center justify-center">
             <div className="space-y-2 text-center">
               <img
-                src="/img/icon.jpg"
+                src="/img/icon.png"
                 alt="Ícone do Ebers"
-                className="mx-auto h-20 w-20 rounded-md object-cover opacity-30"
+                className="mx-auto h-60 w-60 rounded-md object-cover opacity-30"
               />
               <p className="font-mono text-sm text-muted-foreground">Cole o texto clínico</p>
             </div>

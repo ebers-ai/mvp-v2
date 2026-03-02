@@ -6,9 +6,27 @@ export const mockClinicalData: ClinicalData = {
   clinical_text:
     "Paciente [NOME_REDACTED], [IDADE] anos, sexo masculino. CPF [CPF_REDACTED]. Procurou atendimento em [DATA_REDACTED] com queixa de dor torácica há 3 dias, irradiando para membro superior esquerdo. Refere dispneia aos esforços moderados. Nega tabagismo. HAS diagnosticada há 10 anos, em uso de Losartana 50mg 1x/dia. DM2 diagnosticada há 5 anos, em uso de Metformina 850mg 2x/dia. Exame físico: PA 150/95 mmHg, FC 88 bpm, FR 18 irpm, SpO2 96%. Ausculta cardíaca: bulhas rítmicas, sem sopros. Ausculta pulmonar: MV presente bilateralmente, sem RA. ECG: ritmo sinusal, sem alterações agudas. Solicitado troponina, hemograma e perfil lipídico.",
   blocos: [
-    "Queixa principal e HDA",
-    "Antecedentes e medicações",
-    "Exame físico e complementares",
+    {
+      titulo_detectado: "Queixa principal e HDA",
+      linhas: [
+        "Procurou atendimento com queixa de dor torácica há 3 dias.",
+        "Refere dispneia aos esforços moderados.",
+      ],
+    },
+    {
+      titulo_detectado: "Antecedentes e medicações",
+      linhas: [
+        "HAS diagnosticada há 10 anos, em uso de Losartana 50mg 1x/dia.",
+        "DM2 diagnosticada há 5 anos, em uso de Metformina 850mg 2x/dia.",
+      ],
+    },
+    {
+      titulo_detectado: "Exame físico e complementares",
+      linhas: [
+        "PA 150/95 mmHg, FC 88 bpm, FR 18 irpm, SpO2 96%.",
+        "ECG: ritmo sinusal, sem alterações agudas.",
+      ],
+    },
   ],
   chunks: [
     {

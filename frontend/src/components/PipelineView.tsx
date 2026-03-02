@@ -12,6 +12,21 @@ interface PipelineViewProps {
 const PipelineView = ({ data }: PipelineViewProps) => {
   const [activeStage, setActiveStage] = useState<PipelineStage>("Bruto");
   const [showDiff, setShowDiff] = useState(false);
+  const getBlockTitle = (bloco: unknown, index: number) => {
+    if (bloco && typeof bloco === "object" && "titulo_detectado" in bloco) {
+      return String((bloco as { titulo_detectado?: unknown }).titulo_detectado || `(sem título)`);
+    }
+    if (typeof bloco === "string") return bloco || `(sem título)`;
+    return `Bloco ${index + 1}`;
+  };
+  const getBlockText = (bloco: unknown) => {
+    if (bloco && typeof bloco === "object" && "linhas" in bloco) {
+      const linhas = (bloco as { linhas?: unknown }).linhas;
+      if (Array.isArray(linhas)) return linhas.map((linha) => String(linha ?? "")).join("\n");
+    }
+    if (typeof bloco === "string") return bloco;
+    return "";
+  };
 
   const renderStageContent = () => {
     switch (activeStage) {
@@ -65,10 +80,15 @@ const PipelineView = ({ data }: PipelineViewProps) => {
               {data.blocos.map((bloco, i) => (
                 <div
                   key={i}
-                  className="px-4 py-3 rounded-lg bg-card border border-border text-sm text-foreground/80 font-mono"
+                  className="px-4 py-3 rounded-lg bg-card border border-border"
                 >
-                  <span className="text-muted-foreground mr-2">#{i}</span>
-                  {bloco}
+                  <div className="mb-2 font-mono text-sm text-foreground/90">
+                    <span className="text-muted-foreground mr-2">#{i + 1}</span>
+                    {getBlockTitle(bloco, i)}
+                  </div>
+                  <pre className="text-sm leading-relaxed whitespace-pre-wrap text-foreground/80 font-sans">
+                    {getBlockText(bloco)}
+                  </pre>
                 </div>
               ))}
             </div>

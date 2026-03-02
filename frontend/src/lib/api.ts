@@ -1,4 +1,4 @@
-import { ClinicalData, ClinicalChunk } from "@/types/clinical";
+import { ClinicalData, ClinicalChunk, ClinicalBlock } from "@/types/clinical";
 
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:8000";
 
@@ -38,15 +38,25 @@ const normalizeChunk = (chunk: Record<string, unknown>, index: number): Clinical
   };
 };
 
+const normalizeBlock = (bloco: unknown, index: number): ClinicalBlock => {
+  if (bloco && typeof bloco === "object") {
+    const obj = bloco as Record<string, unknown>;
+    const rawLinhas = Array.isArray(obj.linhas) ? obj.linhas : [];
+    return {
+      titulo_detectado: toText(obj.titulo_detectado || `Bloco ${index + 1}`),
+      linhas: rawLinhas.map((linha) => toText(linha)).filter((linha) => linha.length > 0),
+    };
+  }
+
+  return {
+    titulo_detectado: `Bloco ${index + 1}`,
+    linhas: [toText(bloco)].filter((linha) => linha.length > 0),
+  };
+};
+
 const mapPipelineStateToClinicalData = (state: Record<string, unknown>): ClinicalData => {
   const rawBlocos = Array.isArray(state.blocos) ? state.blocos : [];
-  const blocos = rawBlocos.map((bloco) => {
-    if (typeof bloco === "string") return bloco;
-    if (bloco && typeof bloco === "object" && "titulo_detectado" in bloco) {
-      return toText((bloco as Record<string, unknown>).titulo_detectado);
-    }
-    return toText(bloco);
-  });
+  const blocos = rawBlocos.map((bloco, index) => normalizeBlock(bloco, index));
 
   const rawChunks = Array.isArray(state.chunks) ? state.chunks : [];
   const chunks = rawChunks.map((item, index) => normalizeChunk((item || {}) as Record<string, unknown>, index));
@@ -60,14 +70,30 @@ const mapPipelineStateToClinicalData = (state: Record<string, unknown>): Clinica
 };
 
 export async function processPipelineInput(input: string, sessionId: string): Promise<void> {
-  const response = await fetch(`${API_BASE_URL}/chat`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ input, session_id: sessionId }),
-  });
+  const maxAttempts = 3;
 
-  if (!response.ok) {
+  for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
+    const response = await fetch(`${API_BASE_URL}/chat`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ input, session_id: sessionId }),
+    });
+
+    if (response.ok) return;
+
     const detail = await response.text();
+    const retryAfterHeader = response.headers.get("Retry-After");
+    const retryAfterSeconds = retryAfterHeader ? Number.parseInt(retryAfterHeader, 10) : NaN;
+    const shouldRetry = response.status === 429 && attempt < maxAttempts;
+
+    if (shouldRetry) {
+      const waitMs = Number.isFinite(retryAfterSeconds)
+        ? Math.max(300, retryAfterSeconds * 1000)
+        : 1200 * attempt;
+      await new Promise((resolve) => setTimeout(resolve, waitMs));
+      continue;
+    }
+
     throw new Error(`Falha no processamento (${response.status}): ${detail}`);
   }
 }

@@ -4,7 +4,7 @@ import json
 import os
 import sqlite3
 from pathlib import Path
-from typing import Any, Dict, Optional
+from typing import Any, Dict, List, Optional
 
 
 def _to_json_safe(value: Any) -> Any:
@@ -48,10 +48,13 @@ def _persist_postgres(state: Dict[str, Any]) -> Dict[str, Any]:
         }
 
     safe_state = _to_json_safe(state)
+    chunks = _to_json_safe(state.get("chunks", []))
+    # Mantém o estado final sem os chunks pesados; os chunks vão para tabela dedicada.
+    safe_state_without_chunks = dict(safe_state)
+    safe_state_without_chunks["chunks"] = []
     session_id = state.get("session_id")
     clinical_text_raw = state.get("clinical_text_raw")
     clinical_text = state.get("clinical_text")
-    chunks = _to_json_safe(state.get("chunks", []))
     fhir_bundle = _to_json_safe(state.get("fhir_bundle", {}))
 
     try:
@@ -67,7 +70,6 @@ def _persist_postgres(state: Dict[str, Any]) -> Dict[str, Any]:
                             session_id TEXT,
                             clinical_text_raw TEXT,
                             clinical_text TEXT,
-                            chunks JSONB NOT NULL DEFAULT '[]'::jsonb,
                             fhir_bundle JSONB NOT NULL DEFAULT '{}'::jsonb,
                             full_state JSONB NOT NULL
                         );
@@ -75,23 +77,102 @@ def _persist_postgres(state: Dict[str, Any]) -> Dict[str, Any]:
                     )
                     cur.execute(
                         """
-                        INSERT INTO pipeline_runs
-                            (session_id, clinical_text_raw, clinical_text, chunks, fhir_bundle, full_state)
+                        CREATE TABLE IF NOT EXISTS pipeline_chunks (
+                            id BIGSERIAL PRIMARY KEY,
+                            run_id BIGINT NOT NULL REFERENCES pipeline_runs(id) ON DELETE CASCADE,
+                            chunk_id INTEGER NOT NULL,
+                            paragrafo TEXT,
+                            raw TEXT,
+                            anon TEXT,
+                            normalized TEXT,
+                            clinical_category TEXT,
+                            concepts_text TEXT,
+                            fhir_structured JSONB NOT NULL DEFAULT '{}'::jsonb,
+                            primary_snomed JSONB NOT NULL DEFAULT '{}'::jsonb,
+                            status TEXT,
+                            error TEXT,
+                            created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+                            UNIQUE (run_id, chunk_id)
+                        );
+                        """
+                    )
+                    cur.execute(
+                        """
+                        CREATE INDEX IF NOT EXISTS idx_pipeline_chunks_run_id
+                        ON pipeline_chunks (run_id);
+                        """
+                    )
+                    cur.execute(
+                        """
+                        CREATE TABLE IF NOT EXISTS users (
+                            id BIGSERIAL PRIMARY KEY,
+                            external_id TEXT UNIQUE,
+                            name TEXT NOT NULL,
+                            crm TEXT,
+                            email TEXT UNIQUE NOT NULL,
+                            photo_url TEXT,
+                            is_active BOOLEAN NOT NULL DEFAULT TRUE,
+                            created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+                        );
+                        """
+                    )
+                    cur.execute(
+                        """
+                        INSERT INTO users (external_id, name, crm, email)
                         VALUES
-                            (%s, %s, %s, %s, %s, %s)
+                            ('ana', 'Dra. Ana Beatriz Silva', 'CRM-SP 123456', 'ana.silva@hospital.com'),
+                            ('bruno', 'Dr. Bruno Carvalho', 'CRM-RJ 334455', 'bruno.carvalho@hospital.com'),
+                            ('luiza', 'Dra. Luiza Prado', 'CRM-MG 778899', 'luiza.prado@hospital.com')
+                        ON CONFLICT (email) DO NOTHING;
+                        """
+                    )
+                    cur.execute(
+                        """
+                        INSERT INTO pipeline_runs
+                            (session_id, clinical_text_raw, clinical_text, fhir_bundle, full_state)
+                        VALUES
+                            (%s, %s, %s, %s, %s)
                         RETURNING id;
                         """,
                         (
                             session_id,
                             clinical_text_raw,
                             clinical_text,
-                            Json(chunks),
                             Json(fhir_bundle),
-                            Json(safe_state),
+                            Json(safe_state_without_chunks),
                         ),
                     )
                     row = cur.fetchone()
                     inserted_id = int(row[0]) if row else None
+                    if inserted_id is not None:
+                        for chunk in chunks if isinstance(chunks, list) else []:
+                            chunk_dict = chunk if isinstance(chunk, dict) else {}
+                            cur.execute(
+                                """
+                                INSERT INTO pipeline_chunks (
+                                    run_id, chunk_id, paragrafo, raw, anon, normalized,
+                                    clinical_category, concepts_text, fhir_structured,
+                                    primary_snomed, status, error
+                                ) VALUES (
+                                    %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s
+                                )
+                                ON CONFLICT (run_id, chunk_id) DO NOTHING;
+                                """,
+                                (
+                                    inserted_id,
+                                    int(chunk_dict.get("id", 0) or 0),
+                                    chunk_dict.get("paragrafo"),
+                                    str(chunk_dict.get("raw", "")),
+                                    str(chunk_dict.get("anon", "")),
+                                    str(chunk_dict.get("normalized", "")),
+                                    str(chunk_dict.get("clinical_category", "")),
+                                    str(chunk_dict.get("concepts_text", "")),
+                                    Json(_to_json_safe(chunk_dict.get("fhir_structured", {}))),
+                                    Json(_to_json_safe(chunk_dict.get("primary_snomed", {}))),
+                                    str(chunk_dict.get("status", "")),
+                                    chunk_dict.get("error"),
+                                ),
+                            )
         finally:
             conn.close()
 
@@ -112,10 +193,13 @@ def _persist_postgres(state: Dict[str, Any]) -> Dict[str, Any]:
 
 def _persist_sqlite(state: Dict[str, Any]) -> Dict[str, Any]:
     safe_state = _to_json_safe(state)
+    chunks = _to_json_safe(state.get("chunks", []))
+    # Mantém o estado final sem os chunks pesados; os chunks vão para tabela dedicada.
+    safe_state_without_chunks = dict(safe_state)
+    safe_state_without_chunks["chunks"] = []
     session_id = state.get("session_id")
     clinical_text_raw = state.get("clinical_text_raw")
     clinical_text = state.get("clinical_text")
-    chunks = _to_json_safe(state.get("chunks", []))
     fhir_bundle = _to_json_safe(state.get("fhir_bundle", {}))
 
     sqlite_path = Path(os.getenv("SQLITE_DB_PATH", "sql3.lite")).resolve()
@@ -132,29 +216,102 @@ def _persist_sqlite(state: Dict[str, Any]) -> Dict[str, Any]:
                         session_id TEXT,
                         clinical_text_raw TEXT,
                         clinical_text TEXT,
-                        chunks TEXT NOT NULL DEFAULT '[]',
                         fhir_bundle TEXT NOT NULL DEFAULT '{}',
                         full_state TEXT NOT NULL
                     );
                     """
                 )
+                conn.execute(
+                    """
+                    CREATE TABLE IF NOT EXISTS pipeline_chunks (
+                        id INTEGER PRIMARY KEY AUTOINCREMENT,
+                        run_id INTEGER NOT NULL,
+                        chunk_id INTEGER NOT NULL,
+                        paragrafo TEXT,
+                        raw TEXT,
+                        anon TEXT,
+                        normalized TEXT,
+                        clinical_category TEXT,
+                        concepts_text TEXT,
+                        fhir_structured TEXT NOT NULL DEFAULT '{}',
+                        primary_snomed TEXT NOT NULL DEFAULT '{}',
+                        status TEXT,
+                        error TEXT,
+                        created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+                        UNIQUE(run_id, chunk_id),
+                        FOREIGN KEY(run_id) REFERENCES pipeline_runs(id) ON DELETE CASCADE
+                    );
+                    """
+                )
+                conn.execute(
+                    """
+                    CREATE INDEX IF NOT EXISTS idx_pipeline_chunks_run_id
+                    ON pipeline_chunks (run_id);
+                    """
+                )
+                conn.execute(
+                    """
+                    CREATE TABLE IF NOT EXISTS users (
+                        id INTEGER PRIMARY KEY AUTOINCREMENT,
+                        external_id TEXT UNIQUE,
+                        name TEXT NOT NULL,
+                        crm TEXT,
+                        email TEXT UNIQUE NOT NULL,
+                        photo_url TEXT,
+                        is_active INTEGER NOT NULL DEFAULT 1,
+                        created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+                    );
+                    """
+                )
+                conn.execute(
+                    """
+                    INSERT OR IGNORE INTO users (external_id, name, crm, email) VALUES
+                        ('ana', 'Dra. Ana Beatriz Silva', 'CRM-SP 123456', 'ana.silva@hospital.com'),
+                        ('bruno', 'Dr. Bruno Carvalho', 'CRM-RJ 334455', 'bruno.carvalho@hospital.com'),
+                        ('luiza', 'Dra. Luiza Prado', 'CRM-MG 778899', 'luiza.prado@hospital.com');
+                    """
+                )
                 cur = conn.execute(
                     """
                     INSERT INTO pipeline_runs
-                        (session_id, clinical_text_raw, clinical_text, chunks, fhir_bundle, full_state)
+                        (session_id, clinical_text_raw, clinical_text, fhir_bundle, full_state)
                     VALUES
-                        (?, ?, ?, ?, ?, ?);
+                        (?, ?, ?, ?, ?);
                     """,
                     (
                         session_id,
                         clinical_text_raw,
                         clinical_text,
-                        json.dumps(chunks, ensure_ascii=False),
                         json.dumps(fhir_bundle, ensure_ascii=False),
-                        json.dumps(safe_state, ensure_ascii=False),
+                        json.dumps(safe_state_without_chunks, ensure_ascii=False),
                     ),
                 )
                 inserted_id = int(cur.lastrowid)
+                for chunk in chunks if isinstance(chunks, list) else []:
+                    chunk_dict = chunk if isinstance(chunk, dict) else {}
+                    conn.execute(
+                        """
+                        INSERT OR IGNORE INTO pipeline_chunks (
+                            run_id, chunk_id, paragrafo, raw, anon, normalized,
+                            clinical_category, concepts_text, fhir_structured,
+                            primary_snomed, status, error
+                        ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);
+                        """,
+                        (
+                            inserted_id,
+                            int(chunk_dict.get("id", 0) or 0),
+                            chunk_dict.get("paragrafo"),
+                            str(chunk_dict.get("raw", "")),
+                            str(chunk_dict.get("anon", "")),
+                            str(chunk_dict.get("normalized", "")),
+                            str(chunk_dict.get("clinical_category", "")),
+                            str(chunk_dict.get("concepts_text", "")),
+                            json.dumps(_to_json_safe(chunk_dict.get("fhir_structured", {})), ensure_ascii=False),
+                            json.dumps(_to_json_safe(chunk_dict.get("primary_snomed", {})), ensure_ascii=False),
+                            str(chunk_dict.get("status", "")),
+                            chunk_dict.get("error"),
+                        ),
+                    )
         finally:
             conn.close()
 
@@ -231,6 +388,33 @@ def _load_latest_postgres(session_id: Optional[str]) -> Dict[str, Any]:
                             """
                         )
                     row = cur.fetchone()
+                    chunks_rows = []
+                    if row:
+                        try:
+                            cur.execute(
+                                """
+                                SELECT
+                                    chunk_id,
+                                    paragrafo,
+                                    raw,
+                                    anon,
+                                    normalized,
+                                    clinical_category,
+                                    concepts_text,
+                                    fhir_structured,
+                                    primary_snomed,
+                                    status,
+                                    error
+                                FROM pipeline_chunks
+                                WHERE run_id = %s
+                                ORDER BY chunk_id ASC;
+                                """,
+                                (int(row[0]),),
+                            )
+                            chunks_rows = cur.fetchall()
+                        except Exception:
+                            # Compatibilidade com banco legado sem tabela pipeline_chunks.
+                            chunks_rows = []
         finally:
             conn.close()
 
@@ -240,6 +424,16 @@ def _load_latest_postgres(session_id: Optional[str]) -> Dict[str, Any]:
         full_state = row[2]
         if isinstance(full_state, str):
             full_state = json.loads(full_state)
+        if not isinstance(full_state, dict):
+            full_state = {}
+        chunks_from_table = _rows_to_chunks(chunks_rows)
+        legacy_chunks = full_state.get("chunks")
+        if chunks_from_table:
+            full_state["chunks"] = chunks_from_table
+        elif isinstance(legacy_chunks, list):
+            full_state["chunks"] = legacy_chunks
+        else:
+            full_state["chunks"] = []
 
         return {
             "ok": True,
@@ -293,6 +487,29 @@ def _load_latest_sqlite(session_id: Optional[str]) -> Dict[str, Any]:
                     """
                 )
             row = cur.fetchone()
+            chunks_rows: List[sqlite3.Row] = []
+            if row and _sqlite_table_exists(conn, "pipeline_chunks"):
+                cur.execute(
+                    """
+                    SELECT
+                        chunk_id,
+                        paragrafo,
+                        raw,
+                        anon,
+                        normalized,
+                        clinical_category,
+                        concepts_text,
+                        fhir_structured,
+                        primary_snomed,
+                        status,
+                        error
+                    FROM pipeline_chunks
+                    WHERE run_id = ?
+                    ORDER BY chunk_id ASC;
+                    """,
+                    (int(row["id"]),),
+                )
+                chunks_rows = cur.fetchall()
         finally:
             conn.close()
 
@@ -307,6 +524,16 @@ def _load_latest_sqlite(session_id: Optional[str]) -> Dict[str, Any]:
         full_state = row["full_state"] or "{}"
         if isinstance(full_state, str):
             full_state = json.loads(full_state)
+        if not isinstance(full_state, dict):
+            full_state = {}
+        chunks_from_table = _rows_to_chunks(chunks_rows)
+        legacy_chunks = full_state.get("chunks")
+        if chunks_from_table:
+            full_state["chunks"] = chunks_from_table
+        elif isinstance(legacy_chunks, list):
+            full_state["chunks"] = legacy_chunks
+        else:
+            full_state["chunks"] = []
 
         return {
             "ok": True,
@@ -335,3 +562,77 @@ def load_latest_pipeline_state(session_id: Optional[str] = None) -> Dict[str, An
     if _is_db_live():
         return _load_latest_postgres(session_id=session_id)
     return _load_latest_sqlite(session_id=session_id)
+
+
+def _sqlite_table_exists(conn: sqlite3.Connection, table_name: str) -> bool:
+    cur = conn.cursor()
+    cur.execute(
+        """
+        SELECT 1
+        FROM sqlite_master
+        WHERE type = 'table' AND name = ?
+        LIMIT 1;
+        """,
+        (table_name,),
+    )
+    return cur.fetchone() is not None
+
+
+def _to_dict_row(row: Any) -> Dict[str, Any]:
+    if isinstance(row, sqlite3.Row):
+        return dict(row)
+    if isinstance(row, dict):
+        return row
+    if isinstance(row, (list, tuple)):
+        return {
+            "chunk_id": row[0] if len(row) > 0 else 0,
+            "paragrafo": row[1] if len(row) > 1 else "",
+            "raw": row[2] if len(row) > 2 else "",
+            "anon": row[3] if len(row) > 3 else "",
+            "normalized": row[4] if len(row) > 4 else "",
+            "clinical_category": row[5] if len(row) > 5 else "",
+            "concepts_text": row[6] if len(row) > 6 else "",
+            "fhir_structured": row[7] if len(row) > 7 else {},
+            "primary_snomed": row[8] if len(row) > 8 else {},
+            "status": row[9] if len(row) > 9 else "",
+            "error": row[10] if len(row) > 10 else None,
+        }
+    return {}
+
+
+def _parse_json_or_default(value: Any, default: Any) -> Any:
+    if value is None:
+        return default
+    if isinstance(value, (dict, list)):
+        return value
+    if isinstance(value, str):
+        text = value.strip()
+        if not text:
+            return default
+        try:
+            return json.loads(text)
+        except json.JSONDecodeError:
+            return default
+    return default
+
+
+def _rows_to_chunks(rows: List[Any]) -> List[Dict[str, Any]]:
+    chunks: List[Dict[str, Any]] = []
+    for row in rows or []:
+        item = _to_dict_row(row)
+        chunks.append(
+            {
+                "id": int(item.get("chunk_id", 0) or 0),
+                "paragrafo": str(item.get("paragrafo", "") or ""),
+                "raw": str(item.get("raw", "") or ""),
+                "anon": str(item.get("anon", "") or ""),
+                "normalized": str(item.get("normalized", "") or ""),
+                "clinical_category": str(item.get("clinical_category", "") or ""),
+                "concepts_text": str(item.get("concepts_text", "") or ""),
+                "fhir_structured": _parse_json_or_default(item.get("fhir_structured"), {}),
+                "primary_snomed": _parse_json_or_default(item.get("primary_snomed"), {}),
+                "status": str(item.get("status", "") or ""),
+                "error": item.get("error"),
+            }
+        )
+    return chunks
