@@ -23,6 +23,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "https://mvp-v2-97an.vercel.app",
+        "https://mvp-v2-97an-git-main-databox-ai.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
