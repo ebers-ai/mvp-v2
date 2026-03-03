@@ -128,7 +128,7 @@ const monitorExecution = async (
       await processPipelineInput(inputPreview, sessionId);
     }
 
-    const finalStatus = await fetchPipelineStatus(sessionId);
+    let finalStatus = await fetchPipelineStatus(sessionId);
     setRuntimeState(
       { status: finalStatus },
       {
@@ -137,6 +137,19 @@ const monitorExecution = async (
         status: finalStatus,
       },
     );
+
+    while (finalStatus.status !== "completed" && finalStatus.status !== "error") {
+      await new Promise((resolve) => setTimeout(resolve, 400));
+      finalStatus = await fetchPipelineStatus(sessionId);
+      setRuntimeState(
+        { status: finalStatus },
+        {
+          type: "status",
+          sessionId,
+          status: finalStatus,
+        },
+      );
+    }
 
     if (finalStatus.status !== "error") {
       let latestData = await waitLatestPipelineState(sessionId);

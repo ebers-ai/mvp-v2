@@ -1,11 +1,10 @@
 # app/server/webapp.py
 from __future__ import annotations
 import asyncio
-import math
 import os
 import re
 from fastapi import FastAPI, HTTPException, Request
-from fastapi.responses import StreamingResponse
+from fastapi.responses import JSONResponse, StreamingResponse
 from fastapi.middleware.cors import CORSMiddleware
 
 from pipe.agent.graph import agent, normalize_session_id
@@ -29,6 +28,8 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+_RUNNING_PIPELINES: dict[str, asyncio.Task] = {}
 
 def cfg(session_id: str):
     return {"configurable": {"thread_id": session_id}}
@@ -75,6 +76,37 @@ def _last_ai_text(messages):
 
 
 # -------- endpoints --------
+async def _run_pipeline_background(sid: str, text: str, max_attempts: int) -> None:
+    state_in = {
+        "messages": _to_human_messages(text),
+        "session_id": sid,
+        "clinical_text_raw": text,
+    }
+    last_error: Exception | None = None
+    rate_limited = False
+    retry_after = 1.0
+
+    for attempt in range(max_attempts):
+        try:
+            await agent.ainvoke(state_in, config=cfg(sid))
+            mark_completed(sid, "Pipeline concluída")
+            last_error = None
+            break
+        except Exception as e:
+            last_error = e
+            rate_limited = _is_rate_limit_error(e)
+            if not rate_limited or attempt >= max_attempts - 1:
+                break
+            retry_after = _retry_after_seconds(e, default=min(2.0 * (attempt + 1), 5.0))
+            await asyncio.sleep(retry_after)
+
+    if last_error is not None:
+        if rate_limited:
+            mark_error(sid, f"Rate limit da OpenAI durante a pipeline: {last_error}")
+        else:
+            mark_error(sid, str(last_error))
+
+
 @app.post("/chat")
 async def chat(req: Request):
     body = await req.json()
@@ -86,49 +118,22 @@ async def chat(req: Request):
     # (opcional) força a pipeline quando quiser
     # text = text + ("\n/pipeline_executar" if "/pipeline_executar" not in text else "")
 
-    init_session_status(sid)
-
     max_attempts = max(1, int(os.getenv("PIPELINE_RATE_LIMIT_MAX_ATTEMPTS", "3")))
-    result = None
-    last_error: Exception | None = None
-    rate_limited = False
-    retry_after = 1.0
+    existing = _RUNNING_PIPELINES.get(sid)
+    if existing and not existing.done():
+        return JSONResponse(
+            status_code=202,
+            content={"accepted": True, "status": "already_running", "session_id": sid},
+        )
 
-    # >>> AQUI: manda HumanMessage (ou poderia mandar {"type":"human", "content": text})
-    state_in = {
-        "messages": _to_human_messages(text),
-        "session_id": sid,
-        "clinical_text_raw": text,
-    }
-
-    for attempt in range(max_attempts):
-        try:
-            result = await agent.ainvoke(state_in, config=cfg(sid))
-            mark_completed(sid, "Pipeline concluída")
-            last_error = None
-            break
-        except Exception as e:
-            last_error = e
-            rate_limited = _is_rate_limit_error(e)
-
-            if not rate_limited or attempt >= max_attempts - 1:
-                break
-
-            retry_after = _retry_after_seconds(e, default=min(2.0 * (attempt + 1), 5.0))
-            await asyncio.sleep(retry_after)
-
-    if last_error is not None:
-        mark_error(sid, str(last_error))
-        if rate_limited:
-            raise HTTPException(
-                status_code=429,
-                detail=f"Rate limit da OpenAI durante a pipeline: {last_error}",
-                headers={"Retry-After": str(max(1, math.ceil(retry_after)))},
-            )
-        raise HTTPException(status_code=500, detail=f"Erro ao invocar agente: {last_error}")
-
-    reply = _last_ai_text(result.get("messages") or [])
-    return {"reply_text": reply, "trace_id": result.get("run_id", "")}
+    init_session_status(sid)
+    task = asyncio.create_task(_run_pipeline_background(sid, text, max_attempts))
+    _RUNNING_PIPELINES[sid] = task
+    task.add_done_callback(lambda _task, _sid=sid: _RUNNING_PIPELINES.pop(_sid, None))
+    return JSONResponse(
+        status_code=202,
+        content={"accepted": True, "status": "started", "session_id": sid},
+    )
 
 @app.get("/stream")
 async def stream(session_id: str, input: str):
