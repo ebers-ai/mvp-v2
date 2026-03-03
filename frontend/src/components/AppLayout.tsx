@@ -275,34 +275,49 @@ const AppLayout = () => {
             </p>
           ) : (
             <div className="space-y-2">
-              {notifications.map((notification) => (
-                <button
-                  key={notification.id}
-                  type="button"
-                  onClick={() => {
-                    navigate(`/threads/${notification.threadId}`);
-                    setIsNotificationsOpen(false);
-                  }}
-                  className="w-full rounded-md border border-border bg-background p-3 text-left hover:border-foreground/25"
-                >
-                  <div className="flex items-start gap-2">
-                    {notification.kind === "success" ? (
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 text-status-success" />
-                    ) : (
-                      <AlertTriangle className="mt-0.5 h-4 w-4 text-status-error" />
-                    )}
-                    <div className="min-w-0">
-                      <p className="text-xs font-medium text-foreground">{notification.title}</p>
-                      <p className="mt-1 text-[11px] font-mono text-muted-foreground">
-                        {notification.description}
-                      </p>
-                      <p className="mt-2 text-[10px] font-mono text-muted-foreground">
-                        {formatDateTime(notification.createdAt)}
-                      </p>
+              {notifications.map((notification) => {
+                const hasLocalThread = threads.some((thread) => thread.id === notification.threadId);
+                const canNavigate = notification.kind === "success" || hasLocalThread;
+                return (
+                  <button
+                    key={notification.id}
+                    type="button"
+                    onClick={() => {
+                      if (!canNavigate) return;
+                      navigate(`/threads/${notification.threadId}`);
+                      setIsNotificationsOpen(false);
+                    }}
+                    disabled={!canNavigate}
+                    className={`w-full rounded-md border border-border bg-background p-3 text-left ${
+                      canNavigate
+                        ? "hover:border-foreground/25"
+                        : "cursor-not-allowed opacity-70"
+                    }`}
+                  >
+                    <div className="flex items-start gap-2">
+                      {notification.kind === "success" ? (
+                        <CheckCircle2 className="mt-0.5 h-4 w-4 text-status-success" />
+                      ) : (
+                        <AlertTriangle className="mt-0.5 h-4 w-4 text-status-error" />
+                      )}
+                      <div className="min-w-0">
+                        <p className="text-xs font-medium text-foreground">{notification.title}</p>
+                        <p className="mt-1 text-[11px] font-mono text-muted-foreground">
+                          {notification.description}
+                        </p>
+                        {!canNavigate ? (
+                          <p className="mt-1 text-[10px] font-mono text-muted-foreground">
+                            Thread indisponível no histórico local.
+                          </p>
+                        ) : null}
+                        <p className="mt-2 text-[10px] font-mono text-muted-foreground">
+                          {formatDateTime(notification.createdAt)}
+                        </p>
+                      </div>
                     </div>
-                  </div>
-                </button>
-              ))}
+                  </button>
+                );
+              })}
             </div>
           )}
         </div>
