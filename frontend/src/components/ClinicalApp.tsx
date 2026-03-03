@@ -252,15 +252,18 @@ const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
               Input Clínico
             </label>
             <div className="mt-2 flex items-center gap-2">
-              <input
+              <textarea
                 value={inputText}
                 onChange={(e) => setInputText(e.target.value)}
                 onKeyDown={(e) => {
-                  if (e.key === "Enter") handleProcess();
+                  if (e.key === "Enter" && !e.shiftKey) {
+                    e.preventDefault();
+                    handleProcess();
+                  }
                 }}
                 placeholder="Cole o texto clínico..."
                 disabled={isLoading}
-                className="h-9 w-full rounded-md border border-border bg-card px-3 font-mono text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-1 focus:ring-ring"
+                className="min-h-[72px] w-full rounded-md border border-border bg-card px-3 py-2 font-mono text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-1 focus:ring-ring resize-y"
               />
               <button
                 onClick={handleProcess}
@@ -380,15 +383,18 @@ const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
               )}
             </div>
             <div className="mt-2 flex items-center gap-2">
-              <input
+              <textarea
                 value={inputText}
                 onChange={(e) => setInputText(e.target.value)}
                 onKeyDown={(e) => {
-                  if (e.key === "Enter") handleProcess();
+                  if (e.key === "Enter" && !e.shiftKey) {
+                    e.preventDefault();
+                    handleProcess();
+                  }
                 }}
                 placeholder="Digite ou cole o texto clínico..."
                 disabled={isLoading}
-                className="h-9 w-full rounded-md border border-border bg-background px-3 font-mono text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-1 focus:ring-ring"
+                className="min-h-[72px] w-full rounded-md border border-border bg-background px-3 py-2 font-mono text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-1 focus:ring-ring resize-y"
               />
               <button
                 onClick={handleProcess}
