@@ -118,11 +118,17 @@ def _persist_postgres(state: Dict[str, Any]) -> Dict[str, Any]:
                     )
                     cur.execute(
                         """
+                        DELETE FROM users
+                        WHERE email NOT IN (%s, %s);
+                        """,
+                        ("giorgioo.fp3@gmail.com", "felipedata20@gmail.com"),
+                    )
+                    cur.execute(
+                        """
                         INSERT INTO users (external_id, name, crm, email)
                         VALUES
-                            ('ana', 'Dra. Ana Beatriz Silva', 'CRM-SP 123456', 'ana.silva@hospital.com'),
-                            ('bruno', 'Dr. Bruno Carvalho', 'CRM-RJ 334455', 'bruno.carvalho@hospital.com'),
-                            ('luiza', 'Dra. Luiza Prado', 'CRM-MG 778899', 'luiza.prado@hospital.com')
+                            ('giorgio', 'Giorgio', NULL, 'giorgioo.fp3@gmail.com'),
+                            ('felipe', 'Felipe', NULL, 'felipedata20@gmail.com')
                         ON CONFLICT (email) DO NOTHING;
                         """
                     )
@@ -265,10 +271,16 @@ def _persist_sqlite(state: Dict[str, Any]) -> Dict[str, Any]:
                 )
                 conn.execute(
                     """
+                    DELETE FROM users
+                    WHERE email NOT IN (?, ?);
+                    """,
+                    ("giorgioo.fp3@gmail.com", "felipedata20@gmail.com"),
+                )
+                conn.execute(
+                    """
                     INSERT OR IGNORE INTO users (external_id, name, crm, email) VALUES
-                        ('ana', 'Dra. Ana Beatriz Silva', 'CRM-SP 123456', 'ana.silva@hospital.com'),
-                        ('bruno', 'Dr. Bruno Carvalho', 'CRM-RJ 334455', 'bruno.carvalho@hospital.com'),
-                        ('luiza', 'Dra. Luiza Prado', 'CRM-MG 778899', 'luiza.prado@hospital.com');
+                        ('giorgio', 'Giorgio', NULL, 'giorgioo.fp3@gmail.com'),
+                        ('felipe', 'Felipe', NULL, 'felipedata20@gmail.com');
                     """
                 )
                 cur = conn.execute(

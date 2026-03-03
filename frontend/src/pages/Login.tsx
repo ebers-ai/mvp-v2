@@ -1,11 +1,10 @@
 import { FormEvent, useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { authenticate, getAllUsers, getCurrentUser } from "@/lib/auth";
+import { authenticate, getCurrentUser } from "@/lib/auth";
 
 const Login = () => {
-  const users = getAllUsers();
   const navigate = useNavigate();
-  const [email, setEmail] = useState(users[0]?.email || "");
+  const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState<string | null>(null);
 
@@ -32,24 +31,23 @@ const Login = () => {
     <div className="flex min-h-screen items-center justify-center bg-background px-4 py-8">
       <div className="w-full max-w-md rounded-xl border border-border bg-card p-6">
         <div className="mb-5 text-center">
-          <h1 className="text-lg font-semibold">Login Ebers</h1>
-          <p className="mt-1 text-xs font-mono text-muted-foreground">Entre com um dos 3 usuários iniciais</p>
+          <div className="mx-auto mb-2 inline-flex items-center gap-2">
+            <img src="/img/icon.png" alt="Ebers" className="h-8 w-8 rounded-md object-cover" />
+            <h1 className="text-lg font-semibold">Ebers </h1>
+          </div>
+          <p className="mt-1 text-xs font-mono text-muted-foreground">Acesse com seu email e senha</p>
         </div>
 
         <form onSubmit={handleSubmit} className="space-y-3">
           <div>
-            <label className="text-xs font-mono text-muted-foreground">Usuário</label>
-            <select
+            <label className="text-xs font-mono text-muted-foreground">Email</label>
+            <input
+              type="email"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
+              placeholder="seu.email@dominio.com"
               className="mt-1 h-10 w-full rounded-md border border-border bg-background px-3 text-sm"
-            >
-              {users.map((user) => (
-                <option key={user.id} value={user.email}>
-                  {user.name} ({user.crm})
-                </option>
-              ))}
-            </select>
+            />
           </div>
 
           <div>
@@ -76,13 +74,6 @@ const Login = () => {
             Entrar
           </button>
         </form>
-
-        <div className="mt-4 rounded-md border border-border bg-background p-3">
-          <p className="text-[11px] font-mono text-muted-foreground">Senhas iniciais:</p>
-          <p className="mt-1 text-xs text-muted-foreground">ana.silva@hospital.com: ana123</p>
-          <p className="text-xs text-muted-foreground">bruno.carvalho@hospital.com: bruno123</p>
-          <p className="text-xs text-muted-foreground">luiza.prado@hospital.com: luiza123</p>
-        </div>
       </div>
     </div>
   );
