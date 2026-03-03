@@ -3,8 +3,10 @@ import { ClinicalData } from "@/types/clinical";
 import PipelineView from "./PipelineView";
 import TreeView from "./TreeView";
 import { FolderTree, Send, Workflow } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 import { useIsMobile } from "@/hooks/use-mobile";
 import {
+  fetchLatestPipelineState,
   PipelineRuntimeStatus,
 } from "@/lib/api";
 import {
@@ -12,7 +14,11 @@ import {
   startPipelineExecution,
   subscribePipelineRuntime,
 } from "@/lib/pipelineRuntime";
-import { getThreadHistoryEntry } from "@/lib/threadHistory";
+import {
+  createThreadHistoryEntry,
+  getThreadHistoryEntry,
+  upsertThreadHistoryEntry,
+} from "@/lib/threadHistory";
 
 type ViewMode = "pipeline" | "tree";
 
@@ -30,33 +36,82 @@ const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
   const [runtime, setRuntime] = useState(getPipelineRuntimeState());
   const [pipelineStatus, setPipelineStatus] = useState<PipelineRuntimeStatus | null>(null);
   const isMobile = useIsMobile();
+  const navigate = useNavigate();
 
   useEffect(() => {
     if (!initialThreadId) return;
+    let isCancelled = false;
 
-    const entry = getThreadHistoryEntry(initialThreadId);
-    if (!entry) {
-      setData(null);
-      setProcessed(false);
-      setSubmittedTexts([]);
-      setPipelineStatus(null);
-      setErrorMessage("Thread não encontrada no histórico local.");
-      return;
-    }
+    const loadThread = async () => {
+      const entry = getThreadHistoryEntry(initialThreadId);
+      if (entry) {
+        if (isCancelled) return;
+        setData(entry.data);
+        setProcessed(true);
+        setSubmittedTexts([entry.inputPreview]);
+        setErrorMessage(null);
+        setPipelineStatus({
+          session_id: entry.id,
+          status: "completed",
+          stage: "history",
+          action: "Resultado carregado do histórico",
+          progress: 100,
+          error: null,
+          updated_at: entry.createdAt,
+        });
+        return;
+      }
 
-    setData(entry.data);
-    setProcessed(true);
-    setSubmittedTexts([entry.inputPreview]);
-    setErrorMessage(null);
-    setPipelineStatus({
-      session_id: entry.id,
-      status: "completed",
-      stage: "history",
-      action: "Resultado carregado do histórico",
-      progress: 100,
-      error: null,
-      updated_at: entry.createdAt,
-    });
+      try {
+        const backendData = await fetchLatestPipelineState(initialThreadId);
+        if (isCancelled) return;
+        if (!backendData) {
+          setData(null);
+          setProcessed(false);
+          setSubmittedTexts([]);
+          setPipelineStatus(null);
+          setErrorMessage("Thread não encontrada no histórico local nem no backend.");
+          return;
+        }
+
+        const fallbackInput =
+          backendData.clinical_text_raw || backendData.clinical_text || "Thread recuperada do backend";
+        const recoveredEntry = createThreadHistoryEntry({
+          id: initialThreadId,
+          input: fallbackInput,
+          durationMs: 0,
+          data: backendData,
+        });
+        upsertThreadHistoryEntry(recoveredEntry);
+
+        setData(backendData);
+        setProcessed(true);
+        setSubmittedTexts([recoveredEntry.inputPreview]);
+        setErrorMessage(null);
+        setPipelineStatus({
+          session_id: initialThreadId,
+          status: "completed",
+          stage: "backend-fallback",
+          action: "Resultado recuperado do backend",
+          progress: 100,
+          error: null,
+          updated_at: new Date().toISOString(),
+        });
+      } catch (error) {
+        if (isCancelled) return;
+        const message = error instanceof Error ? error.message : "Erro ao recuperar thread no backend.";
+        setData(null);
+        setProcessed(false);
+        setSubmittedTexts([]);
+        setPipelineStatus(null);
+        setErrorMessage(message);
+      }
+    };
+
+    void loadThread();
+    return () => {
+      isCancelled = true;
+    };
   }, [initialThreadId]);
 
   useEffect(() => {
@@ -99,10 +154,12 @@ const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
     try {
       startPipelineExecution({
         input: trimmedInput,
-        preferredSessionId: initialThreadId || undefined,
       });
       setInputText("");
       setErrorMessage(null);
+      if (initialThreadId) {
+        navigate("/");
+      }
     } catch (error) {
       const message = error instanceof Error ? error.message : "Erro ao iniciar pipeline.";
       setErrorMessage(message);
