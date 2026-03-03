@@ -7,6 +7,7 @@ import { useNavigate } from "react-router-dom";
 import { useIsMobile } from "@/hooks/use-mobile";
 import {
   fetchLatestPipelineState,
+  PipelineRuntimeTraceEvent,
   PipelineRuntimeStatus,
 } from "@/lib/api";
 import {
@@ -24,6 +25,15 @@ type ViewMode = "pipeline" | "tree";
 
 type ClinicalAppProps = {
   initialThreadId?: string | null;
+};
+
+const formatTraceDuration = (value: number): string => {
+  if (!Number.isFinite(value) || value < 1000) return `${Math.max(0, Math.round(value))}ms`;
+  const seconds = value / 1000;
+  if (seconds < 60) return `${seconds.toFixed(2)}s`;
+  const minutes = Math.floor(seconds / 60);
+  const remainder = seconds % 60;
+  return `${minutes}m ${remainder.toFixed(1)}s`;
 };
 
 const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
@@ -169,6 +179,7 @@ const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
   const isLoading = runtime.isRunning;
   const showProgress = !!pipelineStatus && (isLoading || pipelineStatus.status !== "idle");
   const progressValue = Math.min(100, Math.max(0, pipelineStatus?.progress || 0));
+  const traceEvents = (pipelineStatus?.trace || []) as PipelineRuntimeTraceEvent[];
 
   if (isMobile) {
     return (
@@ -197,6 +208,31 @@ const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
           {errorMessage ? (
             <div className="mb-3 rounded-md border border-status-error/40 bg-status-error/10 p-3 text-xs font-mono text-status-error">
               {errorMessage}
+            </div>
+          ) : null}
+          {traceEvents.length > 0 ? (
+            <div className="mb-3 rounded-md border border-border bg-card p-3">
+              <p className="mb-2 text-[10px] font-mono uppercase tracking-wider text-muted-foreground">
+                Tracing por chamada
+              </p>
+              <div className="max-h-40 space-y-1 overflow-y-auto pr-1">
+                {traceEvents.map((event, index) => (
+                  <div
+                    key={`${event.stage}-${event.operation}-${event.started_at}-${index}`}
+                    className="rounded border border-border/70 bg-background px-2 py-1.5"
+                  >
+                    <div className="flex items-center justify-between gap-2 text-[10px] font-mono">
+                      <span className="text-foreground">{event.stage} / {event.operation}</span>
+                      <span className={event.status === "error" ? "text-status-error" : "text-muted-foreground"}>
+                        {formatTraceDuration(event.duration_ms)}
+                      </span>
+                    </div>
+                    {event.error ? (
+                      <p className="mt-1 text-[10px] font-mono text-status-error">{event.error}</p>
+                    ) : null}
+                  </div>
+                ))}
+              </div>
             </div>
           ) : null}
           {data && processed ? (
@@ -297,6 +333,31 @@ const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
           {errorMessage ? (
             <div className="rounded-md border border-status-error/40 bg-status-error/10 p-3 text-xs font-mono text-status-error">
               {errorMessage}
+            </div>
+          ) : null}
+          {traceEvents.length > 0 ? (
+            <div className="rounded-md border border-border bg-card p-3">
+              <p className="mb-2 text-xs font-mono uppercase tracking-wider text-muted-foreground">
+                Tracing por chamada
+              </p>
+              <div className="max-h-52 space-y-1 overflow-y-auto pr-1">
+                {traceEvents.map((event, index) => (
+                  <div
+                    key={`${event.stage}-${event.operation}-${event.started_at}-${index}`}
+                    className="rounded border border-border/70 bg-background px-2 py-1.5"
+                  >
+                    <div className="flex items-center justify-between gap-2 text-[11px] font-mono">
+                      <span className="text-foreground">{event.stage} / {event.operation}</span>
+                      <span className={event.status === "error" ? "text-status-error" : "text-muted-foreground"}>
+                        {formatTraceDuration(event.duration_ms)}
+                      </span>
+                    </div>
+                    {event.error ? (
+                      <p className="mt-1 text-[10px] font-mono text-status-error">{event.error}</p>
+                    ) : null}
+                  </div>
+                ))}
+              </div>
             </div>
           ) : null}
           <div className="flex min-h-[260px] flex-1 flex-col rounded-lg border border-border bg-card">

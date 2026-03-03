@@ -1,8 +1,11 @@
 from __future__ import annotations
 
+import os
+import time
+from collections.abc import Callable
 from datetime import datetime, timezone
 from threading import Lock
-from typing import Any, Dict
+from typing import Any, Dict, TypeVar
 
 STAGE_ORDER = [
     "preprocess",
@@ -17,7 +20,10 @@ STAGE_ORDER = [
 ]
 
 _STATUS_BY_SESSION: Dict[str, Dict[str, Any]] = {}
+_TRACE_BY_SESSION: Dict[str, list[Dict[str, Any]]] = {}
 _LOCK = Lock()
+_TRACE_MAX_EVENTS = max(50, int((os.getenv("PIPELINE_TRACE_MAX_EVENTS") or "500").strip()))
+T = TypeVar("T")
 
 
 def _utc_now_iso() -> str:
@@ -43,7 +49,54 @@ def init_session_status(session_id: str) -> Dict[str, Any]:
     }
     with _LOCK:
         _STATUS_BY_SESSION[session_id] = payload
+        _TRACE_BY_SESSION[session_id] = []
     return payload
+
+
+def _append_trace(session_id: str, event: Dict[str, Any]) -> None:
+    if not session_id:
+        return
+    with _LOCK:
+        events = _TRACE_BY_SESSION.setdefault(session_id, [])
+        events.append(event)
+        if len(events) > _TRACE_MAX_EVENTS:
+            del events[:-_TRACE_MAX_EVENTS]
+
+
+def trace_call(
+    session_id: str | None,
+    stage: str,
+    operation: str,
+    fn: Callable[[], T],
+    metadata: Dict[str, Any] | None = None,
+) -> T:
+    sid = (session_id or "").strip()
+    started_at = _utc_now_iso()
+    start_perf = time.perf_counter()
+    status = "completed"
+    error_message = None
+    try:
+        return fn()
+    except Exception as exc:
+        status = "error"
+        error_message = str(exc)
+        raise
+    finally:
+        ended_at = _utc_now_iso()
+        duration_ms = int((time.perf_counter() - start_perf) * 1000)
+        _append_trace(
+            sid,
+            {
+                "stage": stage,
+                "operation": operation,
+                "status": status,
+                "started_at": started_at,
+                "ended_at": ended_at,
+                "duration_ms": max(0, duration_ms),
+                "error": error_message,
+                "metadata": metadata or {},
+            },
+        )
 
 
 def mark_stage(session_id: str | None, stage: str, action: str) -> Dict[str, Any]:
@@ -120,7 +173,9 @@ def get_session_status(session_id: str | None) -> Dict[str, Any]:
     with _LOCK:
         payload = _STATUS_BY_SESSION.get(sid)
         if payload:
-            return dict(payload)
+            base = dict(payload)
+            base["trace"] = [dict(item) for item in _TRACE_BY_SESSION.get(sid, [])]
+            return base
 
     return {
         "session_id": sid,
@@ -130,4 +185,5 @@ def get_session_status(session_id: str | None) -> Dict[str, Any]:
         "progress": 0,
         "error": None,
         "updated_at": _utc_now_iso(),
+        "trace": [dict(item) for item in _TRACE_BY_SESSION.get(sid, [])],
     }
