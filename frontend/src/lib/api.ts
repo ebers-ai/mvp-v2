@@ -15,6 +15,18 @@ export type PipelineRuntimeStatus = {
   progress: number;
   error: string | null;
   updated_at: string;
+  trace?: PipelineRuntimeTraceEvent[];
+};
+
+export type PipelineRuntimeTraceEvent = {
+  stage: string;
+  operation: string;
+  status: "completed" | "error" | string;
+  started_at: string;
+  ended_at: string;
+  duration_ms: number;
+  error: string | null;
+  metadata?: Record<string, unknown>;
 };
 
 const toText = (value: unknown): string => {

@@ -20,7 +20,7 @@ from langchain_experimental.text_splitter import SemanticChunker
 # simple and  special tools 
 from .embeddings import search_snomed
 from .persistence import persist_pipeline_state
-from .runtime_status import mark_stage
+from .runtime_status import mark_stage, trace_call
 from .tools import (
     postcoord_sn,
     intl_clinical_terms,
@@ -65,15 +65,21 @@ def preprocess(state: ClinicalState) -> ClinicalState:
         raise ValueError("clinical_text_raw está vazio.")
     
     # 2. Segmentação física de linhas (Regex/Geralmente infalível)
-    segmented_lines = ler_e_segmentar.invoke({
-        "texto": clinical_text
-    })
+    segmented_lines = trace_call(
+        state.get("session_id"),
+        "preprocess",
+        "ler_e_segmentar",
+        lambda: ler_e_segmentar.invoke({"texto": clinical_text}),
+    )
    
     # 3. Tentativa de segmentação por IA
     try:
-        structured_blocks_response = segmentar_em_blocos_ia.invoke({
-            "lista_linhas": segmented_lines
-        }) or {}
+        structured_blocks_response = trace_call(
+            state.get("session_id"),
+            "preprocess",
+            "segmentar_em_blocos_ia",
+            lambda: segmentar_em_blocos_ia.invoke({"lista_linhas": segmented_lines}) or {},
+        )
         
         # Extrai os blocos da resposta
         blocos = structured_blocks_response.get("blocos", [])
@@ -124,7 +130,13 @@ def anonymize(state: ClinicalState) -> ClinicalState:
 
         texto_bloco = "\n".join(linhas)
 
-        result = anon_chat_phi.invoke({"text": texto_bloco}) or {}
+        result = trace_call(
+            state.get("session_id"),
+            "anonymize",
+            f"anon_chat_phi:block_{len(anonymized_blocks)}",
+            lambda: anon_chat_phi.invoke({"text": texto_bloco}) or {},
+            metadata={"titulo_detectado": titulo},
+        )
 
         redacted_text = result.get("redacted_text", texto_bloco)
         phi_map = result.get("phi_map", {})
@@ -188,10 +200,13 @@ def segment(state: ClinicalState) -> ClinicalState:
         linhas_bloco = bloco.get("linhas", [])
         
         # Limpa PHI (Usa sua tool)
-        texto_limpo = clean_anon.invoke({
-            "linhas": linhas_bloco, 
-            "phi_map": phi_map
-        })
+        texto_limpo = trace_call(
+            state.get("session_id"),
+            "segment",
+            f"clean_anon:block_{chunk_id}",
+            lambda: clean_anon.invoke({"linhas": linhas_bloco, "phi_map": phi_map}),
+            metadata={"titulo_detectado": titulo},
+        )
         
         if not texto_limpo.strip():
             continue
@@ -209,12 +224,30 @@ def segment(state: ClinicalState) -> ClinicalState:
         # Caso contrário, ou se falhar por conexão, cai no fallback recursivo.
         try:
             if semantic_splitter is not None:
-                splits_semanticos = semantic_splitter.split_text(texto_normalizado)
+                splits_semanticos = trace_call(
+                    state.get("session_id"),
+                    "segment",
+                    f"semantic_chunker:block_{chunk_id}",
+                    lambda: semantic_splitter.split_text(texto_normalizado),
+                    metadata={"mode": "semantic"},
+                )
             else:
-                splits_semanticos = recursive_cleaner.split_text(texto_normalizado)
+                splits_semanticos = trace_call(
+                    state.get("session_id"),
+                    "segment",
+                    f"recursive_chunker:block_{chunk_id}",
+                    lambda: recursive_cleaner.split_text(texto_normalizado),
+                    metadata={"mode": "recursive"},
+                )
         except Exception as e:
             print(f"⚠️ Falha no chunk semântico, aplicando fallback recursivo: {e}")
-            splits_semanticos = recursive_cleaner.split_text(texto_normalizado)
+            splits_semanticos = trace_call(
+                state.get("session_id"),
+                "segment",
+                f"recursive_chunker_fallback:block_{chunk_id}",
+                lambda: recursive_cleaner.split_text(texto_normalizado),
+                metadata={"mode": "fallback"},
+            )
 
         if not splits_semanticos:
             splits_semanticos = [texto_normalizado]
@@ -254,12 +287,22 @@ def normalize(state: ClinicalState) -> ClinicalState:
         # 1. Expandir o parágrafo (ex: "HDA" -> "História da Doença Atual")
         if chunk.get("paragrafo"):
             # Aplicamos a expansão também ao título do parágrafo
-            paragrafo_expandido = expand_medical_terms.invoke(chunk["paragrafo"])
+            paragrafo_expandido = trace_call(
+                state.get("session_id"),
+                "normalize",
+                f"expand_medical_terms:paragrafo:chunk_{chunk.get('id', 0)}",
+                lambda: expand_medical_terms.invoke(chunk["paragrafo"]),
+            )
             chunk["paragrafo"] = paragrafo_expandido
 
         # 2. Expandir o corpo do texto (anon)
         if chunk.get("anon"):
-            texto_normalizado = expand_medical_terms.invoke(chunk["anon"])
+            texto_normalizado = trace_call(
+                state.get("session_id"),
+                "normalize",
+                f"expand_medical_terms:anon:chunk_{chunk.get('id', 0)}",
+                lambda: expand_medical_terms.invoke(chunk["anon"]),
+            )
             chunk["normalized"] = texto_normalizado
             chunk["status"] = "normalized"
         else:
@@ -278,7 +321,12 @@ def categorize(state: ClinicalState) -> ClinicalState:
     for chunk in chunks:
         # Só categoriza se houver conteúdo e ainda não tiver sido categorizado
         if chunk.get("anon") and not chunk.get("clinical_category"):
-            categoria = infer_clinical_category.invoke(chunk["anon"])
+            categoria = trace_call(
+                state.get("session_id"),
+                "categorize",
+                f"infer_clinical_category:chunk_{chunk.get('id', 0)}",
+                lambda: infer_clinical_category.invoke(chunk["anon"]),
+            )
             
             chunk["clinical_category"] = categoria
             chunk["status"] = "categorized"
@@ -309,10 +357,12 @@ def concepts(state: Dict[str, Any]) -> Dict[str, Any]:
             try:
                 # Chamamos a tool passando o texto já normalizado (sem siglas)
                 # O texto normalizado facilita muito a identificação correta pela IA
-                terms = intl_clinical_terms.invoke({
-                    "text": chunk["normalized"],
-                    "max_terms": 8
-                })
+                terms = trace_call(
+                    state.get("session_id"),
+                    "concepts",
+                    f"intl_clinical_terms:chunk_{chunk.get('id', 0)}",
+                    lambda: intl_clinical_terms.invoke({"text": chunk["normalized"], "max_terms": 8}),
+                )
                 
                 chunk["concepts_text"] = terms
                 chunk["status"] = "concepts_extracted"
@@ -356,13 +406,25 @@ def snomed(state: ClinicalState) -> ClinicalState:
             for concept in clean_concepts:
                 try:
                     # 1. Busca no banco (Retorna lista de dicts: [{'conceptId': ...}, ...])
-                    search_results = search_snomed(concept, k=1) 
+                    search_results = trace_call(
+                        state.get("session_id"),
+                        "snomed",
+                        f"search_snomed:chunk_{chunk.get('id', 0)}",
+                        lambda: search_snomed(concept, k=1),
+                        metadata={"concept": concept},
+                    )
                     
                     # 2. Chama a tool passando o conceito e a LISTA de dicionários
-                    final_mapping = postcoord_sn.invoke({
-                        "original_concept": concept,
-                        "precoord_chunks": search_results 
-                    })
+                    final_mapping = trace_call(
+                        state.get("session_id"),
+                        "snomed",
+                        f"postcoord_sn:chunk_{chunk.get('id', 0)}",
+                        lambda: postcoord_sn.invoke({
+                            "original_concept": concept,
+                            "precoord_chunks": search_results
+                        }),
+                        metadata={"concept": concept},
+                    )
                     
                     snomed_codings.append(final_mapping)
                     
@@ -385,7 +447,12 @@ def snomed(state: ClinicalState) -> ClinicalState:
 @traceable(name="Fhir")
 def fhir(state: ClinicalState) -> ClinicalState:
     mark_stage(state.get("session_id"), "fhir", "Gerando bundle FHIR e persistindo estado")
-    persistence_result = persist_pipeline_state(state)
+    persistence_result = trace_call(
+        state.get("session_id"),
+        "fhir",
+        "persist_pipeline_state",
+        lambda: persist_pipeline_state(state),
+    )
     metadata = dict(state.get("processing_metadata") or {})
     metadata["persistence"] = persistence_result
     state["processing_metadata"] = metadata
