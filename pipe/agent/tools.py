@@ -202,7 +202,14 @@ def infer_clinical_category(text: str) -> str:
     Analisa um segmento de texto clínico e o categoriza de acordo com o padrão FHIR (Level 4/5).
     Categorias: Clinical, Diagnostics, Medications, Workflow, Financial, Clinical Reasoning, Medication Definition.
     """
-    llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+    if not OPENAI_API_KEY:
+        raise RuntimeError("OPENAI_API_KEY não configurada no ambiente")
+
+    llm = ChatOpenAI(
+        model=os.getenv("ANON_MODEL", os.getenv("MODEL", "gpt-4o-mini")),
+        temperature=0.0,
+        api_key=OPENAI_API_KEY
+    )
     
     prompt = ChatPromptTemplate.from_template("""
     Você é um especialista em padrões FHIR. Classifique o texto clínico abaixo em uma das seguintes categorias:
