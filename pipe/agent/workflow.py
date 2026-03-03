@@ -45,6 +45,85 @@ llm = ChatOpenAI(
     api_key=OPENAI_API_KEY
 )
 
+_KNOWN_SECTION_TITLES = {
+    "PREVIO",
+    "PRÉVIO",
+    "HDA",
+    "HMA",
+    "ATUAL",
+    "SUBJETIVO",
+    "OBJETIVO",
+    "IMPRESSAO",
+    "IMPRESSÃO",
+    "CONDUTA",
+    "PLANO",
+    "CULTURAIS",
+    "ATB",
+    "INVASOES",
+    "INVASÕES",
+    "MUC",
+    "S",
+    "O",
+    "A",
+    "P",
+}
+
+
+def _normalize_heading_token(line: str) -> str:
+    token = (line or "").strip()
+    token = re.sub(r"^#+\s*", "", token)
+    token = token.rstrip(":").strip()
+    return token.upper()
+
+
+def _is_structural_heading(line: str) -> bool:
+    if not isinstance(line, str):
+        return False
+    stripped = line.strip()
+    if not stripped:
+        return False
+    normalized = _normalize_heading_token(stripped)
+    if normalized in _KNOWN_SECTION_TITLES:
+        return True
+    # Títulos curtos em caixa alta com ':' tendem a ser cabeçalho estrutural.
+    if stripped.endswith(":") and len(stripped) <= 40 and stripped.upper() == stripped:
+        return True
+    return False
+
+
+def _fallback_split_blocks(segmented_lines: list[str]) -> list[dict]:
+    blocks: list[dict] = []
+    current_title: str | None = None
+    current_lines: list[str] = []
+
+    def flush_current() -> None:
+        nonlocal current_title, current_lines
+        if current_title and current_lines:
+            blocks.append({
+                "titulo_detectado": current_title,
+                "linhas": current_lines,
+            })
+        current_title = None
+        current_lines = []
+
+    for line in segmented_lines:
+        if _is_structural_heading(line):
+            flush_current()
+            current_title = line.strip().rstrip(":").strip()
+            continue
+
+        if current_title is None:
+            # Ignora texto solto antes do primeiro cabeçalho estrutural.
+            if line.strip():
+                current_title = "INICIO"
+                current_lines.append(line)
+            continue
+
+        current_lines.append(line)
+
+    flush_current()
+    return blocks
+
 def save_partial_state_to_file(state: Dict[str, Any], stage: str) -> None:
     os.makedirs("debug_states", exist_ok=True)
 
@@ -104,17 +183,17 @@ def preprocess(state: ClinicalState) -> ClinicalState:
         print(f"Erro crítico na Tool de IA: {e}")
         blocos = []
    
-    # 4. ESTRATÉGIA DE FALLBACK (O "Pulo do Gato")
-    # Se 'blocos' estiver vazio (por erro ou resposta vazia da IA), 
-    # criamos um bloco manual para o pipeline não morrer.
+    # 4. ESTRATÉGIA DE FALLBACK ESTRUTURAL
+    # Se 'blocos' estiver vazio (por erro ou resposta vazia da IA),
+    # resegmenta deterministicamente por títulos estruturais.
     if not blocos:
-        print("🚀 Aplicando Fallback: Criando bloco único 'Geral' para processamento.")
-        blocos = [
-            {
-                "titulo_detectado": "Geral",
-                "linhas": segmented_lines
-            }
-        ]
+        print("🚀 Aplicando fallback estrutural por títulos clínicos.")
+        blocos = _fallback_split_blocks(segmented_lines)
+
+    # Último recurso para não interromper pipeline: mantém sem 'Geral'.
+    if not blocos:
+        first_non_empty = next((line for line in segmented_lines if line.strip()), "INICIO")
+        blocos = [{"titulo_detectado": first_non_empty.strip(), "linhas": segmented_lines}]
    
     # 5. Atualização do estado
     state["blocos"] = blocos
