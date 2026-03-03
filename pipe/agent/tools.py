@@ -1,3 +1,4 @@
+#tools.py
 from __future__ import annotations
 
 # ---------------------------
@@ -15,7 +16,6 @@ import pdfplumber
 from langchain.tools import tool
 from langchain_core.messages import HumanMessage, SystemMessage
 from langchain_openai import OpenAIEmbeddings
-from langchain_openai import ChatOpenAI
 from langchain_core.prompts import ChatPromptTemplate
 from pipe.agent.prompts import (
     ANON_CHAT_PHI_PROMPT_TEMPLATE,
@@ -28,9 +28,18 @@ from dotenv import load_dotenv
 from typing import List, Dict
 # Carrega as variáveis do arquivo .env
 load_dotenv()
+from langchain_openai import ChatOpenAI
 
-_llm = ChatOpenAI(model=os.getenv("ANON_MODEL", os.getenv("MODEL", "gpt-4o-mini")), temperature=0.0)
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 
+if not OPENAI_API_KEY:
+    raise RuntimeError("OPENAI_API_KEY não configurada no ambiente")
+
+_llm = ChatOpenAI(
+    model=os.getenv("ANON_MODEL", os.getenv("MODEL", "gpt-4o-mini")),
+    temperature=0.0,
+    api_key=OPENAI_API_KEY
+)
 # ============================================================
 # (NODE preprocess)TOOL 1 — ler_e_segmentar
 # ============================================================
