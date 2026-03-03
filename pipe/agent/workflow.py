@@ -10,16 +10,14 @@ from typing import Dict, Any, Optional
 from langchain_openai import ChatOpenAI
 from langchain_openai import OpenAIEmbeddings
 from langchain_core.messages import HumanMessage, AIMessage, SystemMessage, AnyMessage
-from langsmith import traceable
 from pipe.agent.state import ClinicalState
 from pipe.agent.prompts import (NORMALIZE_PROMPT)
 from pipe.agent.constants import (FHIR_CATEGORY_TO_RESOURCE)
-
-
-
+from langsmith import traceable
+# segmentation function
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_experimental.text_splitter import SemanticChunker
-
+# simple and  special tools 
 from .embeddings import search_snomed
 from .persistence import persist_pipeline_state
 from .runtime_status import mark_stage
@@ -34,25 +32,6 @@ from .tools import (
     segmentar_em_blocos_ia,
 )
 
-MODEL_NAME = os.getenv("MODEL", "gpt-4o-mini")
-llm = ChatOpenAI(model=MODEL_NAME, temperature=0)
-
-def _get_last_human_text(messages: list[AnyMessage] | None) -> str:
-    for msg in reversed(messages or []):
-        if isinstance(msg, HumanMessage):
-            return (msg.content or "").strip()
-        if isinstance(msg, dict):
-            msg_type = str(msg.get("type") or msg.get("role") or "").lower()
-            if msg_type in {"human", "user"}:
-                return str(msg.get("content") or "").strip()
-    return ""
-
-def _first_non_empty_line(text: str) -> str:
-    for line in (text or "").splitlines():
-        s = line.strip()
-        if s:
-            return s
-    return ""
 
 def save_partial_state_to_file(state: Dict[str, Any], stage: str) -> None:
     os.makedirs("debug_states", exist_ok=True)
@@ -189,10 +168,17 @@ def segment(state: ClinicalState) -> ClinicalState:
     )
     
     # 2. Configurar o Splitter Semântico (Refino)
-    semantic_splitter = SemanticChunker(
-        OpenAIEmbeddings(), 
-        breakpoint_threshold_type="percentile" 
-    )
+    # Em produção, se embeddings falhar por conexão, fazemos fallback sem derrubar a pipeline.
+    use_semantic_chunker = (os.getenv("USE_SEMANTIC_CHUNKER", "true").strip().lower() in {"1", "true", "yes", "on"})
+    semantic_splitter = None
+    if use_semantic_chunker:
+        try:
+            semantic_splitter = SemanticChunker(
+                OpenAIEmbeddings(),
+                breakpoint_threshold_type="percentile"
+            )
+        except Exception as e:
+            print(f"⚠️ SemanticChunker indisponível, usando fallback recursivo: {e}")
     
     processed_chunks = []
     chunk_id = 0
@@ -219,8 +205,19 @@ def segment(state: ClinicalState) -> ClinicalState:
         # B. Unimos os fragmentos com um espaço simples (removendo os \n indesejados)
         texto_normalizado = " ".join([f.strip() for f in fragmentos if f.strip()])
         
-        # C. Agora o SemanticChunker recebe um texto fluído, sem quebras aleatórias
-        splits_semanticos = semantic_splitter.split_text(texto_normalizado)
+        # C. Se SemanticChunker estiver disponível, usa chunk semântico.
+        # Caso contrário, ou se falhar por conexão, cai no fallback recursivo.
+        try:
+            if semantic_splitter is not None:
+                splits_semanticos = semantic_splitter.split_text(texto_normalizado)
+            else:
+                splits_semanticos = recursive_cleaner.split_text(texto_normalizado)
+        except Exception as e:
+            print(f"⚠️ Falha no chunk semântico, aplicando fallback recursivo: {e}")
+            splits_semanticos = recursive_cleaner.split_text(texto_normalizado)
+
+        if not splits_semanticos:
+            splits_semanticos = [texto_normalizado]
         
         for segment_text in splits_semanticos:
             # Limpeza final de espaços duplos que podem ter sobrado
