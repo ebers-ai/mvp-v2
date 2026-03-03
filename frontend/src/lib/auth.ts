@@ -13,27 +13,19 @@ const AUTH_EVENT = "ebers-auth-updated";
 
 const BASE_USERS: AppUser[] = [
   {
-    id: "ana",
-    name: "Dra. Ana Beatriz Silva",
-    crm: "CRM-SP 123456",
-    email: "ana.silva@hospital.com",
-    password: "ana123",
+    id: "giorgio",
+    name: "Giorgio",
+    crm: "",
+    email: "giorgioo.fp3@gmail.com",
+    password: "Ebersia03*",
     photoDataUrl: null,
   },
   {
-    id: "bruno",
-    name: "Dr. Bruno Carvalho",
-    crm: "CRM-RJ 334455",
-    email: "bruno.carvalho@hospital.com",
-    password: "bruno123",
-    photoDataUrl: null,
-  },
-  {
-    id: "luiza",
-    name: "Dra. Luiza Prado",
-    crm: "CRM-MG 778899",
-    email: "luiza.prado@hospital.com",
-    password: "luiza123",
+    id: "felipe",
+    name: "Felipe",
+    crm: "",
+    email: "felipedata20@gmail.com",
+    password: "Sabuga1000",
     photoDataUrl: null,
   },
 ];
