@@ -17,6 +17,7 @@ from langchain.tools import tool
 from langchain_core.messages import HumanMessage, SystemMessage
 from langchain_openai import OpenAIEmbeddings
 from langchain_core.prompts import ChatPromptTemplate
+from pydantic import BaseModel, Field, ValidationError
 from pipe.agent.prompts import (
     ANON_CHAT_PHI_PROMPT_TEMPLATE,
     INTL_CLINICAL_TERMS_PROMPT_TEMPLATE,
@@ -40,6 +41,27 @@ _llm = ChatOpenAI(
     temperature=0.0,
     api_key=OPENAI_API_KEY
 )
+
+
+class ClinicalBlock(BaseModel):
+    titulo_detectado: str
+    linhas: list[str] = Field(default_factory=list)
+
+
+class SegmentBlocksOutput(BaseModel):
+    blocos: list[ClinicalBlock] = Field(default_factory=list)
+
+
+def _extract_json_object(raw: str) -> str:
+    cleaned = raw.strip()
+    if "```" in cleaned:
+        cleaned = re.sub(r"```(?:json)?|```", "", cleaned).strip()
+    start = cleaned.find("{")
+    end = cleaned.rfind("}") + 1
+    if start == -1 or end <= start:
+        return cleaned
+    return cleaned[start:end]
+
 # ============================================================
 # (NODE preprocess)TOOL 1 — ler_e_segmentar
 # ============================================================
@@ -72,19 +94,30 @@ def segmentar_em_blocos_ia(lista_linhas: list[str]) -> dict:
     Retorna JSON no formato {"blocos": [{"titulo_detectado": str, "linhas": list[str]}]}.
     """
     try:
-        msg = _llm.invoke(
+        llm_json = _llm.bind(response_format={"type": "json_object"})
+        msg = llm_json.invoke(
             [
                 SystemMessage(content=SEGMENTAR_EM_BLOCOS_IA_PROMPT_TEMPLATE),
                 HumanMessage(content=json.dumps(lista_linhas, ensure_ascii=False)),
             ]
         )
 
-        raw = (msg.content or "").strip()
+        raw = msg.content or ""
 
         if isinstance(raw, list):
             raw = "".join(str(x) for x in raw)
-        data = json.loads(raw) if isinstance(raw, str) else raw
-        return data if isinstance(data, dict) else {"blocos": []}
+        if isinstance(raw, str):
+            raw_json = _extract_json_object(raw)
+            parsed = json.loads(raw_json) if raw_json else {}
+        elif isinstance(raw, dict):
+            parsed = raw
+        else:
+            parsed = {}
+
+        validated = SegmentBlocksOutput.model_validate(parsed)
+        return validated.model_dump()
+    except ValidationError as e:
+        return {"erro": f"schema_validation_error: {str(e)}"}
     except Exception as e:
         return {"erro": str(e)}
 
