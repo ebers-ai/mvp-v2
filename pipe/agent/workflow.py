@@ -1,3 +1,4 @@
+#workflow.py
 from __future__ import annotations
 from dotenv import load_dotenv 
 load_dotenv() 
@@ -32,6 +33,17 @@ from .tools import (
     segmentar_em_blocos_ia,
 )
 
+import os
+OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
+
+if not OPENAI_API_KEY:
+    raise RuntimeError("OPENAI_API_KEY não configurada no ambiente")
+
+llm = ChatOpenAI(
+    model=os.getenv("ANON_MODEL", os.getenv("MODEL", "gpt-4o-mini")),
+    temperature=0.0,
+    api_key=OPENAI_API_KEY
+)
 
 def save_partial_state_to_file(state: Dict[str, Any], stage: str) -> None:
     os.makedirs("debug_states", exist_ok=True)
@@ -186,7 +198,7 @@ def segment(state: ClinicalState) -> ClinicalState:
     if use_semantic_chunker:
         try:
             semantic_splitter = SemanticChunker(
-                OpenAIEmbeddings(),
+                OpenAIEmbeddings(api_key=OPENAI_API_KEY),
                 breakpoint_threshold_type="percentile"
             )
         except Exception as e:
