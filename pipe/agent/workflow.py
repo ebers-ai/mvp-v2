@@ -544,6 +544,13 @@ def fhir(state: ClinicalState) -> ClinicalState:
         "persist_pipeline_state",
         lambda: persist_pipeline_state(state),
     )
+    if not bool(persistence_result.get("ok")):
+        reason = str(persistence_result.get("reason") or "unknown_reason")
+        error = str(persistence_result.get("error") or "")
+        detail = f"persist_pipeline_state falhou: {reason}"
+        if error:
+            detail = f"{detail} | {error}"
+        raise RuntimeError(detail)
     metadata = dict(state.get("processing_metadata") or {})
     metadata["persistence"] = persistence_result
     state["processing_metadata"] = metadata
