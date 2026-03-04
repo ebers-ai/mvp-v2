@@ -20,7 +20,7 @@ const toFirstLine = (input: string): string => {
     .find((item) => item.length > 0);
 
   if (!line) return "Sem conteúdo";
-  return line.length > 84 ? `${line.slice(0, 84)}...` : line;
+  return line.length > 14 ? `${line.slice(0, 84)}...` : line;
 };
 
 const hasObjectContent = (value: unknown): boolean => {
