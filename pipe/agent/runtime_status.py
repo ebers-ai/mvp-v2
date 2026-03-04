@@ -22,6 +22,7 @@ STAGE_ORDER = [
 _STATUS_BY_SESSION: Dict[str, Dict[str, Any]] = {}
 _TRACE_BY_SESSION: Dict[str, list[Dict[str, Any]]] = {}
 _RUN_ID_BY_SESSION: Dict[str, int] = {}
+_RUN_META_BY_SESSION: Dict[str, Dict[str, str]] = {}
 _LOCK = Lock()
 _DEBUG_SCHEMA_READY = False
 _LAST_DB_ERROR: str | None = None
@@ -41,6 +42,18 @@ def _db_url() -> str:
     return fallback
 
 
+def _to_json_safe(value: Any) -> Any:
+    if isinstance(value, (str, int, float, bool)) or value is None:
+        return value
+    if isinstance(value, dict):
+        return {str(k): _to_json_safe(v) for k, v in value.items()}
+    if isinstance(value, list):
+        return [_to_json_safe(v) for v in value]
+    if isinstance(value, tuple):
+        return [_to_json_safe(v) for v in value]
+    return str(value)
+
+
 def _ensure_debug_tables(cur) -> None:
     cur.execute(
         """
@@ -51,14 +64,42 @@ def _ensure_debug_tables(cur) -> None:
             started_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
             finished_at TIMESTAMPTZ,
             session_id TEXT NOT NULL,
+            thread_id TEXT,
+            user_external_id TEXT,
             input_preview TEXT,
             status TEXT NOT NULL DEFAULT 'running',
             final_stage TEXT,
             final_action TEXT,
             progress INTEGER NOT NULL DEFAULT 0,
             error TEXT,
-            trace_count INTEGER NOT NULL DEFAULT 0
+            trace_count INTEGER NOT NULL DEFAULT 0,
+            result_jsonb JSONB NOT NULL DEFAULT '{}'::jsonb
         );
+        """
+    )
+    cur.execute(
+        """
+        ALTER TABLE pipeline_debug_runs
+        ADD COLUMN IF NOT EXISTS thread_id TEXT;
+        """
+    )
+    cur.execute(
+        """
+        ALTER TABLE pipeline_debug_runs
+        ADD COLUMN IF NOT EXISTS user_external_id TEXT;
+        """
+    )
+    cur.execute(
+        """
+        ALTER TABLE pipeline_debug_runs
+        ADD COLUMN IF NOT EXISTS result_jsonb JSONB NOT NULL DEFAULT '{}'::jsonb;
+        """
+    )
+    cur.execute(
+        """
+        UPDATE pipeline_debug_runs
+        SET thread_id = session_id
+        WHERE thread_id IS NULL OR thread_id = '';
         """
     )
     cur.execute(
@@ -69,11 +110,19 @@ def _ensure_debug_tables(cur) -> None:
     )
     cur.execute(
         """
+        CREATE INDEX IF NOT EXISTS idx_pipeline_debug_runs_user_thread
+        ON pipeline_debug_runs (user_external_id, thread_id, id DESC);
+        """
+    )
+    cur.execute(
+        """
         CREATE TABLE IF NOT EXISTS pipeline_debug_events (
             id BIGSERIAL PRIMARY KEY,
             created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
             run_id BIGINT NOT NULL REFERENCES pipeline_debug_runs(id) ON DELETE CASCADE,
             session_id TEXT NOT NULL,
+            thread_id TEXT,
+            user_external_id TEXT,
             event_type TEXT NOT NULL,
             stage TEXT,
             action TEXT,
@@ -90,8 +139,37 @@ def _ensure_debug_tables(cur) -> None:
     )
     cur.execute(
         """
+        ALTER TABLE pipeline_debug_events
+        ADD COLUMN IF NOT EXISTS thread_id TEXT;
+        """
+    )
+    cur.execute(
+        """
+        ALTER TABLE pipeline_debug_events
+        ADD COLUMN IF NOT EXISTS user_external_id TEXT;
+        """
+    )
+    cur.execute(
+        """
+        UPDATE pipeline_debug_events e
+        SET
+            thread_id = COALESCE(r.thread_id, r.session_id),
+            user_external_id = r.user_external_id
+        FROM pipeline_debug_runs r
+        WHERE e.run_id = r.id
+          AND ((e.thread_id IS NULL OR e.thread_id = '') OR e.user_external_id IS NULL);
+        """
+    )
+    cur.execute(
+        """
         CREATE INDEX IF NOT EXISTS idx_pipeline_debug_events_run_id
         ON pipeline_debug_events (run_id, id ASC);
+        """
+    )
+    cur.execute(
+        """
+        CREATE INDEX IF NOT EXISTS idx_pipeline_debug_events_thread_id
+        ON pipeline_debug_events (thread_id, id ASC);
         """
     )
 
@@ -124,15 +202,20 @@ def _db_execute(fn: Callable[[Any], Any]) -> Any:
         return None
 
 
-def _create_debug_run(session_id: str, input_preview: str | None = None) -> int | None:
+def _create_debug_run(
+    session_id: str,
+    thread_id: str,
+    user_external_id: str | None = None,
+    input_preview: str | None = None,
+) -> int | None:
     def _insert(cur):
         cur.execute(
             """
-            INSERT INTO pipeline_debug_runs (session_id, input_preview, status, progress)
-            VALUES (%s, %s, 'running', 0)
+            INSERT INTO pipeline_debug_runs (session_id, thread_id, user_external_id, input_preview, status, progress)
+            VALUES (%s, %s, %s, %s, 'running', 0)
             RETURNING id;
             """,
-            (session_id, input_preview),
+            (session_id, thread_id, user_external_id, input_preview),
         )
         row = cur.fetchone()
         return int(row[0]) if row else None
@@ -156,6 +239,7 @@ def _append_debug_event(
 ) -> None:
     with _LOCK:
         run_id = _RUN_ID_BY_SESSION.get(session_id)
+        run_meta = dict(_RUN_META_BY_SESSION.get(session_id) or {})
     if not run_id:
         return
 
@@ -165,14 +249,16 @@ def _append_debug_event(
         cur.execute(
             """
             INSERT INTO pipeline_debug_events (
-                run_id, session_id, event_type, stage, action, operation, status, progress, error,
+                run_id, session_id, thread_id, user_external_id, event_type, stage, action, operation, status, progress, error,
                 metadata, started_at, ended_at, duration_ms
             )
-            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s);
+            VALUES (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s);
             """,
             (
                 run_id,
                 session_id,
+                run_meta.get("thread_id"),
+                run_meta.get("user_external_id"),
                 event_type,
                 stage,
                 action,
@@ -240,7 +326,12 @@ def _progress_for_stage(stage: str) -> int:
     return int((index / len(STAGE_ORDER)) * 100)
 
 
-def init_session_status(session_id: str, input_preview: str | None = None) -> Dict[str, Any]:
+def init_session_status(
+    session_id: str,
+    input_preview: str | None = None,
+    user_external_id: str | None = None,
+    thread_id: str | None = None,
+) -> Dict[str, Any]:
     payload = {
         "session_id": session_id,
         "status": "running",
@@ -254,10 +345,22 @@ def init_session_status(session_id: str, input_preview: str | None = None) -> Di
         _STATUS_BY_SESSION[session_id] = payload
         _TRACE_BY_SESSION[session_id] = []
         _RUN_ID_BY_SESSION.pop(session_id, None)
-    run_id = _create_debug_run(session_id=session_id, input_preview=input_preview)
+        _RUN_META_BY_SESSION.pop(session_id, None)
+    thread = (thread_id or session_id or "").strip()
+    user = (user_external_id or "").strip() or None
+    run_id = _create_debug_run(
+        session_id=session_id,
+        thread_id=thread,
+        user_external_id=user,
+        input_preview=input_preview,
+    )
     if run_id:
         with _LOCK:
             _RUN_ID_BY_SESSION[session_id] = int(run_id)
+            _RUN_META_BY_SESSION[session_id] = {
+                "thread_id": thread,
+                "user_external_id": user or "",
+            }
         _append_debug_event(
             session_id=session_id,
             event_type="status",
@@ -687,6 +790,265 @@ def list_debug_runs(
             "limit": safe_limit,
             "offset": safe_offset,
             "runs": runs,
+        }
+
+    result = _db_execute(_select)
+    if not isinstance(result, dict):
+        return {"ok": False, "reason": "db_unavailable", "error": _LAST_DB_ERROR}
+    return result
+
+
+def save_run_result(session_id: str | None, result_payload: Dict[str, Any]) -> None:
+    sid = (session_id or "").strip()
+    if not sid:
+        return
+    with _LOCK:
+        run_id = _RUN_ID_BY_SESSION.get(sid)
+    if not run_id:
+        return
+
+    safe_payload = _to_json_safe(result_payload if isinstance(result_payload, dict) else {})
+
+    def _update(cur):
+        from psycopg2.extras import Json
+
+        cur.execute(
+            """
+            UPDATE pipeline_debug_runs
+            SET updated_at = NOW(), result_jsonb = %s
+            WHERE id = %s;
+            """,
+            (Json(safe_payload), run_id),
+        )
+
+    _db_execute(_update)
+
+
+def list_threads_by_user(user_external_id: str, limit: int = 30, offset: int = 0) -> Dict[str, Any]:
+    uid = (user_external_id or "").strip()
+    if not uid:
+        return {"ok": False, "reason": "missing_user_external_id"}
+    safe_limit = max(1, min(100, int(limit)))
+    safe_offset = max(0, int(offset))
+
+    def _select(cur):
+        cur.execute(
+            """
+            SELECT COUNT(*)
+            FROM (
+                SELECT DISTINCT COALESCE(NULLIF(thread_id, ''), session_id)
+                FROM pipeline_debug_runs
+                WHERE user_external_id = %s
+            ) t;
+            """,
+            (uid,),
+        )
+        count_row = cur.fetchone()
+        total = int(count_row[0]) if count_row else 0
+        cur.execute(
+            """
+            WITH latest AS (
+                SELECT DISTINCT ON (COALESCE(NULLIF(thread_id, ''), session_id))
+                    id,
+                    COALESCE(NULLIF(thread_id, ''), session_id) AS thread_id,
+                    session_id,
+                    user_external_id,
+                    created_at,
+                    started_at,
+                    finished_at,
+                    status,
+                    input_preview,
+                    final_stage,
+                    final_action,
+                    progress,
+                    error
+                FROM pipeline_debug_runs
+                WHERE user_external_id = %s
+                ORDER BY COALESCE(NULLIF(thread_id, ''), session_id), id DESC
+            )
+            SELECT
+                id,
+                thread_id,
+                session_id,
+                user_external_id,
+                created_at,
+                started_at,
+                finished_at,
+                status,
+                input_preview,
+                final_stage,
+                final_action,
+                progress,
+                error
+            FROM latest
+            ORDER BY created_at DESC
+            LIMIT %s OFFSET %s;
+            """,
+            (uid, safe_limit, safe_offset),
+        )
+        rows = cur.fetchall() or []
+        threads = []
+        for row in rows:
+            threads.append(
+                {
+                    "thread_id": str(row[1] or ""),
+                    "session_id": str(row[2] or ""),
+                    "user_external_id": str(row[3] or ""),
+                    "created_at": str(row[4]),
+                    "started_at": str(row[5]) if row[5] else None,
+                    "finished_at": str(row[6]) if row[6] else None,
+                    "status": str(row[7] or ""),
+                    "input_preview": str(row[8] or ""),
+                    "final_stage": str(row[9] or ""),
+                    "final_action": str(row[10] or ""),
+                    "progress": int(row[11] or 0),
+                    "error": row[12],
+                }
+            )
+        return {
+            "ok": True,
+            "total": total,
+            "limit": safe_limit,
+            "offset": safe_offset,
+            "threads": threads,
+        }
+
+    result = _db_execute(_select)
+    if not isinstance(result, dict):
+        return {"ok": False, "reason": "db_unavailable", "error": _LAST_DB_ERROR}
+    return result
+
+
+def load_thread_details(thread_id: str, user_external_id: str | None = None) -> Dict[str, Any]:
+    tid = (thread_id or "").strip()
+    uid = (user_external_id or "").strip()
+    if not tid:
+        return {"ok": False, "reason": "missing_thread_id"}
+
+    def _select(cur):
+        if uid:
+            cur.execute(
+                """
+                SELECT
+                    id,
+                    COALESCE(NULLIF(thread_id, ''), session_id) AS thread_id,
+                    session_id,
+                    user_external_id,
+                    created_at,
+                    started_at,
+                    finished_at,
+                    status,
+                    input_preview,
+                    final_stage,
+                    final_action,
+                    progress,
+                    error,
+                    result_jsonb
+                FROM pipeline_debug_runs
+                WHERE COALESCE(NULLIF(thread_id, ''), session_id) = %s
+                  AND user_external_id = %s
+                ORDER BY id DESC
+                LIMIT 1;
+                """,
+                (tid, uid),
+            )
+        else:
+            cur.execute(
+                """
+                SELECT
+                    id,
+                    COALESCE(NULLIF(thread_id, ''), session_id) AS thread_id,
+                    session_id,
+                    user_external_id,
+                    created_at,
+                    started_at,
+                    finished_at,
+                    status,
+                    input_preview,
+                    final_stage,
+                    final_action,
+                    progress,
+                    error,
+                    result_jsonb
+                FROM pipeline_debug_runs
+                WHERE COALESCE(NULLIF(thread_id, ''), session_id) = %s
+                ORDER BY id DESC
+                LIMIT 1;
+                """,
+                (tid,),
+            )
+        run_row = cur.fetchone()
+        if not run_row:
+            return {"ok": False, "reason": "not_found"}
+
+        run_id = int(run_row[0])
+        cur.execute(
+            """
+            SELECT
+                id,
+                created_at,
+                event_type,
+                stage,
+                action,
+                operation,
+                status,
+                progress,
+                error,
+                metadata,
+                started_at,
+                ended_at,
+                duration_ms
+            FROM pipeline_debug_events
+            WHERE run_id = %s
+            ORDER BY id ASC;
+            """,
+            (run_id,),
+        )
+        event_rows = cur.fetchall() or []
+        events = []
+        for row in event_rows:
+            metadata = row[9]
+            if not isinstance(metadata, dict):
+                metadata = {}
+            events.append(
+                {
+                    "id": int(row[0]),
+                    "created_at": str(row[1]),
+                    "event_type": str(row[2] or ""),
+                    "stage": str(row[3] or ""),
+                    "action": str(row[4] or ""),
+                    "operation": str(row[5] or ""),
+                    "status": str(row[6] or ""),
+                    "progress": int(row[7] or 0),
+                    "error": row[8],
+                    "metadata": metadata,
+                    "started_at": str(row[10]) if row[10] else None,
+                    "ended_at": str(row[11]) if row[11] else None,
+                    "duration_ms": int(row[12] or 0),
+                }
+            )
+
+        result_jsonb = run_row[13]
+        if not isinstance(result_jsonb, dict):
+            result_jsonb = {}
+        return {
+            "ok": True,
+            "thread": {
+                "thread_id": str(run_row[1] or ""),
+                "session_id": str(run_row[2] or ""),
+                "user_external_id": str(run_row[3] or ""),
+                "created_at": str(run_row[4]),
+                "started_at": str(run_row[5]) if run_row[5] else None,
+                "finished_at": str(run_row[6]) if run_row[6] else None,
+                "status": str(run_row[7] or ""),
+                "input_preview": str(run_row[8] or ""),
+                "final_stage": str(run_row[9] or ""),
+                "final_action": str(run_row[10] or ""),
+                "progress": int(run_row[11] or 0),
+                "error": run_row[12],
+                "result": result_jsonb,
+            },
+            "events": events,
         }
 
     result = _db_execute(_select)
