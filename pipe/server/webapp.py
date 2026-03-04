@@ -6,6 +6,7 @@ import re
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import JSONResponse, StreamingResponse
 from fastapi.middleware.cors import CORSMiddleware
+from pydantic import BaseModel
 
 from pipe.agent.graph import agent, normalize_session_id
 from pipe.agent.persistence import load_latest_pipeline_state
@@ -30,6 +31,95 @@ app.add_middleware(
 )
 
 _RUNNING_PIPELINES: dict[str, asyncio.Task] = {}
+
+_DEFAULT_AUTH_USERS = [
+    {
+        "external_id": "giorgio",
+        "name": "Giorgio",
+        "crm": None,
+        "email": "giorgioo.fp3@gmail.com",
+        "password": "Ebersia03*",
+    },
+    {
+        "external_id": "felipe",
+        "name": "Felipe",
+        "crm": None,
+        "email": "felipedata20@gmail.com",
+        "password": "Sabuga1000",
+    },
+]
+
+
+class LoginRequest(BaseModel):
+    email: str
+    password: str
+
+
+def _database_url_pipeline() -> str:
+    value = (os.getenv("DATABASE_URL_PIPELINE") or "").strip()
+    if not value:
+        raise HTTPException(
+            status_code=500,
+            detail="DATABASE_URL_PIPELINE não configurada no ambiente",
+        )
+    return value
+
+
+def _ensure_users_table_and_seed(cur) -> None:
+    cur.execute(
+        """
+        CREATE TABLE IF NOT EXISTS users (
+            id BIGSERIAL PRIMARY KEY,
+            external_id TEXT UNIQUE,
+            name TEXT NOT NULL,
+            crm TEXT,
+            email TEXT UNIQUE NOT NULL,
+            password TEXT NOT NULL,
+            photo_url TEXT,
+            is_active BOOLEAN NOT NULL DEFAULT TRUE,
+            created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+        );
+        """
+    )
+    cur.execute(
+        """
+        ALTER TABLE users
+        ADD COLUMN IF NOT EXISTS password TEXT;
+        """
+    )
+    cur.execute(
+        """
+        UPDATE users
+        SET password = ''
+        WHERE password IS NULL;
+        """
+    )
+    cur.execute(
+        """
+        ALTER TABLE users
+        ALTER COLUMN password SET NOT NULL;
+        """
+    )
+    for user in _DEFAULT_AUTH_USERS:
+        cur.execute(
+            """
+            INSERT INTO users (external_id, name, crm, email, password, is_active)
+            VALUES (%s, %s, %s, %s, %s, TRUE)
+            ON CONFLICT (email) DO UPDATE SET
+                external_id = EXCLUDED.external_id,
+                name = EXCLUDED.name,
+                crm = EXCLUDED.crm,
+                password = EXCLUDED.password,
+                is_active = TRUE;
+            """,
+            (
+                user["external_id"],
+                user["name"],
+                user["crm"],
+                user["email"],
+                user["password"],
+            ),
+        )
 
 def cfg(session_id: str):
     return {"configurable": {"thread_id": session_id}}
@@ -76,6 +166,63 @@ def _last_ai_text(messages):
 
 
 # -------- endpoints --------
+@app.post("/auth/login")
+async def auth_login(payload: LoginRequest):
+    email = (payload.email or "").strip().lower()
+    password_input = str(payload.password or "")
+    if not email or not password_input:
+        raise HTTPException(status_code=400, detail="Campos 'email' e 'password' são obrigatórios")
+
+    try:
+        import psycopg2
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=f"psycopg2 indisponível: {exc}") from exc
+
+    database_url = _database_url_pipeline()
+    try:
+        conn = psycopg2.connect(database_url)
+        try:
+            with conn:
+                with conn.cursor() as cur:
+                    _ensure_users_table_and_seed(cur)
+                    cur.execute(
+                        """
+                        SELECT external_id, name, crm, email, photo_url, is_active, password
+                        FROM users
+                        WHERE lower(email) = lower(%s)
+                        LIMIT 1;
+                        """,
+                        (email,),
+                    )
+                    row = cur.fetchone()
+        finally:
+            conn.close()
+    except HTTPException:
+        raise
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=f"Falha no banco: {exc}") from exc
+
+    if not row:
+        raise HTTPException(status_code=401, detail="Credenciais inválidas")
+
+    external_id, name, crm, email, photo_url, is_active, password = row
+    if not bool(is_active):
+        raise HTTPException(status_code=403, detail="Usuário inativo")
+    if str(password or "") != password_input:
+        raise HTTPException(status_code=401, detail="Credenciais inválidas")
+
+    return {
+        "ok": True,
+        "user": {
+            "id": str(external_id or email),
+            "name": str(name or ""),
+            "crm": str(crm or ""),
+            "email": str(email or ""),
+            "photoDataUrl": str(photo_url or "") or None,
+        },
+    }
+
+
 async def _run_pipeline_background(sid: str, text: str, max_attempts: int) -> None:
     state_in = {
         "messages": _to_human_messages(text),

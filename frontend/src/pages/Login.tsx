@@ -7,6 +7,7 @@ const Login = () => {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState<string | null>(null);
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
   useEffect(() => {
     if (getCurrentUser()) {
@@ -14,17 +15,23 @@ const Login = () => {
     }
   }, [navigate]);
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
-    const user = authenticate(email, password);
-
-    if (!user) {
-      setError("Credenciais inválidas.");
-      return;
+    if (isSubmitting) return;
+    setIsSubmitting(true);
+    try {
+      const user = await authenticate(email, password);
+      if (!user) {
+        setError("Credenciais inválidas.");
+        return;
+      }
+      setError(null);
+      navigate("/");
+    } catch {
+      setError("Não foi possível conectar ao serviço de login.");
+    } finally {
+      setIsSubmitting(false);
     }
-
-    setError(null);
-    navigate("/");
   };
 
   return (
@@ -69,9 +76,10 @@ const Login = () => {
 
           <button
             type="submit"
+            disabled={isSubmitting}
             className="h-10 w-full rounded-md bg-foreground text-sm font-medium text-background transition-colors hover:bg-foreground/90"
           >
-            Entrar
+            {isSubmitting ? "Entrando..." : "Entrar"}
           </button>
         </form>
       </div>
