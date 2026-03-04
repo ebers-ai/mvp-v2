@@ -24,6 +24,7 @@ _TRACE_BY_SESSION: Dict[str, list[Dict[str, Any]]] = {}
 _RUN_ID_BY_SESSION: Dict[str, int] = {}
 _LOCK = Lock()
 _DEBUG_SCHEMA_READY = False
+_LAST_DB_ERROR: str | None = None
 _TRACE_MAX_EVENTS = max(50, int((os.getenv("PIPELINE_TRACE_MAX_EVENTS") or "500").strip()))
 T = TypeVar("T")
 
@@ -32,17 +33,12 @@ def _utc_now_iso() -> str:
     return datetime.now(timezone.utc).isoformat()
 
 
-def _db_live_enabled() -> bool:
-    return (os.getenv("DB_LIVE", "false") or "").strip().lower() in {
-        "1",
-        "true",
-        "yes",
-        "on",
-    }
-
-
 def _db_url() -> str:
-    return (os.getenv("DATABASE_URL_PIPELINE") or "").strip()
+    primary = (os.getenv("DATABASE_URL_PIPELINE") or "").strip()
+    if primary:
+        return primary
+    fallback = (os.getenv("DATABASE_PUBLIC_URL") or "").strip()
+    return fallback
 
 
 def _ensure_debug_tables(cur) -> None:
@@ -101,11 +97,11 @@ def _ensure_debug_tables(cur) -> None:
 
 
 def _db_execute(fn: Callable[[Any], Any]) -> Any:
-    global _DEBUG_SCHEMA_READY
-    if not _db_live_enabled():
-        return None
+    global _DEBUG_SCHEMA_READY, _LAST_DB_ERROR
     db_url = _db_url()
     if not db_url:
+        _LAST_DB_ERROR = "DATABASE_URL_PIPELINE/DATABASE_PUBLIC_URL não configurada"
+        print(f"[pipeline-debug-db] {_LAST_DB_ERROR}")
         return None
     try:
         import psycopg2
@@ -117,10 +113,14 @@ def _db_execute(fn: Callable[[Any], Any]) -> Any:
                     if not _DEBUG_SCHEMA_READY:
                         _ensure_debug_tables(cur)
                         _DEBUG_SCHEMA_READY = True
-                    return fn(cur)
+                    result = fn(cur)
+                    _LAST_DB_ERROR = None
+                    return result
         finally:
             conn.close()
-    except Exception:
+    except Exception as exc:
+        _LAST_DB_ERROR = str(exc)
+        print(f"[pipeline-debug-db] {_LAST_DB_ERROR}")
         return None
 
 
@@ -583,7 +583,7 @@ def load_latest_debug_run(session_id: str | None = None) -> Dict[str, Any]:
 
     result = _db_execute(_select)
     if not isinstance(result, dict):
-        return {"ok": False, "reason": "db_unavailable"}
+        return {"ok": False, "reason": "db_unavailable", "error": _LAST_DB_ERROR}
     return result
 
 
@@ -691,7 +691,7 @@ def list_debug_runs(
 
     result = _db_execute(_select)
     if not isinstance(result, dict):
-        return {"ok": False, "reason": "db_unavailable"}
+        return {"ok": False, "reason": "db_unavailable", "error": _LAST_DB_ERROR}
     return result
 
 
@@ -849,5 +849,5 @@ def list_debug_events(
 
     result = _db_execute(_select)
     if not isinstance(result, dict):
-        return {"ok": False, "reason": "db_unavailable"}
+        return {"ok": False, "reason": "db_unavailable", "error": _LAST_DB_ERROR}
     return result
