@@ -69,6 +69,20 @@ class ThreadFavoriteRequest(BaseModel):
     favorite: bool = True
 
 
+def _to_thread_preview(text: str, max_chars: int = 10) -> str:
+    line = ""
+    for item in str(text or "").splitlines():
+        candidate = item.strip()
+        if candidate:
+            line = candidate
+            break
+    if not line:
+        return "Sem conteúdo"
+    if len(line) <= max_chars:
+        return line
+    return f"{line[:max_chars]}..."
+
+
 def _is_local_sqlite_auth_enabled() -> bool:
     return (os.getenv("AUTH_LOCAL_SQLITE", "false") or "").strip().lower() in {
         "1",
@@ -390,7 +404,7 @@ async def chat(req: Request):
 
     init_session_status(
         sid,
-        input_preview=text,
+        input_preview=_to_thread_preview(text, max_chars=10),
         user_external_id=user_id,
         thread_id=sid,
     )
@@ -416,7 +430,7 @@ async def threads(user_id: str, limit: int = 30, offset: int = 0, favorites_only
         raise HTTPException(status_code=500, detail=result)
     items = []
     for row in result.get("threads", []):
-        input_preview = str(row.get("input_preview") or "Sem conteúdo")
+        input_preview = _to_thread_preview(str(row.get("input_preview") or ""), max_chars=10)
         items.append(
             {
                 "id": str(row.get("thread_id") or ""),
