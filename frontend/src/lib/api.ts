@@ -2,6 +2,16 @@ import { ClinicalData, ClinicalChunk, ClinicalBlock } from "@/types/clinical";
 
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:8000";
 
+export type ThreadListItem = {
+  id: string;
+  createdAt: string;
+  firstLine: string;
+  inputPreview: string;
+  durationMs: number;
+  fhirGenerated: boolean;
+  snomedComplete: boolean;
+};
+
 type LatestPipelineResponse = {
   ok: boolean;
   state: Record<string, unknown>;
@@ -110,6 +120,36 @@ export async function processPipelineInput(input: string, sessionId: string): Pr
   }
 }
 
+export async function processPipelineInputWithUser(
+  input: string,
+  sessionId: string,
+  userId: string | null,
+): Promise<void> {
+  const maxAttempts = 3;
+  for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
+    const response = await fetch(`${API_BASE_URL}/chat`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ input, session_id: sessionId, user_id: userId || undefined }),
+    });
+
+    if (response.ok) return;
+
+    const detail = await response.text();
+    const retryAfterHeader = response.headers.get("Retry-After");
+    const retryAfterSeconds = retryAfterHeader ? Number.parseInt(retryAfterHeader, 10) : NaN;
+    const shouldRetry = response.status === 429 && attempt < maxAttempts;
+    if (shouldRetry) {
+      const waitMs = Number.isFinite(retryAfterSeconds)
+        ? Math.max(300, retryAfterSeconds * 1000)
+        : 1200 * attempt;
+      await new Promise((resolve) => setTimeout(resolve, waitMs));
+      continue;
+    }
+    throw new Error(`Falha no processamento (${response.status}): ${detail}`);
+  }
+}
+
 export async function fetchLatestPipelineState(sessionId: string): Promise<ClinicalData | null> {
   const response = await fetch(
     `${API_BASE_URL}/pipeline/latest?session_id=${encodeURIComponent(sessionId)}`,
@@ -153,4 +193,27 @@ export async function fetchPipelineStatus(sessionId: string): Promise<PipelineRu
   }
 
   return (await response.json()) as PipelineRuntimeStatus;
+}
+
+export async function fetchUserThreads(
+  userId: string,
+  limit = 30,
+  offset = 0,
+): Promise<{ total: number; threads: ThreadListItem[] }> {
+  const response = await fetch(
+    `${API_BASE_URL}/threads?user_id=${encodeURIComponent(userId)}&limit=${limit}&offset=${offset}`,
+  );
+  if (!response.ok) {
+    const detail = await response.text();
+    throw new Error(`Falha ao carregar threads (${response.status}): ${detail}`);
+  }
+  const payload = (await response.json()) as {
+    ok: boolean;
+    total: number;
+    threads: ThreadListItem[];
+  };
+  if (!payload.ok) {
+    return { total: 0, threads: [] };
+  }
+  return { total: Number(payload.total || 0), threads: Array.isArray(payload.threads) ? payload.threads : [] };
 }

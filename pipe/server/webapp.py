@@ -226,10 +226,11 @@ async def auth_login(payload: LoginRequest):
     }
 
 
-async def _run_pipeline_background(sid: str, text: str, max_attempts: int) -> None:
+async def _run_pipeline_background(sid: str, text: str, max_attempts: int, user_id: str | None = None) -> None:
     state_in = {
         "messages": _to_human_messages(text),
         "session_id": sid,
+        "user_id": (user_id or "").strip() or None,
         "clinical_text_raw": text,
     }
     last_error: Exception | None = None
@@ -261,6 +262,7 @@ async def _run_pipeline_background(sid: str, text: str, max_attempts: int) -> No
 async def chat(req: Request):
     body = await req.json()
     sid = normalize_session_id(body.get("session_id", "web:anon"))
+    user_id = str(body.get("user_id") or "").strip() or None
     text = (body.get("input") or "").strip()
     if not text:
         raise HTTPException(status_code=400, detail="Campo 'input' é obrigatório")
@@ -277,13 +279,158 @@ async def chat(req: Request):
         )
 
     init_session_status(sid, input_preview=text)
-    task = asyncio.create_task(_run_pipeline_background(sid, text, max_attempts))
+    task = asyncio.create_task(_run_pipeline_background(sid, text, max_attempts, user_id=user_id))
     _RUNNING_PIPELINES[sid] = task
     task.add_done_callback(lambda _task, _sid=sid: _RUNNING_PIPELINES.pop(_sid, None))
     return JSONResponse(
         status_code=202,
         content={"accepted": True, "status": "started", "session_id": sid},
     )
+
+
+@app.get("/threads")
+async def threads(user_id: str, limit: int = 30, offset: int = 0):
+    uid = str(user_id or "").strip()
+    if not uid:
+        raise HTTPException(status_code=400, detail="Parâmetro 'user_id' é obrigatório")
+    safe_limit = max(1, min(100, int(limit)))
+    safe_offset = max(0, int(offset))
+
+    try:
+        import psycopg2
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=f"psycopg2 indisponível: {exc}") from exc
+
+    database_url = _database_url_pipeline()
+    try:
+        conn = psycopg2.connect(database_url)
+        try:
+            with conn:
+                with conn.cursor() as cur:
+                    cur.execute(
+                        """
+                        SELECT COUNT(*)
+                        FROM (
+                            SELECT DISTINCT session_id
+                            FROM pipeline_runs
+                            WHERE user_external_id = %s
+                        ) t;
+                        """,
+                        (uid,),
+                    )
+                    row = cur.fetchone()
+                    total = int(row[0]) if row else 0
+
+                    cur.execute(
+                        """
+                        WITH latest AS (
+                            SELECT DISTINCT ON (pr.session_id)
+                                pr.id,
+                                pr.session_id,
+                                pr.created_at,
+                                pr.clinical_text_raw,
+                                pr.clinical_text
+                            FROM pipeline_runs pr
+                            WHERE pr.user_external_id = %s
+                            ORDER BY pr.session_id, pr.id DESC
+                        )
+                        SELECT
+                            l.id,
+                            l.session_id,
+                            l.created_at,
+                            COALESCE(NULLIF(l.clinical_text_raw, ''), NULLIF(l.clinical_text, ''), 'Sem conteúdo') AS input_preview,
+                            COALESCE(stats.fhir_generated, FALSE) AS fhir_generated,
+                            COALESCE(stats.snomed_complete, FALSE) AS snomed_complete
+                        FROM latest l
+                        LEFT JOIN LATERAL (
+                            SELECT
+                                COUNT(*) > 0
+                                AND BOOL_OR(jsonb_typeof(pc.fhir_structured) = 'object' AND pc.fhir_structured <> '{}'::jsonb)
+                                    AS fhir_generated,
+                                COUNT(*) > 0
+                                AND BOOL_AND(
+                                    jsonb_typeof(pc.primary_snomed) = 'object'
+                                    AND pc.primary_snomed <> '{}'::jsonb
+                                    AND COALESCE(pc.error, '') = ''
+                                ) AS snomed_complete
+                            FROM pipeline_chunks pc
+                            WHERE pc.run_id = l.id
+                        ) stats ON TRUE
+                        ORDER BY l.created_at DESC
+                        LIMIT %s OFFSET %s;
+                        """,
+                        (uid, safe_limit, safe_offset),
+                    )
+                    rows = cur.fetchall() or []
+        finally:
+            conn.close()
+    except HTTPException:
+        raise
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=f"Falha no banco: {exc}") from exc
+
+    items = []
+    for row in rows:
+        items.append(
+            {
+                "id": str(row[1]),
+                "createdAt": str(row[2]),
+                "firstLine": str(row[3]),
+                "inputPreview": str(row[3]),
+                "durationMs": 0,
+                "fhirGenerated": bool(row[4]),
+                "snomedComplete": bool(row[5]),
+            }
+        )
+    return {
+        "ok": True,
+        "total": total,
+        "limit": safe_limit,
+        "offset": safe_offset,
+        "threads": items,
+    }
+
+
+@app.get("/db/usage")
+async def db_usage():
+    tables = [
+        {"name": "users", "purpose": "autenticação", "used_by": ["/auth/login"]},
+        {"name": "pipeline_runs", "purpose": "estado final consolidado por run", "used_by": ["/pipeline/latest", "/threads"]},
+        {"name": "pipeline_chunks", "purpose": "detalhe por chunk", "used_by": ["/pipeline/latest", "/threads"]},
+        {"name": "pipeline_debug_runs", "purpose": "debug por execução", "used_by": ["/pipeline/debug/*"]},
+        {"name": "pipeline_debug_events", "purpose": "debug por etapa/operação", "used_by": ["/pipeline/debug/*"]},
+    ]
+    try:
+        import psycopg2
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=f"psycopg2 indisponível: {exc}") from exc
+
+    database_url = _database_url_pipeline()
+    try:
+        conn = psycopg2.connect(database_url)
+        try:
+            with conn:
+                with conn.cursor() as cur:
+                    for table in tables:
+                        table_name = table["name"]
+                        cur.execute("SELECT to_regclass(%s);", (f"public.{table_name}",))
+                        reg = cur.fetchone()
+                        exists = bool(reg and reg[0])
+                        table["exists"] = exists
+                        if exists:
+                            cur.execute(f"SELECT COUNT(*) FROM {table_name};")
+                            count_row = cur.fetchone()
+                            table["row_count"] = int(count_row[0]) if count_row else 0
+                        else:
+                            table["row_count"] = 0
+        finally:
+            conn.close()
+    except HTTPException:
+        raise
+    except Exception as exc:
+        raise HTTPException(status_code=500, detail=f"Falha no banco: {exc}") from exc
+
+    return {"ok": True, "tables": tables}
 
 @app.get("/stream")
 async def stream(session_id: str, input: str):

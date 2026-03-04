@@ -2,14 +2,10 @@ import {
   fetchLatestPipelineState,
   fetchPipelineStatus,
   PipelineRuntimeStatus,
-  processPipelineInput,
+  processPipelineInputWithUser,
   waitLatestPipelineState,
 } from "@/lib/api";
-import {
-  createThreadHistoryEntry,
-  getThreadHistoryEntry,
-  upsertThreadHistoryEntry,
-} from "@/lib/threadHistory";
+import { getCurrentUser } from "@/lib/auth";
 
 const ACTIVE_RUN_STORAGE_KEY = "ebers.pipeline.active.v1";
 
@@ -41,26 +37,6 @@ let runtimeState: PipelineRuntimeSnapshot = {
 
 const listeners = new Set<Listener>();
 const monitoredSessions = new Set<string>();
-
-const createErrorFallbackData = (inputPreview: string, errorMessage: string) => ({
-  clinical_text_raw: inputPreview,
-  clinical_text: inputPreview,
-  blocos: [],
-  chunks: [
-    {
-      id: 0,
-      raw: inputPreview,
-      anon: "",
-      normalized: "",
-      clinical_category: "erro",
-      concepts_text: "",
-      primary_snomed: {},
-      fhir_structured: {},
-      status: "error",
-      error: errorMessage,
-    },
-  ],
-});
 
 const emit = (event?: PipelineRuntimeEvent) => {
   for (const listener of listeners) listener({ ...runtimeState }, event);
@@ -125,7 +101,8 @@ const monitorExecution = async (
 
   try {
     if (!options.resumeOnly) {
-      await processPipelineInput(inputPreview, sessionId);
+      const user = getCurrentUser();
+      await processPipelineInputWithUser(inputPreview, sessionId, user?.id || null);
     }
 
     let finalStatus = await fetchPipelineStatus(sessionId);
@@ -160,15 +137,6 @@ const monitorExecution = async (
         throw new Error("Pipeline concluída sem estado persistido para a thread.");
       }
 
-      const durationMs = Math.max(0, Date.now() - startedAt);
-      const historyEntry = createThreadHistoryEntry({
-        id: sessionId,
-        input: inputPreview,
-        durationMs,
-        data: latestData,
-      });
-      upsertThreadHistoryEntry(historyEntry);
-
       setRuntimeState(
         {
           isRunning: false,
@@ -192,18 +160,6 @@ const monitorExecution = async (
   } catch (error) {
     const message =
       error instanceof Error ? error.message : "Erro desconhecido ao processar texto clínico.";
-    const durationMs = Math.max(0, Date.now() - startedAt);
-    const existingEntry = getThreadHistoryEntry(sessionId);
-    if (!existingEntry) {
-      const historyEntry = createThreadHistoryEntry({
-        id: sessionId,
-        input: inputPreview,
-        durationMs,
-        data: createErrorFallbackData(inputPreview, message),
-      });
-      upsertThreadHistoryEntry(historyEntry);
-    }
-
     setRuntimeState(
       {
         isRunning: false,
@@ -295,12 +251,6 @@ const restoreActiveRun = () => {
         : Date.now();
 
     if (!sessionId || !inputPreview) {
-      window.localStorage.removeItem(ACTIVE_RUN_STORAGE_KEY);
-      return;
-    }
-
-    const historyEntry = getThreadHistoryEntry(sessionId);
-    if (historyEntry) {
       window.localStorage.removeItem(ACTIVE_RUN_STORAGE_KEY);
       return;
     }
