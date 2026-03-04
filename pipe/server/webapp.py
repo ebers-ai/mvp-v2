@@ -3,6 +3,8 @@ from __future__ import annotations
 import asyncio
 import os
 import re
+import sqlite3
+from pathlib import Path
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import JSONResponse, StreamingResponse
 from fastapi.middleware.cors import CORSMiddleware
@@ -58,6 +60,24 @@ class LoginRequest(BaseModel):
     password: str
 
 
+def _is_local_sqlite_auth_enabled() -> bool:
+    return (os.getenv("AUTH_LOCAL_SQLITE", "false") or "").strip().lower() in {
+        "1",
+        "true",
+        "yes",
+        "on",
+    }
+
+
+def _is_local_fake_auth_enabled() -> bool:
+    return (os.getenv("AUTH_LOCAL_FAKE", "false") or "").strip().lower() in {
+        "1",
+        "true",
+        "yes",
+        "on",
+    }
+
+
 def _database_url_pipeline() -> str:
     value = (os.getenv("DATABASE_URL_PIPELINE") or "").strip()
     if not value:
@@ -66,6 +86,19 @@ def _database_url_pipeline() -> str:
             detail="DATABASE_URL_PIPELINE não configurada no ambiente",
         )
     return value
+
+
+def _sqlite_db_path() -> Path:
+    return Path(os.getenv("SQLITE_DB_PATH", "sql3.lite")).resolve()
+
+
+def _ensure_sqlite_users_password_column(conn: sqlite3.Connection) -> None:
+    cur = conn.cursor()
+    cur.execute("PRAGMA table_info(users);")
+    columns = [str(row[1]) for row in cur.fetchall()]
+    if "password" not in columns:
+        conn.execute("ALTER TABLE users ADD COLUMN password TEXT;")
+        conn.execute("UPDATE users SET password = '' WHERE password IS NULL;")
 
 
 def _ensure_users_table_and_seed(cur) -> None:
@@ -175,6 +208,73 @@ async def auth_login(payload: LoginRequest):
     password_input = str(payload.password or "")
     if not email or not password_input:
         raise HTTPException(status_code=400, detail="Campos 'email' e 'password' são obrigatórios")
+
+    if _is_local_sqlite_auth_enabled():
+        sqlite_path = _sqlite_db_path()
+        if not sqlite_path.exists():
+            raise HTTPException(status_code=500, detail=f"SQLite não encontrado em {sqlite_path}")
+        try:
+            conn = sqlite3.connect(str(sqlite_path))
+            try:
+                conn.row_factory = sqlite3.Row
+                _ensure_sqlite_users_password_column(conn)
+                cur = conn.cursor()
+                cur.execute(
+                    """
+                    SELECT external_id, name, crm, email, photo_url, is_active, password
+                    FROM users
+                    WHERE lower(email) = lower(?)
+                    LIMIT 1;
+                    """,
+                    (email,),
+                )
+                row = cur.fetchone()
+            finally:
+                conn.close()
+        except HTTPException:
+            raise
+        except Exception as exc:
+            raise HTTPException(status_code=500, detail=f"Falha no SQLite local: {exc}") from exc
+
+        if not row:
+            raise HTTPException(status_code=401, detail="Credenciais inválidas")
+
+        external_id = row["external_id"]
+        name = row["name"]
+        crm = row["crm"]
+        user_email = row["email"]
+        photo_url = row["photo_url"]
+        is_active = row["is_active"]
+        password = row["password"]
+        if int(is_active or 0) != 1:
+            raise HTTPException(status_code=403, detail="Usuário inativo")
+        if str(password or "") != password_input:
+            raise HTTPException(status_code=401, detail="Credenciais inválidas")
+        return {
+            "ok": True,
+            "user": {
+                "id": str(external_id or user_email),
+                "name": str(name or ""),
+                "crm": str(crm or ""),
+                "email": str(user_email or ""),
+                "photoDataUrl": str(photo_url or "") or None,
+            },
+        }
+
+    if _is_local_fake_auth_enabled():
+        for user in _DEFAULT_AUTH_USERS:
+            if str(user["email"]).lower() == email and str(user["password"]) == password_input:
+                return {
+                    "ok": True,
+                    "user": {
+                        "id": str(user["external_id"]),
+                        "name": str(user["name"]),
+                        "crm": str(user["crm"] or ""),
+                        "email": str(user["email"]),
+                        "photoDataUrl": None,
+                    },
+                }
+        raise HTTPException(status_code=401, detail="Credenciais inválidas")
 
     try:
         import psycopg2
@@ -295,6 +395,7 @@ async def threads(user_id: str, limit: int = 30, offset: int = 0):
         raise HTTPException(status_code=400, detail="Parâmetro 'user_id' é obrigatório")
     safe_limit = max(1, min(100, int(limit)))
     safe_offset = max(0, int(offset))
+    include_unassigned_fallback = False
 
     try:
         import psycopg2
@@ -307,61 +408,120 @@ async def threads(user_id: str, limit: int = 30, offset: int = 0):
         try:
             with conn:
                 with conn.cursor() as cur:
-                    cur.execute(
+                    def _query_threads(only_user: bool):
+                        if only_user:
+                            count_sql = """
+                                SELECT COUNT(*)
+                                FROM (
+                                    SELECT DISTINCT session_id
+                                    FROM pipeline_runs
+                                    WHERE user_external_id = %s
+                                ) t;
+                            """
+                            list_sql = """
+                                WITH latest AS (
+                                    SELECT DISTINCT ON (pr.session_id)
+                                        pr.id,
+                                        pr.session_id,
+                                        pr.created_at,
+                                        pr.user_external_id,
+                                        pr.clinical_text_raw,
+                                        pr.clinical_text
+                                    FROM pipeline_runs pr
+                                    WHERE pr.user_external_id = %s
+                                    ORDER BY pr.session_id, pr.id DESC
+                                )
+                                SELECT
+                                    l.id,
+                                    l.session_id,
+                                    l.created_at,
+                                    l.user_external_id,
+                                    COALESCE(NULLIF(l.clinical_text_raw, ''), NULLIF(l.clinical_text, ''), 'Sem conteúdo') AS input_preview,
+                                    COALESCE(stats.fhir_generated, FALSE) AS fhir_generated,
+                                    COALESCE(stats.snomed_complete, FALSE) AS snomed_complete
+                                FROM latest l
+                                LEFT JOIN LATERAL (
+                                    SELECT
+                                        COUNT(*) > 0
+                                        AND BOOL_OR(jsonb_typeof(pc.fhir_structured) = 'object' AND pc.fhir_structured <> '{}'::jsonb)
+                                            AS fhir_generated,
+                                        COUNT(*) > 0
+                                        AND BOOL_AND(
+                                            jsonb_typeof(pc.primary_snomed) = 'object'
+                                            AND pc.primary_snomed <> '{}'::jsonb
+                                            AND COALESCE(pc.error, '') = ''
+                                        ) AS snomed_complete
+                                    FROM pipeline_chunks pc
+                                    WHERE pc.run_id = l.id
+                                ) stats ON TRUE
+                                ORDER BY l.created_at DESC
+                                LIMIT %s OFFSET %s;
+                            """
+                            cur.execute(count_sql, (uid,))
+                            count_row = cur.fetchone()
+                            total_rows = int(count_row[0]) if count_row else 0
+                            cur.execute(list_sql, (uid, safe_limit, safe_offset))
+                            return total_rows, cur.fetchall() or []
+                        count_sql = """
+                            SELECT COUNT(*)
+                            FROM (
+                                SELECT DISTINCT session_id
+                                FROM pipeline_runs
+                                WHERE user_external_id IS NULL OR user_external_id = ''
+                            ) t;
                         """
-                        SELECT COUNT(*)
-                        FROM (
-                            SELECT DISTINCT session_id
-                            FROM pipeline_runs
-                            WHERE user_external_id = %s
-                        ) t;
-                        """,
-                        (uid,),
-                    )
-                    row = cur.fetchone()
-                    total = int(row[0]) if row else 0
-
-                    cur.execute(
-                        """
-                        WITH latest AS (
-                            SELECT DISTINCT ON (pr.session_id)
-                                pr.id,
-                                pr.session_id,
-                                pr.created_at,
-                                pr.clinical_text_raw,
-                                pr.clinical_text
-                            FROM pipeline_runs pr
-                            WHERE pr.user_external_id = %s
-                            ORDER BY pr.session_id, pr.id DESC
-                        )
-                        SELECT
-                            l.id,
-                            l.session_id,
-                            l.created_at,
-                            COALESCE(NULLIF(l.clinical_text_raw, ''), NULLIF(l.clinical_text, ''), 'Sem conteúdo') AS input_preview,
-                            COALESCE(stats.fhir_generated, FALSE) AS fhir_generated,
-                            COALESCE(stats.snomed_complete, FALSE) AS snomed_complete
-                        FROM latest l
-                        LEFT JOIN LATERAL (
+                        list_sql = """
+                            WITH latest AS (
+                                SELECT DISTINCT ON (pr.session_id)
+                                    pr.id,
+                                    pr.session_id,
+                                    pr.created_at,
+                                    pr.user_external_id,
+                                    pr.clinical_text_raw,
+                                    pr.clinical_text
+                                FROM pipeline_runs pr
+                                WHERE pr.user_external_id IS NULL OR pr.user_external_id = ''
+                                ORDER BY pr.session_id, pr.id DESC
+                            )
                             SELECT
-                                COUNT(*) > 0
-                                AND BOOL_OR(jsonb_typeof(pc.fhir_structured) = 'object' AND pc.fhir_structured <> '{}'::jsonb)
-                                    AS fhir_generated,
-                                COUNT(*) > 0
-                                AND BOOL_AND(
-                                    jsonb_typeof(pc.primary_snomed) = 'object'
-                                    AND pc.primary_snomed <> '{}'::jsonb
-                                    AND COALESCE(pc.error, '') = ''
-                                ) AS snomed_complete
-                            FROM pipeline_chunks pc
-                            WHERE pc.run_id = l.id
-                        ) stats ON TRUE
-                        ORDER BY l.created_at DESC
-                        LIMIT %s OFFSET %s;
-                        """,
-                        (uid, safe_limit, safe_offset),
-                    )
-                    rows = cur.fetchall() or []
+                                l.id,
+                                l.session_id,
+                                l.created_at,
+                                l.user_external_id,
+                                COALESCE(NULLIF(l.clinical_text_raw, ''), NULLIF(l.clinical_text, ''), 'Sem conteúdo') AS input_preview,
+                                COALESCE(stats.fhir_generated, FALSE) AS fhir_generated,
+                                COALESCE(stats.snomed_complete, FALSE) AS snomed_complete
+                            FROM latest l
+                            LEFT JOIN LATERAL (
+                                SELECT
+                                    COUNT(*) > 0
+                                    AND BOOL_OR(jsonb_typeof(pc.fhir_structured) = 'object' AND pc.fhir_structured <> '{}'::jsonb)
+                                        AS fhir_generated,
+                                    COUNT(*) > 0
+                                    AND BOOL_AND(
+                                        jsonb_typeof(pc.primary_snomed) = 'object'
+                                        AND pc.primary_snomed <> '{}'::jsonb
+                                        AND COALESCE(pc.error, '') = ''
+                                    ) AS snomed_complete
+                                FROM pipeline_chunks pc
+                                WHERE pc.run_id = l.id
+                            ) stats ON TRUE
+                            ORDER BY l.created_at DESC
+                            LIMIT %s OFFSET %s;
+                        """
+                        cur.execute(count_sql)
+                        count_row = cur.fetchone()
+                        total_rows = int(count_row[0]) if count_row else 0
+                        cur.execute(list_sql, (safe_limit, safe_offset))
+                        return total_rows, cur.fetchall() or []
+
+                    total, rows = _query_threads(only_user=True)
+                    include_unassigned_fallback = False
+                    if total == 0:
+                        fallback_total, fallback_rows = _query_threads(only_user=False)
+                        if fallback_total > 0:
+                            total, rows = fallback_total, fallback_rows
+                            include_unassigned_fallback = True
         finally:
             conn.close()
     except HTTPException:
@@ -378,8 +538,9 @@ async def threads(user_id: str, limit: int = 30, offset: int = 0):
                 "firstLine": str(row[3]),
                 "inputPreview": str(row[3]),
                 "durationMs": 0,
-                "fhirGenerated": bool(row[4]),
-                "snomedComplete": bool(row[5]),
+                "fhirGenerated": bool(row[5]),
+                "snomedComplete": bool(row[6]),
+                "ownerUserId": str(row[4] or ""),
             }
         )
     return {
@@ -387,6 +548,7 @@ async def threads(user_id: str, limit: int = 30, offset: int = 0):
         "total": total,
         "limit": safe_limit,
         "offset": safe_offset,
+        "includes_unassigned_fallback": include_unassigned_fallback,
         "threads": items,
     }
 
