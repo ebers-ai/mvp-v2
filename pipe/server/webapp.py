@@ -15,8 +15,10 @@ from pipe.agent.persistence import load_latest_pipeline_state
 from pipe.agent.runtime_status import (
     get_session_status,
     init_session_status,
+    load_thread_details,
     list_debug_events,
     list_debug_runs,
+    list_threads_by_user,
     load_latest_debug_run,
     mark_completed,
     mark_error,
@@ -330,6 +332,7 @@ async def _run_pipeline_background(sid: str, text: str, max_attempts: int, user_
     state_in = {
         "messages": _to_human_messages(text),
         "session_id": sid,
+        "thread_id": sid,
         "user_id": (user_id or "").strip() or None,
         "clinical_text_raw": text,
     }
@@ -378,7 +381,12 @@ async def chat(req: Request):
             content={"accepted": True, "status": "already_running", "session_id": sid},
         )
 
-    init_session_status(sid, input_preview=text)
+    init_session_status(
+        sid,
+        input_preview=text,
+        user_external_id=user_id,
+        thread_id=sid,
+    )
     task = asyncio.create_task(_run_pipeline_background(sid, text, max_attempts, user_id=user_id))
     _RUNNING_PIPELINES[sid] = task
     task.add_done_callback(lambda _task, _sid=sid: _RUNNING_PIPELINES.pop(_sid, None))
@@ -393,164 +401,47 @@ async def threads(user_id: str, limit: int = 30, offset: int = 0):
     uid = str(user_id or "").strip()
     if not uid:
         raise HTTPException(status_code=400, detail="Parâmetro 'user_id' é obrigatório")
-    safe_limit = max(1, min(100, int(limit)))
-    safe_offset = max(0, int(offset))
-    include_unassigned_fallback = False
-
-    try:
-        import psycopg2
-    except Exception as exc:
-        raise HTTPException(status_code=500, detail=f"psycopg2 indisponível: {exc}") from exc
-
-    database_url = _database_url_pipeline()
-    try:
-        conn = psycopg2.connect(database_url)
-        try:
-            with conn:
-                with conn.cursor() as cur:
-                    def _query_threads(only_user: bool):
-                        if only_user:
-                            count_sql = """
-                                SELECT COUNT(*)
-                                FROM (
-                                    SELECT DISTINCT session_id
-                                    FROM pipeline_runs
-                                    WHERE user_external_id = %s
-                                ) t;
-                            """
-                            list_sql = """
-                                WITH latest AS (
-                                    SELECT DISTINCT ON (pr.session_id)
-                                        pr.id,
-                                        pr.session_id,
-                                        pr.created_at,
-                                        pr.user_external_id,
-                                        pr.clinical_text_raw,
-                                        pr.clinical_text
-                                    FROM pipeline_runs pr
-                                    WHERE pr.user_external_id = %s
-                                    ORDER BY pr.session_id, pr.id DESC
-                                )
-                                SELECT
-                                    l.id,
-                                    l.session_id,
-                                    l.created_at,
-                                    l.user_external_id,
-                                    COALESCE(NULLIF(l.clinical_text_raw, ''), NULLIF(l.clinical_text, ''), 'Sem conteúdo') AS input_preview,
-                                    COALESCE(stats.fhir_generated, FALSE) AS fhir_generated,
-                                    COALESCE(stats.snomed_complete, FALSE) AS snomed_complete
-                                FROM latest l
-                                LEFT JOIN LATERAL (
-                                    SELECT
-                                        COUNT(*) > 0
-                                        AND BOOL_OR(jsonb_typeof(pc.fhir_structured) = 'object' AND pc.fhir_structured <> '{}'::jsonb)
-                                            AS fhir_generated,
-                                        COUNT(*) > 0
-                                        AND BOOL_AND(
-                                            jsonb_typeof(pc.primary_snomed) = 'object'
-                                            AND pc.primary_snomed <> '{}'::jsonb
-                                            AND COALESCE(pc.error, '') = ''
-                                        ) AS snomed_complete
-                                    FROM pipeline_chunks pc
-                                    WHERE pc.run_id = l.id
-                                ) stats ON TRUE
-                                ORDER BY l.created_at DESC
-                                LIMIT %s OFFSET %s;
-                            """
-                            cur.execute(count_sql, (uid,))
-                            count_row = cur.fetchone()
-                            total_rows = int(count_row[0]) if count_row else 0
-                            cur.execute(list_sql, (uid, safe_limit, safe_offset))
-                            return total_rows, cur.fetchall() or []
-                        count_sql = """
-                            SELECT COUNT(*)
-                            FROM (
-                                SELECT DISTINCT session_id
-                                FROM pipeline_runs
-                                WHERE user_external_id IS NULL OR user_external_id = ''
-                            ) t;
-                        """
-                        list_sql = """
-                            WITH latest AS (
-                                SELECT DISTINCT ON (pr.session_id)
-                                    pr.id,
-                                    pr.session_id,
-                                    pr.created_at,
-                                    pr.user_external_id,
-                                    pr.clinical_text_raw,
-                                    pr.clinical_text
-                                FROM pipeline_runs pr
-                                WHERE pr.user_external_id IS NULL OR pr.user_external_id = ''
-                                ORDER BY pr.session_id, pr.id DESC
-                            )
-                            SELECT
-                                l.id,
-                                l.session_id,
-                                l.created_at,
-                                l.user_external_id,
-                                COALESCE(NULLIF(l.clinical_text_raw, ''), NULLIF(l.clinical_text, ''), 'Sem conteúdo') AS input_preview,
-                                COALESCE(stats.fhir_generated, FALSE) AS fhir_generated,
-                                COALESCE(stats.snomed_complete, FALSE) AS snomed_complete
-                            FROM latest l
-                            LEFT JOIN LATERAL (
-                                SELECT
-                                    COUNT(*) > 0
-                                    AND BOOL_OR(jsonb_typeof(pc.fhir_structured) = 'object' AND pc.fhir_structured <> '{}'::jsonb)
-                                        AS fhir_generated,
-                                    COUNT(*) > 0
-                                    AND BOOL_AND(
-                                        jsonb_typeof(pc.primary_snomed) = 'object'
-                                        AND pc.primary_snomed <> '{}'::jsonb
-                                        AND COALESCE(pc.error, '') = ''
-                                    ) AS snomed_complete
-                                FROM pipeline_chunks pc
-                                WHERE pc.run_id = l.id
-                            ) stats ON TRUE
-                            ORDER BY l.created_at DESC
-                            LIMIT %s OFFSET %s;
-                        """
-                        cur.execute(count_sql)
-                        count_row = cur.fetchone()
-                        total_rows = int(count_row[0]) if count_row else 0
-                        cur.execute(list_sql, (safe_limit, safe_offset))
-                        return total_rows, cur.fetchall() or []
-
-                    total, rows = _query_threads(only_user=True)
-                    include_unassigned_fallback = False
-                    if total == 0:
-                        fallback_total, fallback_rows = _query_threads(only_user=False)
-                        if fallback_total > 0:
-                            total, rows = fallback_total, fallback_rows
-                            include_unassigned_fallback = True
-        finally:
-            conn.close()
-    except HTTPException:
-        raise
-    except Exception as exc:
-        raise HTTPException(status_code=500, detail=f"Falha no banco: {exc}") from exc
-
+    result = list_threads_by_user(uid, limit=limit, offset=offset)
+    if not result.get("ok"):
+        reason = str(result.get("reason") or "unknown_error")
+        if reason == "not_found":
+            raise HTTPException(status_code=404, detail=result)
+        raise HTTPException(status_code=500, detail=result)
     items = []
-    for row in rows:
+    for row in result.get("threads", []):
+        input_preview = str(row.get("input_preview") or "Sem conteúdo")
         items.append(
             {
-                "id": str(row[1]),
-                "createdAt": str(row[2]),
-                "firstLine": str(row[3]),
-                "inputPreview": str(row[3]),
+                "id": str(row.get("thread_id") or ""),
+                "createdAt": str(row.get("created_at") or ""),
+                "firstLine": input_preview,
+                "inputPreview": input_preview,
                 "durationMs": 0,
-                "fhirGenerated": bool(row[5]),
-                "snomedComplete": bool(row[6]),
-                "ownerUserId": str(row[4] or ""),
+                "fhirGenerated": True,
+                "snomedComplete": True,
+                "ownerUserId": str(row.get("user_external_id") or ""),
+                "status": str(row.get("status") or ""),
             }
         )
     return {
         "ok": True,
-        "total": total,
-        "limit": safe_limit,
-        "offset": safe_offset,
-        "includes_unassigned_fallback": include_unassigned_fallback,
+        "total": int(result.get("total") or 0),
+        "limit": int(result.get("limit") or 0),
+        "offset": int(result.get("offset") or 0),
         "threads": items,
     }
+
+
+@app.get("/threads/{thread_id}")
+async def thread_details(thread_id: str, user_id: str | None = None):
+    uid = str(user_id or "").strip() or None
+    result = load_thread_details(thread_id=thread_id, user_external_id=uid)
+    if not result.get("ok"):
+        reason = str(result.get("reason") or "unknown_error")
+        if reason == "not_found":
+            raise HTTPException(status_code=404, detail=result)
+        raise HTTPException(status_code=500, detail=result)
+    return result
 
 
 @app.get("/db/usage")
@@ -617,12 +508,40 @@ async def stream(session_id: str, input: str):
 async def pipeline_latest(session_id: str | None = None):
     sid = normalize_session_id(session_id) if session_id else None
     result = load_latest_pipeline_state(session_id=sid)
-    if not result.get("ok"):
+    if result.get("ok"):
+        return result
+
+    # Fallback para schema de debug-only (pipeline_debug_runs.result_jsonb)
+    if sid:
+        debug_result = load_thread_details(thread_id=sid)
+        if debug_result.get("ok"):
+            thread = debug_result.get("thread") or {}
+            state = thread.get("result") or {}
+            if isinstance(state, dict) and state:
+                return {
+                    "ok": True,
+                    "mode": "debug-fallback",
+                    "id": thread.get("thread_id"),
+                    "created_at": thread.get("created_at"),
+                    "state": state,
+                }
         reason = str(result.get("reason") or "unknown_error")
         if reason in {"not_found", "sqlite_db_not_found"}:
             raise HTTPException(status_code=404, detail=result)
         raise HTTPException(status_code=500, detail=result)
-    return result
+
+    latest_debug = load_latest_debug_run()
+    if latest_debug.get("ok"):
+        run = latest_debug.get("run") or {}
+        events = latest_debug.get("events") or []
+        return {
+            "ok": True,
+            "mode": "debug-fallback",
+            "id": run.get("id"),
+            "created_at": run.get("created_at"),
+            "state": {"events": events},
+        }
+    raise HTTPException(status_code=500, detail=result)
 
 
 @app.get("/pipeline/status")

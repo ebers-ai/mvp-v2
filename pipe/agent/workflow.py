@@ -21,7 +21,7 @@ from langchain_experimental.text_splitter import SemanticChunker
 # simple and  special tools 
 from .embeddings import search_snomed
 from .persistence import persist_pipeline_state
-from .runtime_status import mark_stage, trace_call
+from .runtime_status import mark_stage, save_run_result, trace_call
 from .tools import (
     postcoord_sn,
     intl_clinical_terms,
@@ -544,6 +544,10 @@ def fhir(state: ClinicalState) -> ClinicalState:
         "persist_pipeline_state",
         lambda: persist_pipeline_state(state),
     )
+    metadata = dict(state.get("processing_metadata") or {})
+    metadata["persistence"] = persistence_result
+    state["processing_metadata"] = metadata
+    save_run_result(state.get("session_id"), dict(state))
     if not bool(persistence_result.get("ok")):
         reason = str(persistence_result.get("reason") or "unknown_reason")
         error = str(persistence_result.get("error") or "")
@@ -551,8 +555,5 @@ def fhir(state: ClinicalState) -> ClinicalState:
         if error:
             detail = f"{detail} | {error}"
         raise RuntimeError(detail)
-    metadata = dict(state.get("processing_metadata") or {})
-    metadata["persistence"] = persistence_result
-    state["processing_metadata"] = metadata
     save_partial_state_to_file(state, "fhir")
     return state
