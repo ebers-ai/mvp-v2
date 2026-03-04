@@ -15,11 +15,6 @@ import {
   startPipelineExecution,
   subscribePipelineRuntime,
 } from "@/lib/pipelineRuntime";
-import {
-  createThreadHistoryEntry,
-  getThreadHistoryEntry,
-  upsertThreadHistoryEntry,
-} from "@/lib/threadHistory";
 
 type ViewMode = "pipeline" | "tree";
 
@@ -53,25 +48,6 @@ const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
     let isCancelled = false;
 
     const loadThread = async () => {
-      const entry = getThreadHistoryEntry(initialThreadId);
-      if (entry) {
-        if (isCancelled) return;
-        setData(entry.data);
-        setProcessed(true);
-        setSubmittedTexts([entry.inputPreview]);
-        setErrorMessage(null);
-        setPipelineStatus({
-          session_id: entry.id,
-          status: "completed",
-          stage: "history",
-          action: "Resultado carregado do histórico",
-          progress: 100,
-          error: null,
-          updated_at: entry.createdAt,
-        });
-        return;
-      }
-
       try {
         const backendData = await fetchLatestPipelineState(initialThreadId);
         if (isCancelled) return;
@@ -80,23 +56,16 @@ const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
           setProcessed(false);
           setSubmittedTexts([]);
           setPipelineStatus(null);
-          setErrorMessage("Thread não encontrada no histórico local nem no backend.");
+          setErrorMessage("Thread não encontrada no backend.");
           return;
         }
 
         const fallbackInput =
           backendData.clinical_text_raw || backendData.clinical_text || "Thread recuperada do backend";
-        const recoveredEntry = createThreadHistoryEntry({
-          id: initialThreadId,
-          input: fallbackInput,
-          durationMs: 0,
-          data: backendData,
-        });
-        upsertThreadHistoryEntry(recoveredEntry);
 
         setData(backendData);
         setProcessed(true);
-        setSubmittedTexts([recoveredEntry.inputPreview]);
+        setSubmittedTexts([fallbackInput]);
         setErrorMessage(null);
         setPipelineStatus({
           session_id: initialThreadId,
@@ -142,13 +111,19 @@ const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
       }
 
       if (event?.type === "completed") {
-        const entry = getThreadHistoryEntry(event.sessionId);
-        if (entry && ((initialThreadId && entry.id === initialThreadId) || !initialThreadId)) {
-          setData(entry.data);
-          setProcessed(true);
-          setSubmittedTexts([entry.inputPreview]);
-          setErrorMessage(null);
-        }
+        const isCurrent = (initialThreadId && event.sessionId === initialThreadId) || !initialThreadId;
+        if (!isCurrent) return;
+        void fetchLatestPipelineState(event.sessionId)
+          .then((backendData) => {
+            if (!backendData) return;
+            const fallbackInput =
+              backendData.clinical_text_raw || backendData.clinical_text || "Thread recuperada do backend";
+            setData(backendData);
+            setProcessed(true);
+            setSubmittedTexts([fallbackInput]);
+            setErrorMessage(null);
+          })
+          .catch(() => undefined);
       }
 
       if (event?.type === "error" && isCurrentThreadRuntime) {

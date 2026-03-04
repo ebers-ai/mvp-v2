@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { AlertTriangle, Bell, CheckCircle2, Menu, Search, UserRound, X } from "lucide-react";
 import { Outlet, useLocation, useNavigate } from "react-router-dom";
 import { getCurrentUser, subscribeAuth } from "@/lib/auth";
-import { loadThreadHistory, ThreadHistoryEntry } from "@/lib/threadHistory";
+import { fetchUserThreads, ThreadListItem } from "@/lib/api";
 import { getPipelineRuntimeState, subscribePipelineRuntime } from "@/lib/pipelineRuntime";
 
 const formatDateTime = (value: string): string => {
@@ -35,7 +35,7 @@ const AppLayout = () => {
       threadId: string;
     }>
   >([]);
-  const [threads, setThreads] = useState<ThreadHistoryEntry[]>([]);
+  const [threads, setThreads] = useState<ThreadListItem[]>([]);
   const [isHistoryOpen, setIsHistoryOpen] = useState(false);
   const [isNotificationsOpen, setIsNotificationsOpen] = useState(false);
   const [photo, setPhoto] = useState<string | null>(null);
@@ -44,12 +44,27 @@ const AppLayout = () => {
   const location = useLocation();
 
   useEffect(() => {
-    const syncThreads = () => setThreads(loadThreadHistory());
-    syncThreads();
-
-    window.addEventListener("ebers-thread-history-updated", syncThreads);
+    let isCancelled = false;
+    const syncThreads = async () => {
+      const user = getCurrentUser();
+      if (!user?.id) {
+        if (!isCancelled) setThreads([]);
+        return;
+      }
+      try {
+        const payload = await fetchUserThreads(user.id, 50, 0);
+        if (!isCancelled) setThreads(payload.threads);
+      } catch {
+        if (!isCancelled) setThreads([]);
+      }
+    };
+    void syncThreads();
+    const unsubscribe = subscribeAuth(() => {
+      void syncThreads();
+    });
     return () => {
-      window.removeEventListener("ebers-thread-history-updated", syncThreads);
+      isCancelled = true;
+      unsubscribe();
     };
   }, []);
 
@@ -91,6 +106,12 @@ const AppLayout = () => {
           description: `Thread ${event.sessionId} finalizada com sucesso.`,
           threadId: event.sessionId,
         });
+        const user = getCurrentUser();
+        if (user?.id) {
+          void fetchUserThreads(user.id, 50, 0)
+            .then((payload) => setThreads(payload.threads))
+            .catch(() => undefined);
+        }
       }
 
       if (event?.type === "error") {

@@ -53,6 +53,7 @@ def _persist_postgres(state: Dict[str, Any]) -> Dict[str, Any]:
     safe_state_without_chunks = dict(safe_state)
     safe_state_without_chunks["chunks"] = []
     session_id = state.get("session_id")
+    user_external_id = state.get("user_id")
     clinical_text_raw = state.get("clinical_text_raw")
     clinical_text = state.get("clinical_text")
     fhir_bundle = _to_json_safe(state.get("fhir_bundle", {}))
@@ -68,11 +69,24 @@ def _persist_postgres(state: Dict[str, Any]) -> Dict[str, Any]:
                             id BIGSERIAL PRIMARY KEY,
                             created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
                             session_id TEXT,
+                            user_external_id TEXT,
                             clinical_text_raw TEXT,
                             clinical_text TEXT,
                             fhir_bundle JSONB NOT NULL DEFAULT '{}'::jsonb,
                             full_state JSONB NOT NULL
                         );
+                        """
+                    )
+                    cur.execute(
+                        """
+                        ALTER TABLE pipeline_runs
+                        ADD COLUMN IF NOT EXISTS user_external_id TEXT;
+                        """
+                    )
+                    cur.execute(
+                        """
+                        CREATE INDEX IF NOT EXISTS idx_pipeline_runs_user_external_id
+                        ON pipeline_runs (user_external_id, id DESC);
                         """
                     )
                     cur.execute(
@@ -104,44 +118,15 @@ def _persist_postgres(state: Dict[str, Any]) -> Dict[str, Any]:
                     )
                     cur.execute(
                         """
-                        CREATE TABLE IF NOT EXISTS users (
-                            id BIGSERIAL PRIMARY KEY,
-                            external_id TEXT UNIQUE,
-                            name TEXT NOT NULL,
-                            crm TEXT,
-                            email TEXT UNIQUE NOT NULL,
-                            photo_url TEXT,
-                            is_active BOOLEAN NOT NULL DEFAULT TRUE,
-                            created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
-                        );
-                        """
-                    )
-                    cur.execute(
-                        """
-                        DELETE FROM users
-                        WHERE email NOT IN (%s, %s);
-                        """,
-                        ("giorgioo.fp3@gmail.com", "felipedata20@gmail.com"),
-                    )
-                    cur.execute(
-                        """
-                        INSERT INTO users (external_id, name, crm, email)
-                        VALUES
-                            ('giorgio', 'Giorgio', NULL, 'giorgioo.fp3@gmail.com'),
-                            ('felipe', 'Felipe', NULL, 'felipedata20@gmail.com')
-                        ON CONFLICT (email) DO NOTHING;
-                        """
-                    )
-                    cur.execute(
-                        """
                         INSERT INTO pipeline_runs
-                            (session_id, clinical_text_raw, clinical_text, fhir_bundle, full_state)
+                            (session_id, user_external_id, clinical_text_raw, clinical_text, fhir_bundle, full_state)
                         VALUES
-                            (%s, %s, %s, %s, %s)
+                            (%s, %s, %s, %s, %s, %s)
                         RETURNING id;
                         """,
                         (
                             session_id,
+                            user_external_id,
                             clinical_text_raw,
                             clinical_text,
                             Json(fhir_bundle),
@@ -204,6 +189,7 @@ def _persist_sqlite(state: Dict[str, Any]) -> Dict[str, Any]:
     safe_state_without_chunks = dict(safe_state)
     safe_state_without_chunks["chunks"] = []
     session_id = state.get("session_id")
+    user_external_id = state.get("user_id")
     clinical_text_raw = state.get("clinical_text_raw")
     clinical_text = state.get("clinical_text")
     fhir_bundle = _to_json_safe(state.get("fhir_bundle", {}))
@@ -220,6 +206,7 @@ def _persist_sqlite(state: Dict[str, Any]) -> Dict[str, Any]:
                         id INTEGER PRIMARY KEY AUTOINCREMENT,
                         created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
                         session_id TEXT,
+                        user_external_id TEXT,
                         clinical_text_raw TEXT,
                         clinical_text TEXT,
                         fhir_bundle TEXT NOT NULL DEFAULT '{}',
@@ -227,6 +214,18 @@ def _persist_sqlite(state: Dict[str, Any]) -> Dict[str, Any]:
                     );
                     """
                 )
+                try:
+                    columns_cur = conn.execute("PRAGMA table_info(pipeline_runs);")
+                    columns = [str(row[1]) for row in columns_cur.fetchall()]
+                    if "user_external_id" not in columns:
+                        conn.execute(
+                            """
+                            ALTER TABLE pipeline_runs
+                            ADD COLUMN user_external_id TEXT;
+                            """
+                        )
+                except Exception:
+                    pass
                 conn.execute(
                     """
                     CREATE TABLE IF NOT EXISTS pipeline_chunks (
@@ -257,41 +256,20 @@ def _persist_sqlite(state: Dict[str, Any]) -> Dict[str, Any]:
                 )
                 conn.execute(
                     """
-                    CREATE TABLE IF NOT EXISTS users (
-                        id INTEGER PRIMARY KEY AUTOINCREMENT,
-                        external_id TEXT UNIQUE,
-                        name TEXT NOT NULL,
-                        crm TEXT,
-                        email TEXT UNIQUE NOT NULL,
-                        photo_url TEXT,
-                        is_active INTEGER NOT NULL DEFAULT 1,
-                        created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
-                    );
-                    """
-                )
-                conn.execute(
-                    """
-                    DELETE FROM users
-                    WHERE email NOT IN (?, ?);
-                    """,
-                    ("giorgioo.fp3@gmail.com", "felipedata20@gmail.com"),
-                )
-                conn.execute(
-                    """
-                    INSERT OR IGNORE INTO users (external_id, name, crm, email) VALUES
-                        ('giorgio', 'Giorgio', NULL, 'giorgioo.fp3@gmail.com'),
-                        ('felipe', 'Felipe', NULL, 'felipedata20@gmail.com');
+                    CREATE INDEX IF NOT EXISTS idx_pipeline_runs_user_external_id
+                    ON pipeline_runs (user_external_id, id DESC);
                     """
                 )
                 cur = conn.execute(
                     """
                     INSERT INTO pipeline_runs
-                        (session_id, clinical_text_raw, clinical_text, fhir_bundle, full_state)
+                        (session_id, user_external_id, clinical_text_raw, clinical_text, fhir_bundle, full_state)
                     VALUES
-                        (?, ?, ?, ?, ?);
+                        (?, ?, ?, ?, ?, ?);
                     """,
                     (
                         session_id,
+                        user_external_id,
                         clinical_text_raw,
                         clinical_text,
                         json.dumps(fhir_bundle, ensure_ascii=False),
