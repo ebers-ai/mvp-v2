@@ -13,6 +13,9 @@ from pipe.agent.persistence import load_latest_pipeline_state
 from pipe.agent.runtime_status import (
     get_session_status,
     init_session_status,
+    list_debug_events,
+    list_debug_runs,
+    load_latest_debug_run,
     mark_completed,
     mark_error,
 )
@@ -273,7 +276,7 @@ async def chat(req: Request):
             content={"accepted": True, "status": "already_running", "session_id": sid},
         )
 
-    init_session_status(sid)
+    init_session_status(sid, input_preview=text)
     task = asyncio.create_task(_run_pipeline_background(sid, text, max_attempts))
     _RUNNING_PIPELINES[sid] = task
     task.add_done_callback(lambda _task, _sid=sid: _RUNNING_PIPELINES.pop(_sid, None))
@@ -317,3 +320,38 @@ async def pipeline_latest(session_id: str | None = None):
 async def pipeline_status(session_id: str):
     sid = normalize_session_id(session_id)
     return get_session_status(sid)
+
+
+@app.get("/pipeline/debug/latest")
+async def pipeline_debug_latest(session_id: str | None = None):
+    sid = normalize_session_id(session_id) if session_id else None
+    result = load_latest_debug_run(session_id=sid)
+    if not result.get("ok"):
+        reason = str(result.get("reason") or "unknown_error")
+        if reason == "not_found":
+            raise HTTPException(status_code=404, detail=result)
+        raise HTTPException(status_code=500, detail=result)
+    return result
+
+
+@app.get("/pipeline/debug/runs")
+async def pipeline_debug_runs(session_id: str | None = None, limit: int = 20, offset: int = 0):
+    sid = normalize_session_id(session_id) if session_id else None
+    result = list_debug_runs(session_id=sid, limit=limit, offset=offset)
+    if not result.get("ok"):
+        raise HTTPException(status_code=500, detail=result)
+    return result
+
+
+@app.get("/pipeline/debug/events")
+async def pipeline_debug_events(
+    run_id: int | None = None,
+    session_id: str | None = None,
+    limit: int = 200,
+    offset: int = 0,
+):
+    sid = normalize_session_id(session_id) if session_id else None
+    result = list_debug_events(run_id=run_id, session_id=sid, limit=limit, offset=offset)
+    if not result.get("ok"):
+        raise HTTPException(status_code=500, detail=result)
+    return result
