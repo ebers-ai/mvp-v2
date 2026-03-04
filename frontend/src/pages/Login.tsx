@@ -40,7 +40,7 @@ const Login = () => {
         <div className="mb-5 text-center">
           <div className="mx-auto mb-2 inline-flex items-center gap-2">
             <img src="/img/icon.png" alt="Ebers" className="h-8 w-8 rounded-md object-cover" />
-            <h1 className="text-lg font-semibold">Ebers </h1>
+            <h1 className="text-lg font-semibold">Ebers Login</h1>
           </div>
           <p className="mt-1 text-xs font-mono text-muted-foreground">Acesse com seu email e senha</p>
         </div>

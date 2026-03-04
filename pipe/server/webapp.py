@@ -13,6 +13,7 @@ from pydantic import BaseModel
 from pipe.agent.graph import agent, normalize_session_id
 from pipe.agent.persistence import load_latest_pipeline_state
 from pipe.agent.runtime_status import (
+    delete_thread_by_user,
     get_session_status,
     init_session_status,
     load_thread_details,
@@ -22,6 +23,7 @@ from pipe.agent.runtime_status import (
     load_latest_debug_run,
     mark_completed,
     mark_error,
+    set_thread_favorite,
 )
 from langchain_core.messages import HumanMessage, AIMessage  # <-- IMPORTANTE
 
@@ -60,6 +62,11 @@ _DEFAULT_AUTH_USERS = [
 class LoginRequest(BaseModel):
     email: str
     password: str
+
+
+class ThreadFavoriteRequest(BaseModel):
+    user_id: str
+    favorite: bool = True
 
 
 def _is_local_sqlite_auth_enabled() -> bool:
@@ -397,11 +404,11 @@ async def chat(req: Request):
 
 
 @app.get("/threads")
-async def threads(user_id: str, limit: int = 30, offset: int = 0):
+async def threads(user_id: str, limit: int = 30, offset: int = 0, favorites_only: bool = False):
     uid = str(user_id or "").strip()
     if not uid:
         raise HTTPException(status_code=400, detail="Parâmetro 'user_id' é obrigatório")
-    result = list_threads_by_user(uid, limit=limit, offset=offset)
+    result = list_threads_by_user(uid, limit=limit, offset=offset, favorites_only=favorites_only)
     if not result.get("ok"):
         reason = str(result.get("reason") or "unknown_error")
         if reason == "not_found":
@@ -419,6 +426,7 @@ async def threads(user_id: str, limit: int = 30, offset: int = 0):
                 "durationMs": 0,
                 "fhirGenerated": True,
                 "snomedComplete": True,
+                "isFavorite": bool(row.get("is_favorite") or False),
                 "ownerUserId": str(row.get("user_external_id") or ""),
                 "status": str(row.get("status") or ""),
             }
@@ -430,6 +438,47 @@ async def threads(user_id: str, limit: int = 30, offset: int = 0):
         "offset": int(result.get("offset") or 0),
         "threads": items,
     }
+
+
+@app.post("/threads/{thread_id}/favorite")
+async def thread_favorite(thread_id: str, payload: ThreadFavoriteRequest):
+    uid = str(payload.user_id or "").strip()
+    tid = str(thread_id or "").strip()
+    if not uid:
+        raise HTTPException(status_code=400, detail="Campo 'user_id' é obrigatório")
+    if not tid:
+        raise HTTPException(status_code=400, detail="Parâmetro 'thread_id' é obrigatório")
+
+    result = set_thread_favorite(uid, tid, bool(payload.favorite))
+    if not result.get("ok"):
+        reason = str(result.get("reason") or "unknown_error")
+        if reason == "not_found":
+            raise HTTPException(status_code=404, detail=result)
+        if reason in {"missing_user_external_id", "missing_thread_id"}:
+            raise HTTPException(status_code=400, detail=result)
+        raise HTTPException(status_code=500, detail=result)
+
+    return result
+
+
+@app.delete("/threads/{thread_id}")
+async def thread_delete(thread_id: str, user_id: str):
+    uid = str(user_id or "").strip()
+    tid = str(thread_id or "").strip()
+    if not uid:
+        raise HTTPException(status_code=400, detail="Parâmetro 'user_id' é obrigatório")
+    if not tid:
+        raise HTTPException(status_code=400, detail="Parâmetro 'thread_id' é obrigatório")
+
+    result = delete_thread_by_user(uid, tid)
+    if not result.get("ok"):
+        reason = str(result.get("reason") or "unknown_error")
+        if reason == "not_found":
+            raise HTTPException(status_code=404, detail=result)
+        if reason in {"missing_user_external_id", "missing_thread_id"}:
+            raise HTTPException(status_code=400, detail=result)
+        raise HTTPException(status_code=500, detail=result)
+    return result
 
 
 @app.get("/threads/{thread_id}")
@@ -452,6 +501,7 @@ async def db_usage():
         {"name": "pipeline_chunks", "purpose": "detalhe por chunk", "used_by": ["/pipeline/latest", "/threads"]},
         {"name": "pipeline_debug_runs", "purpose": "debug por execução", "used_by": ["/pipeline/debug/*"]},
         {"name": "pipeline_debug_events", "purpose": "debug por etapa/operação", "used_by": ["/pipeline/debug/*"]},
+        {"name": "thread_user_preferences", "purpose": "favoritos por usuário", "used_by": ["/threads", "/threads/{thread_id}/favorite"]},
     ]
     try:
         import psycopg2
