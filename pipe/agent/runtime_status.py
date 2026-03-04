@@ -172,6 +172,25 @@ def _ensure_debug_tables(cur) -> None:
         ON pipeline_debug_events (thread_id, id ASC);
         """
     )
+    cur.execute(
+        """
+        CREATE TABLE IF NOT EXISTS thread_user_preferences (
+            id BIGSERIAL PRIMARY KEY,
+            created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+            updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+            user_external_id TEXT NOT NULL,
+            thread_id TEXT NOT NULL,
+            is_favorite BOOLEAN NOT NULL DEFAULT FALSE,
+            UNIQUE(user_external_id, thread_id)
+        );
+        """
+    )
+    cur.execute(
+        """
+        CREATE INDEX IF NOT EXISTS idx_thread_user_preferences_user_fav
+        ON thread_user_preferences (user_external_id, is_favorite, updated_at DESC);
+        """
+    )
 
 
 def _db_execute(fn: Callable[[Any], Any]) -> Any:
@@ -824,24 +843,39 @@ def save_run_result(session_id: str | None, result_payload: Dict[str, Any]) -> N
     _db_execute(_update)
 
 
-def list_threads_by_user(user_external_id: str, limit: int = 30, offset: int = 0) -> Dict[str, Any]:
+def list_threads_by_user(
+    user_external_id: str,
+    limit: int = 30,
+    offset: int = 0,
+    favorites_only: bool = False,
+) -> Dict[str, Any]:
     uid = (user_external_id or "").strip()
     if not uid:
         return {"ok": False, "reason": "missing_user_external_id"}
     safe_limit = max(1, min(100, int(limit)))
     safe_offset = max(0, int(offset))
 
+    only_favorites = bool(favorites_only)
+
     def _select(cur):
         cur.execute(
             """
-            SELECT COUNT(*)
-            FROM (
-                SELECT DISTINCT COALESCE(NULLIF(thread_id, ''), session_id)
+            WITH latest AS (
+                SELECT DISTINCT ON (COALESCE(NULLIF(thread_id, ''), session_id))
+                    COALESCE(NULLIF(thread_id, ''), session_id) AS thread_id,
+                    user_external_id
                 FROM pipeline_debug_runs
                 WHERE user_external_id = %s
-            ) t;
+                ORDER BY COALESCE(NULLIF(thread_id, ''), session_id), id DESC
+            )
+            SELECT COUNT(*)
+            FROM latest l
+            LEFT JOIN thread_user_preferences p
+              ON p.user_external_id = l.user_external_id
+             AND p.thread_id = l.thread_id
+            WHERE (%s = FALSE OR COALESCE(p.is_favorite, FALSE) = TRUE);
             """,
-            (uid,),
+            (uid, only_favorites),
         )
         count_row = cur.fetchone()
         total = int(count_row[0]) if count_row else 0
@@ -867,24 +901,29 @@ def list_threads_by_user(user_external_id: str, limit: int = 30, offset: int = 0
                 ORDER BY COALESCE(NULLIF(thread_id, ''), session_id), id DESC
             )
             SELECT
-                id,
-                thread_id,
-                session_id,
-                user_external_id,
-                created_at,
-                started_at,
-                finished_at,
-                status,
-                input_preview,
-                final_stage,
-                final_action,
-                progress,
-                error
-            FROM latest
+                l.id,
+                l.thread_id,
+                l.session_id,
+                l.user_external_id,
+                l.created_at,
+                l.started_at,
+                l.finished_at,
+                l.status,
+                l.input_preview,
+                l.final_stage,
+                l.final_action,
+                l.progress,
+                l.error,
+                COALESCE(p.is_favorite, FALSE) AS is_favorite
+            FROM latest l
+            LEFT JOIN thread_user_preferences p
+              ON p.user_external_id = l.user_external_id
+             AND p.thread_id = l.thread_id
+            WHERE (%s = FALSE OR COALESCE(p.is_favorite, FALSE) = TRUE)
             ORDER BY created_at DESC
             LIMIT %s OFFSET %s;
             """,
-            (uid, safe_limit, safe_offset),
+            (uid, only_favorites, safe_limit, safe_offset),
         )
         rows = cur.fetchall() or []
         threads = []
@@ -903,6 +942,7 @@ def list_threads_by_user(user_external_id: str, limit: int = 30, offset: int = 0
                     "final_action": str(row[10] or ""),
                     "progress": int(row[11] or 0),
                     "error": row[12],
+                    "is_favorite": bool(row[13]),
                 }
             )
         return {
@@ -914,6 +954,133 @@ def list_threads_by_user(user_external_id: str, limit: int = 30, offset: int = 0
         }
 
     result = _db_execute(_select)
+    if not isinstance(result, dict):
+        return {"ok": False, "reason": "db_unavailable", "error": _LAST_DB_ERROR}
+    return result
+
+
+def set_thread_favorite(user_external_id: str, thread_id: str, is_favorite: bool) -> Dict[str, Any]:
+    uid = (user_external_id or "").strip()
+    tid = (thread_id or "").strip()
+    if not uid:
+        return {"ok": False, "reason": "missing_user_external_id"}
+    if not tid:
+        return {"ok": False, "reason": "missing_thread_id"}
+
+    def _upsert(cur):
+        cur.execute(
+            """
+            SELECT 1
+            FROM pipeline_debug_runs
+            WHERE user_external_id = %s
+              AND COALESCE(NULLIF(thread_id, ''), session_id) = %s
+            LIMIT 1;
+            """,
+            (uid, tid),
+        )
+        if not cur.fetchone():
+            return {"ok": False, "reason": "not_found"}
+
+        if is_favorite:
+            cur.execute(
+                """
+                INSERT INTO thread_user_preferences (user_external_id, thread_id, is_favorite, updated_at)
+                VALUES (%s, %s, TRUE, NOW())
+                ON CONFLICT (user_external_id, thread_id)
+                DO UPDATE SET is_favorite = TRUE, updated_at = NOW();
+                """,
+                (uid, tid),
+            )
+        else:
+            cur.execute(
+                """
+                DELETE FROM thread_user_preferences
+                WHERE user_external_id = %s AND thread_id = %s;
+                """,
+                (uid, tid),
+            )
+
+        return {"ok": True, "thread_id": tid, "is_favorite": bool(is_favorite)}
+
+    result = _db_execute(_upsert)
+    if not isinstance(result, dict):
+        return {"ok": False, "reason": "db_unavailable", "error": _LAST_DB_ERROR}
+    return result
+
+
+def delete_thread_by_user(user_external_id: str, thread_id: str) -> Dict[str, Any]:
+    uid = (user_external_id or "").strip()
+    tid = (thread_id or "").strip()
+    if not uid:
+        return {"ok": False, "reason": "missing_user_external_id"}
+    if not tid:
+        return {"ok": False, "reason": "missing_thread_id"}
+
+    def _delete(cur):
+        cur.execute(
+            """
+            SELECT id, session_id
+            FROM pipeline_debug_runs
+            WHERE user_external_id = %s
+              AND COALESCE(NULLIF(thread_id, ''), session_id) = %s;
+            """,
+            (uid, tid),
+        )
+        rows = cur.fetchall() or []
+        if not rows:
+            return {"ok": False, "reason": "not_found"}
+
+        run_ids = [int(row[0]) for row in rows]
+        session_ids = sorted({str(row[1] or "") for row in rows if str(row[1] or "").strip()})
+
+        cur.execute(
+            """
+            DELETE FROM thread_user_preferences
+            WHERE user_external_id = %s AND thread_id = %s;
+            """,
+            (uid, tid),
+        )
+        cur.execute(
+            """
+            DELETE FROM pipeline_debug_events
+            WHERE run_id = ANY(%s);
+            """,
+            (run_ids,),
+        )
+        deleted_events = int(cur.rowcount or 0)
+        cur.execute(
+            """
+            DELETE FROM pipeline_debug_runs
+            WHERE id = ANY(%s);
+            """,
+            (run_ids,),
+        )
+        deleted_debug_runs = int(cur.rowcount or 0)
+
+        deleted_pipeline_runs = 0
+        if session_ids:
+            cur.execute("SELECT to_regclass('public.pipeline_runs');")
+            has_pipeline_runs = cur.fetchone()
+            if has_pipeline_runs and has_pipeline_runs[0]:
+                cur.execute(
+                    """
+                    DELETE FROM pipeline_runs
+                    WHERE user_external_id = %s
+                      AND session_id = ANY(%s);
+                    """,
+                    (uid, session_ids),
+                )
+                deleted_pipeline_runs = int(cur.rowcount or 0)
+
+        return {
+            "ok": True,
+            "thread_id": tid,
+            "deleted_debug_events": deleted_events,
+            "deleted_debug_runs": deleted_debug_runs,
+            "deleted_pipeline_runs": deleted_pipeline_runs,
+        }
+
+    result = _db_execute(_delete)
     if not isinstance(result, dict):
         return {"ok": False, "reason": "db_unavailable", "error": _LAST_DB_ERROR}
     return result

@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
-import { AlertTriangle, Bell, CheckCircle2, Menu, Search, UserRound, X } from "lucide-react";
+import { AlertTriangle, Bell, CheckCircle2, Menu, MoreHorizontal, Search, Star, Trash2, UserRound, X } from "lucide-react";
 import { Outlet, useLocation, useNavigate } from "react-router-dom";
 import { getCurrentUser, subscribeAuth } from "@/lib/auth";
-import { fetchUserThreads, ThreadListItem } from "@/lib/api";
+import { deleteThread, fetchUserThreads, setThreadFavorite, ThreadListItem } from "@/lib/api";
 import { getPipelineRuntimeState, subscribePipelineRuntime } from "@/lib/pipelineRuntime";
 
 const formatDateTime = (value: string): string => {
@@ -40,6 +40,8 @@ const AppLayout = () => {
   const [isNotificationsOpen, setIsNotificationsOpen] = useState(false);
   const [photo, setPhoto] = useState<string | null>(null);
   const [hasRunningPipeline, setHasRunningPipeline] = useState(getPipelineRuntimeState().isRunning);
+  const [activeThreadView, setActiveThreadView] = useState<"all" | "favorites">("all");
+  const [actionsOpenThreadId, setActionsOpenThreadId] = useState<string | null>(null);
   const navigate = useNavigate();
   const location = useLocation();
 
@@ -130,6 +132,44 @@ const AppLayout = () => {
     return match?.[1] || null;
   }, [location.pathname]);
 
+  const visibleThreads = useMemo(() => {
+    if (activeThreadView === "favorites") {
+      return threads.filter((thread) => thread.isFavorite);
+    }
+    return threads;
+  }, [activeThreadView, threads]);
+
+  const toggleFavorite = async (threadId: string, currentValue: boolean) => {
+    const user = getCurrentUser();
+    if (!user?.id) return;
+
+    try {
+      await setThreadFavorite(user.id, threadId, !currentValue);
+      setThreads((prev) =>
+        prev.map((thread) =>
+          thread.id === threadId ? { ...thread, isFavorite: !currentValue } : thread,
+        ),
+      );
+    } finally {
+      setActionsOpenThreadId(null);
+    }
+  };
+
+  const removeThread = async (threadId: string) => {
+    const user = getCurrentUser();
+    if (!user?.id) return;
+
+    try {
+      await deleteThread(user.id, threadId);
+      setThreads((prev) => prev.filter((thread) => thread.id !== threadId));
+      if (activeThreadId === threadId) {
+        navigate("/");
+      }
+    } finally {
+      setActionsOpenThreadId(null);
+    }
+  };
+
   return (
     <div className="h-screen overflow-hidden bg-background text-foreground">
       <header className="fixed inset-x-0 top-0 z-40 flex h-14 items-center border-b border-border bg-background/95 px-3 backdrop-blur sm:px-4">
@@ -195,6 +235,7 @@ const AppLayout = () => {
         onClick={() => {
           setIsHistoryOpen(false);
           setIsNotificationsOpen(false);
+          setActionsOpenThreadId(null);
         }}
       />
 
@@ -202,6 +243,7 @@ const AppLayout = () => {
         className={`fixed left-0 top-0 z-[60] h-full w-[88%] max-w-[380px] border-r border-border bg-card transition-transform duration-300 sm:w-[360px] ${
           isHistoryOpen ? "translate-x-0" : "-translate-x-full"
         }`}
+        onClick={() => setActionsOpenThreadId(null)}
       >
         <div className="flex h-14 items-center justify-between border-b border-border px-4">
           <div className="inline-flex items-center gap-2">
@@ -231,36 +273,104 @@ const AppLayout = () => {
             Nova execução
           </button>
 
+          <div className="mx-4 mt-2 grid grid-cols-2 gap-2">
+            <button
+              type="button"
+              onClick={() => setActiveThreadView("all")}
+              className={`rounded-md border px-3 py-2 text-xs font-mono transition-colors ${
+                activeThreadView === "all"
+                  ? "border-foreground/40 bg-accent text-foreground"
+                  : "border-border bg-background text-muted-foreground hover:text-foreground"
+              }`}
+            >
+              Threads
+            </button>
+            <button
+              type="button"
+              onClick={() => setActiveThreadView("favorites")}
+              className={`inline-flex items-center justify-center gap-1 rounded-md border px-3 py-2 text-xs font-mono transition-colors ${
+                activeThreadView === "favorites"
+                  ? "border-foreground/40 bg-accent text-foreground"
+                  : "border-border bg-background text-muted-foreground hover:text-foreground"
+              }`}
+            >
+              <Star className="h-3.5 w-3.5" />
+              Favoritos
+            </button>
+          </div>
+
           <div className="mt-3 flex-1 overflow-y-auto px-4 pb-4">
-            {threads.length === 0 ? (
+            {visibleThreads.length === 0 ? (
               <p className="rounded-md border border-dashed border-border p-3 text-xs font-mono text-muted-foreground">
-                Nenhuma thread executada ainda.
+                {activeThreadView === "favorites"
+                  ? "Nenhuma thread favorita ainda."
+                  : "Nenhuma thread executada ainda."}
               </p>
             ) : (
               <div className="space-y-2">
-                {threads.map((thread) => {
+                {visibleThreads.map((thread) => {
                   const isActive = activeThreadId === thread.id;
                   return (
-                    <button
+                    <div
                       key={thread.id}
-                      type="button"
-                      onClick={() => {
-                        navigate(`/threads/${thread.id}`);
-                        setIsHistoryOpen(false);
-                      }}
-                      className={`w-full rounded-md border p-3 text-left transition-colors ${
+                      className={`relative rounded-md border p-3 transition-colors ${
                         isActive
                           ? "border-foreground/40 bg-accent"
                           : "border-border bg-background hover:border-foreground/25"
                       }`}
                     >
-                      <p className="text-[11px] font-mono text-muted-foreground">{formatDateTime(thread.createdAt)}</p>
-                      <p className="mt-1 text-xs font-medium text-foreground">{thread.firstLine}</p>
-                      <p className="mt-2 text-[11px] font-mono text-muted-foreground">
-                        FHIR: {thread.fhirGenerated ? "gerado" : "não"} | SNOMED: {thread.snomedComplete ? "completo" : "incompleto"}
-                      </p>
-                      <p className="text-[11px] font-mono text-muted-foreground">Duração: {formatDuration(thread.durationMs)}</p>
-                    </button>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          navigate(`/threads/${thread.id}`);
+                          setIsHistoryOpen(false);
+                        }}
+                        className="w-full pr-8 text-left"
+                      >
+                        <p className="text-[11px] font-mono text-muted-foreground">{formatDateTime(thread.createdAt)}</p>
+                        <p className="mt-1 text-xs font-medium text-foreground">{thread.firstLine}</p>
+                        <p className="mt-2 text-[11px] font-mono text-muted-foreground">
+                          FHIR: {thread.fhirGenerated ? "gerado" : "não"} | SNOMED: {thread.snomedComplete ? "completo" : "incompleto"}
+                        </p>
+                        <p className="text-[11px] font-mono text-muted-foreground">Duração: {formatDuration(thread.durationMs)}</p>
+                      </button>
+
+                      <button
+                        type="button"
+                        onClick={(event) => {
+                          event.stopPropagation();
+                          setActionsOpenThreadId((prev) => (prev === thread.id ? null : thread.id));
+                        }}
+                        className="absolute right-2 top-2 inline-flex h-7 w-7 items-center justify-center rounded-md text-muted-foreground hover:bg-accent hover:text-foreground"
+                        aria-label="Ações da thread"
+                      >
+                        <MoreHorizontal className="h-4 w-4" />
+                      </button>
+
+                      {actionsOpenThreadId === thread.id ? (
+                        <div
+                          className="absolute right-2 top-10 z-20 min-w-[150px] rounded-md border border-border bg-background p-1 shadow-md"
+                          onClick={(event) => event.stopPropagation()}
+                        >
+                          <button
+                            type="button"
+                            onClick={() => void toggleFavorite(thread.id, thread.isFavorite)}
+                            className="flex w-full items-center gap-2 rounded-sm px-2 py-1.5 text-left text-xs text-foreground hover:bg-accent"
+                          >
+                            <Star className={`h-3.5 w-3.5 ${thread.isFavorite ? "fill-current" : ""}`} />
+                            {thread.isFavorite ? "Remover dos favoritos" : "Favoritar"}
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => void removeThread(thread.id)}
+                            className="flex w-full items-center gap-2 rounded-sm px-2 py-1.5 text-left text-xs text-status-error hover:bg-accent"
+                          >
+                            <Trash2 className="h-3.5 w-3.5" />
+                            Excluir (Lixeira)
+                          </button>
+                        </div>
+                      ) : null}
+                    </div>
                   );
                 })}
               </div>

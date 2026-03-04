@@ -10,6 +10,7 @@ export type ThreadListItem = {
   durationMs: number;
   fhirGenerated: boolean;
   snomedComplete: boolean;
+  isFavorite: boolean;
 };
 
 type LatestPipelineResponse = {
@@ -199,9 +200,16 @@ export async function fetchUserThreads(
   userId: string,
   limit = 30,
   offset = 0,
+  favoritesOnly = false,
 ): Promise<{ total: number; threads: ThreadListItem[] }> {
+  const params = new URLSearchParams({
+    user_id: userId,
+    limit: String(limit),
+    offset: String(offset),
+    favorites_only: favoritesOnly ? "true" : "false",
+  });
   const response = await fetch(
-    `${API_BASE_URL}/threads?user_id=${encodeURIComponent(userId)}&limit=${limit}&offset=${offset}`,
+    `${API_BASE_URL}/threads?${params.toString()}`,
   );
   if (!response.ok) {
     const detail = await response.text();
@@ -216,4 +224,33 @@ export async function fetchUserThreads(
     return { total: 0, threads: [] };
   }
   return { total: Number(payload.total || 0), threads: Array.isArray(payload.threads) ? payload.threads : [] };
+}
+
+export async function setThreadFavorite(
+  userId: string,
+  threadId: string,
+  favorite: boolean,
+): Promise<void> {
+  const response = await fetch(`${API_BASE_URL}/threads/${encodeURIComponent(threadId)}/favorite`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ user_id: userId, favorite }),
+  });
+
+  if (!response.ok) {
+    const detail = await response.text();
+    throw new Error(`Falha ao atualizar favorito (${response.status}): ${detail}`);
+  }
+}
+
+export async function deleteThread(userId: string, threadId: string): Promise<void> {
+  const response = await fetch(
+    `${API_BASE_URL}/threads/${encodeURIComponent(threadId)}?user_id=${encodeURIComponent(userId)}`,
+    { method: "DELETE" },
+  );
+
+  if (!response.ok) {
+    const detail = await response.text();
+    throw new Error(`Falha ao excluir thread (${response.status}): ${detail}`);
+  }
 }
