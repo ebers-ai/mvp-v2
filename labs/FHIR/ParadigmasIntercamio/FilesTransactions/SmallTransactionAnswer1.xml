@@ -1,0 +1,160 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Bundle xmlns="http://hl7.org/fhir">
+    <id value="4a8ff27f-a7ad-4c2a-baac-8f9a6bbf9711" />
+    <type value="transaction-response" />
+    <link>
+        <relation value="self" />
+        <url value="http://fhirserver.hl7fundamentals.org/fhir" />
+    </link>
+    <entry>
+        <response>
+            <status value="200 OK" />
+            <location value="Organization/UWEARME/_history/39" />
+            <etag value="39" />
+            <outcome>
+                <issue>
+                    <severity value="information" />
+                    <code value="informational" />
+                    <details>
+                        <coding>
+                            <system value="https://hapifhir.io/fhir/CodeSystem/hapi-fhir-storage-response-code" />
+                            <code value="SUCCESSFUL_UPDATE_NO_CHANGE" />
+                            <display value="Update succeeded: No changes were detected so no action was taken." />
+                        </coding>
+                    </details>
+                    <diagnostics value="Successfully updated resource &quot;Organization/UWEARME/_history/39&quot; with no changes detected." />
+                </issue>
+            </outcome>
+        </response>
+    </entry>
+    <entry>
+        <response>
+            <status value="200 OK" />
+            <location value="Patient/127752/_history/1" />
+            <etag value="1" />
+            <outcome>
+                <issue>
+                    <severity value="information" />
+                    <code value="informational" />
+                    <details>
+                        <coding>
+                            <system value="https://hapifhir.io/fhir/CodeSystem/hapi-fhir-storage-response-code" />
+                            <code value="SUCCESSFUL_UPDATE_WITH_CONDITIONAL_MATCH_NO_CHANGE" />
+                            <display value="Conditional update succeeded: an existing resource matched the conditional URL and was updated, but no changes were detected so no action was taken." />
+                        </coding>
+                    </details>
+                    <diagnostics value="Successfully conditionally updated resource &quot;Patient/127752/_history/1&quot; with no changes detected. Existing resource matched URL &quot;Patient?identifier=http://mypatientidentifier.com/ids|GIORGI002&quot;." />
+                </issue>
+            </outcome>
+        </response>
+    </entry>
+    <entry>
+        <response>
+            <status value="200 OK" />
+            <location value="Device/127753/_history/1" />
+            <etag value="1" />
+            <outcome>
+                <issue>
+                    <severity value="information" />
+                    <code value="informational" />
+                    <details>
+                        <coding>
+                            <system value="https://hapifhir.io/fhir/CodeSystem/hapi-fhir-storage-response-code" />
+                            <code value="SUCCESSFUL_UPDATE_WITH_CONDITIONAL_MATCH_NO_CHANGE" />
+                            <display value="Conditional update succeeded: an existing resource matched the conditional URL and was updated, but no changes were detected so no action was taken." />
+                        </coding>
+                    </details>
+                    <diagnostics value="Successfully conditionally updated resource &quot;Device/127753/_history/1&quot; with no changes detected. Existing resource matched URL &quot;Device?identifier=http://uwearme.com/dev|GIORGI002&quot;." />
+                </issue>
+            </outcome>
+        </response>
+    </entry>
+    <entry>
+        <response>
+            <status value="201 Created" />
+            <location value="Observation/127774/_history/1" />
+            <etag value="1" />
+            <lastModified value="2026-03-24T00:50:34.355+00:00" />
+            <outcome>
+                <issue>
+                    <severity value="information" />
+                    <code value="informational" />
+                    <details>
+                        <coding>
+                            <system value="https://hapifhir.io/fhir/CodeSystem/hapi-fhir-storage-response-code" />
+                            <code value="SUCCESSFUL_CREATE" />
+                            <display value="Create succeeded." />
+                        </coding>
+                    </details>
+                    <diagnostics value="Successfully created resource &quot;Observation/127774/_history/1&quot;. Took 2ms." />
+                </issue>
+            </outcome>
+        </response>
+    </entry>
+    <entry>
+        <response>
+            <status value="201 Created" />
+            <location value="Observation/127775/_history/1" />
+            <etag value="1" />
+            <lastModified value="2026-03-24T00:50:34.355+00:00" />
+            <outcome>
+                <issue>
+                    <severity value="information" />
+                    <code value="informational" />
+                    <details>
+                        <coding>
+                            <system value="https://hapifhir.io/fhir/CodeSystem/hapi-fhir-storage-response-code" />
+                            <code value="SUCCESSFUL_CREATE" />
+                            <display value="Create succeeded." />
+                        </coding>
+                    </details>
+                    <diagnostics value="Successfully created resource &quot;Observation/127775/_history/1&quot;. Took 1ms." />
+                </issue>
+            </outcome>
+        </response>
+    </entry>
+    <entry>
+        <response>
+            <status value="201 Created" />
+            <location value="Observation/127776/_history/1" />
+            <etag value="1" />
+            <lastModified value="2026-03-24T00:50:34.355+00:00" />
+            <outcome>
+                <issue>
+                    <severity value="information" />
+                    <code value="informational" />
+                    <details>
+                        <coding>
+                            <system value="https://hapifhir.io/fhir/CodeSystem/hapi-fhir-storage-response-code" />
+                            <code value="SUCCESSFUL_CREATE" />
+                            <display value="Create succeeded." />
+                        </coding>
+                    </details>
+                    <diagnostics value="Successfully created resource &quot;Observation/127776/_history/1&quot;. Took 0ms." />
+                </issue>
+            </outcome>
+        </response>
+    </entry>
+    <entry>
+        <response>
+            <status value="201 Created" />
+            <location value="Observation/127777/_history/1" />
+            <etag value="1" />
+            <lastModified value="2026-03-24T00:50:34.355+00:00" />
+            <outcome>
+                <issue>
+                    <severity value="information" />
+                    <code value="informational" />
+                    <details>
+                        <coding>
+                            <system value="https://hapifhir.io/fhir/CodeSystem/hapi-fhir-storage-response-code" />
+                            <code value="SUCCESSFUL_CREATE" />
+                            <display value="Create succeeded." />
+                        </coding>
+                    </details>
+                    <diagnostics value="Successfully created resource &quot;Observation/127777/_history/1&quot;. Took 0ms." />
+                </issue>
+            </outcome>
+        </response>
+    </entry>
+</Bundle>

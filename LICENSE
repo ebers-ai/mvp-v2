@@ -1,121 +1,17 @@
-# EBERS CORE SOFTWARE LICENSE  
-### *(Open-Core Community + Enterprise-Restricted — Clinical NLP)*
+All Rights Reserved
 
----
+Copyright (c) 2026 Felipe Augusto Batista Mendes dos Santos, Marco Antônio Santos Marcelino
 
-## EBERS CORE SOFTWARE LICENSE
+THE CONTENTS OF THIS PROJECT ARE PROPRIETARY AND CONFIDENTIAL.
+UNAUTHORIZED COPYING, TRANSFERRING OR REPRODUCTION OF THE CONTENTS OF THIS PROJECT, VIA ANY MEDIUM IS STRICTLY PROHIBITED.
 
-Copyright © 2026 **Ebers – Clinical NLP**.  
-All rights reserved.
+The receipt or possession of the source code and/or any parts thereof does not convey or imply any right to use them
+for any purpose other than the purpose for which they were provided to you.
 
----
+The software is provided "AS IS", without warranty of any kind, express or implied, including but not limited to
+the warranties of merchantability, fitness for a particular purpose and non infringement.
+In no event shall the authors or copyright holders be liable for any claim, damages or other liability,
+whether in an action of contract, tort or otherwise, arising from, out of or in connection with the software
+or the use or other dealings in the software.
 
-## 1. Definitions
-
-**“Ebers”** means Ebers – Clinical NLP and its affiliates.
-
-**“Software”** means the Ebers Core Software, including source code, NLP models, pipelines, embeddings, classifiers, documentation, datasets schemas, and related assets.
-
-**“Core Modules”** means non-clinical, infrastructural, linguistic, analytical, research-oriented, or demonstrative components explicitly designated as open-core, including NLP preprocessing, tokenization, embeddings, and generic language analysis tools.
-
-**“Clinical Modules”** means any module related to clinical text interpretation, health data processing, patient records, clinical decision support, diagnostic inference, risk scoring, symptom extraction, medical coding, or therapeutic assistance.
-
-**“Authorized User”** means an individual or entity approved by Ebers under this License.
-
----
-
-## 2. License Grant (Open-Core)
-
-### 2.1  
-Subject to compliance with this License, Ebers grants Authorized Users a **limited, non-exclusive, non-transferable, revocable license** to use, modify, and deploy the Core Modules.
-
-### 2.2  
-Core Modules may be used in internal systems, research environments, and commercial products **only if** they do not expose, replace, simulate, or automate clinical reasoning, diagnosis, or medical decision-making.
-
-### 2.3 Attribution  
-Any distribution, publication, or public deployment must clearly attribute **Ebers – Clinical NLP** and reference this License.
-
----
-
-## 3. Restricted Components (Clinical & Enterprise)
-
-### 3.1  
-**Clinical Modules are NOT open-core.**  
-They may only be accessed, deployed, or used under a **separate Enterprise / Clinical Agreement** executed with Ebers.
-
-### 3.2  
-Unauthorized clinical use includes, but is not limited to:
-
-- Automated clinical interpretation of medical texts  
-- Diagnostic or prognostic inference  
-- Risk stratification based on clinical notes  
-- Symptom extraction or classification for clinical decision-making  
-- Medical coding automation (ICD, SNOMED, CPT, etc.)  
-- Mental health or psychiatric assessment  
-- Clinical workflow automation  
-
-### 3.3  
-Reverse engineering, imitation, reproduction, or functional replication of Clinical Modules, models, or pipelines is strictly prohibited.
-
----
-
-## 4. Health Data & Regulatory Compliance
-
-### 4.1 No Medical Use Authorization  
-The Software **is not a medical device**, does not provide medical advice, diagnosis, prognosis, or treatment, and is not intended to replace professional healthcare judgment.
-
-### 4.2 Data Responsibility  
-Authorized Users are solely responsible for:
-
-- Lawful collection and processing of clinical or health-related text data  
-- Obtaining valid patient or data-subject consent  
-- Compliance with **LGPD**, **HIPAA**, **GDPR**, or equivalent health data protection regulations  
-
-### 4.3 No PHI Processing Without Agreement  
-Processing of **Protected Health Information (PHI)** or identifiable clinical text data is strictly forbidden unless explicitly authorized in writing by Ebers through a formal agreement.
-
----
-
-## 5. Prohibited Use
-
-You may **NOT**:
-
-- Present the Software as an autonomous clinical authority  
-- Use the Software in regulated clinical environments without authorization  
-- Train NLP models on patient data without a valid legal basis  
-- Deploy outputs directly to patients or clinicians as medical advice  
-- Use the Software to replace human clinical judgment  
-- Remove legal notices, attribution, or license references  
-
----
-
-## 6. Contributions
-
-Any contribution, including code, datasets, annotations, models, documentation, or feedback, grants Ebers a **perpetual, worldwide, royalty-free license** to use, modify, commercialize, and distribute such contributions as part of the Software.
-
----
-
-## 7. Termination
-
-Violation of this License results in **immediate termination**, mandatory cessation of use, and removal of the Software and all derivatives from all systems and environments.
-
----
-
-## 8. Disclaimer
-
-THE SOFTWARE IS PROVIDED **“AS IS”**, WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO FITNESS FOR A PARTICULAR PURPOSE, CLINICAL ACCURACY, OR REGULATORY COMPLIANCE.
-
----
-
-## 9. Limitation of Liability
-
-EBERS SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, CONSEQUENTIAL, EXEMPLARY, OR MEDICAL DAMAGES, INCLUDING BUT NOT LIMITED TO CLINICAL OUTCOMES, MISINTERPRETATION OF TEXT, OR REGULATORY PENALTIES.
-
----
-
-## 10. Governing Law
-
-Brazilian law applies.  
-**Jurisdiction:** Brazil.
-
----
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the software.
