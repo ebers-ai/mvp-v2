@@ -77,8 +77,15 @@ class ClinicalState(TypedDict, total=False):
         paragrafo:str
         clinical_category: str,
         concepts_text: str,
+        concepts_raw: str,
+        concepts_anchored: List[Dict],
+        concepts_audit: List[Dict],
+        clinical_entities: List[Dict],
+        context_debug: Dict,
+        context_metrics: Dict,
         fhir_structured: Dict,
         primary_snomed: Dict,
+        snomed_audit: List[Dict],
         fhir_resource: Dict,
         status: str,
         error: Optional[str]

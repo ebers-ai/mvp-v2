@@ -1,81 +1,69 @@
 {
-  "clinical_text_raw": "MEDICINA INTERNA ##\n\nEDERSON PEREIRA SENNA, 46 anos\nE-HNSC 29/10 | MEI 31/10\nRegistro: 26018527\n\nPRÉVIO:\n# Cirurgia de hérnia inguinal bilateral há 2 anos\n# Nega comorbidades\n# Nega alergias\n\nHDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo. Nega dispneia, dor torácica ou outras queixas no momento. Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação. Realizou viagem de voo recente para visitar a mãe internada nesta instituição.\n\nATUAL \n# Tromboses pós viagem aérea- a/e\n# TVP em MIE \n> Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea.\n# TEP bilateral \n> AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda. Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica.\n# Trombose vasos ilíacos e femorais a E \n> AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda.\n\nSubjetivo:\nEncontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente. Paciente relata melhora importante de edema MIE. Relata lesões eritematosas em pé esquerdo e em região plantar a direita. Nega prurido associado, nega episódios semelhantes prévios, nega traumas. \n\nObjetivo:\nBEG, LOC, mucosas hipocoradas, afebril\nSV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA \nAP: MVUD, SRA\nAC: RR 2T BNF\nABD: distendido, RHA+, sem dor à palpação\nExt: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável\n\nImpressão:\nPaciente interna devido edema assimétrico em MMII. Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais . No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica. \n\nConduta:\n-Solicito labs \n- Ag consultoria de cx vascular \n- Ajusto dese de anticoagulação conforme peso de paciente \n- Manter membro elevado\n- Em caso de instabilidade Bipar plantão MEI",
-  "session_id": "web:439679f2-b92d-43d0-b17f-11178da3702b",
+  "clinical_text_raw": "## MEDICINA INTERNA ##\n\nHOSANA DOS SANTOS SEEFELDT, 29 ANOS\n\n# NEGA ALERGIAS\n# INTOLERÂNCIA LACTOSE + GLÚTEN\n# NEGA USO DE MEDICAÇÕES\n\nHDA: PACIENTE QUEIXA DE DIARRÉIA DE INÍCIO 15/02, EVOLUINDO HOJE COM SANGRAMENTO VIVO COM ALGUNS COÁGULOS. NEGA FEBRE NO PERÍODO. NEGA VÔMITOS. QUEIXA DE DOR ABDOMINAL EM EPIGASTRO COM SENSAÇÃO DE ESTUFAMENTO.\n\nATUAL\n# Hematoquezia + diarreia persistente\n- TC de abdome com apêndice cecal com espessura de cerca de 9 mm com aparente realce parietal pelo meio de contraste. Não há adensamento claro de planos adiposos adjacentes ao apêndice.\n- Parasitológico com cistos de entamoeba (não patogênico?)\n- PCR baixo.\n- Av gastro 05/03: SUGERIMOS PESQUISA DE CLOSTRIDIUM. SUGERIMOS TERAPIA EMPIRICA PARA COLITE INFECCIOSA COM IVERMECTINA DU (200MCG/KG)+ ALBENDAZOL 400MG 5 DIAS + CIPROFLOXACINO 500MG 12/12H E METRONIDAZOL 500MG 8/8H POR 5 A 7 DIAS\nAGUARDA ANTI-TRANSGLUTAMINASE IGA. CONFORME EVOLUÇÃO, SE PERSISTENCIA DE SINTOMAS A DESPEITO DE TRATAMENTO, SOLICITAR REAVALIAÇÃO COM VISTAS A COLONOSCOPIA\n- PCR para Clostridium positivo em 06/03. - Colite pseudomembranosa\n# Herpes genital\n\n\nS: Paciente com 2 episódios de diarreia hoje. Alívio de cólica abdominal desde ontem. Mantém raias de sangue junto as fezes em pequena quantidade. Nega demais queixas.\n\nO:\nBEG, LOC, MUC, afebril,eupneica em aa e Sv estáveis\nAC:RR,2T BNF, sem Sopros\nAP:MVUD sem RA\nABD: globoso, RHA+, indolor\nExtremidades: aquecidas, bem perfundidas sem edema\n\nIMPRESSÃO:\n# Diarreia por Clostridium difficile\n> ATB: Vanco VO 06/03 - atual (progressão de dose em 12/03)\n> Aciclovir: 09/03 - 14/03\n> Metronidazol EV 13/03 - atual\n\nCOND:\nSuspendo aciclorvir e hidratação\nMantenho vanco VO\nDemais conforme intercorrência",
   "blocos": [
     {
       "titulo_detectado": "INICIO",
       "linhas": [
-        "MEDICINA INTERNA ##",
+        "## MEDICINA INTERNA ##",
         "",
-        "<PHI_0001>, 46 anos",
-        "<PHI_0002> 29/10 | <PHI_0003> 31/10",
-        "Registro: <PHI_0004>",
+        "HOSANA DOS SANTOS SEEFELDT, 29 ANOS",
+        "",
+        "# NEGA ALERGIAS",
+        "# INTOLERÂNCIA LACTOSE + GLÚTEN",
+        "# NEGA USO DE MEDICAÇÕES",
+        "",
+        "HDA: PACIENTE QUEIXA DE DIARRÉIA DE INÍCIO 15/02, EVOLUINDO HOJE COM SANGRAMENTO VIVO COM ALGUNS COÁGULOS. NEGA FEBRE NO PERÍODO. NEGA VÔMITOS. QUEIXA DE DOR ABDOMINAL EM EPIGASTRO COM SENSAÇÃO DE ESTUFAMENTO.",
         ""
-      ]
-    },
-    {
-      "titulo_detectado": "PRÉVIO",
-      "linhas": [
-        "# Cirurgia de hérnia inguinal bilateral há 2 anos",
-        "# Nega comorbidades",
-        "# Nega alergias",
-        "",
-        "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo. Nega dispneia, dor torácica ou outras queixas no momento. Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação. Realizou viagem de voo recente para visitar a mãe internada em <PHI_0001>."
       ]
     },
     {
       "titulo_detectado": "ATUAL",
       "linhas": [
-        "# Tromboses pós viagem aérea- a/e",
-        "# TVP em MIE",
-        "> Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea.",
-        "# TEP bilateral",
-        "> AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda. Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica.",
-        "# Trombose vasos ilíacos e femorais a E",
-        "> AngioTC <PHI_0001>: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda."
+        "# Hematoquezia + diarreia persistente",
+        "- TC de abdome com apêndice cecal com espessura de cerca de 9 mm com aparente realce parietal pelo meio de contraste. Não há adensamento claro de planos adiposos adjacentes ao apêndice.",
+        "- Parasitológico com cistos de entamoeba (não patogênico?)",
+        "- PCR baixo.",
+        "- Av gastro 05/03: SUGERIMOS PESQUISA DE CLOSTRIDIUM. SUGERIMOS TERAPIA EMPIRICA PARA COLITE INFECCIOSA COM IVERMECTINA DU (200MCG/KG)+ ALBENDAZOL 400MG 5 DIAS + CIPROFLOXACINO 500MG 12/12H E METRONIDAZOL 500MG 8/8H POR 5 A 7 DIAS",
+        "AGUARDA ANTI-TRANSGLUTAMINASE IGA. CONFORME EVOLUÇÃO, SE PERSISTENCIA DE SINTOMAS A DESPEITO DE TRATAMENTO, SOLICITAR REAVALIAÇÃO COM VISTAS A COLONOSCOPIA",
+        "- PCR para Clostridium positivo em 06/03. - Colite pseudomembranosa",
+        "# Herpes genital",
+        "",
+        "S: Paciente com 2 episódios de diarreia hoje. Alívio de cólica abdominal desde ontem. Mantém raias de sangue junto as fezes em pequena quantidade. Nega demais queixas.",
+        ""
       ]
     },
     {
-      "titulo_detectado": "Subjetivo",
+      "titulo_detectado": "O",
       "linhas": [
-        "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente. Paciente relata melhora importante de edema MIE. Relata lesões eritematosas em pé esquerdo e em região plantar a direita. Nega prurido associado, nega episódios semelhantes prévios, nega traumas."
+        "BEG, LOC, MUC, afebril,eupneica em aa e Sv estáveis",
+        "AC:RR,2T BNF, sem Sopros",
+        "AP:MVUD sem RA",
+        "ABD: globoso, RHA+, indolor",
+        "Extremidades: aquecidas, bem perfundidas sem edema",
+        ""
       ]
     },
     {
-      "titulo_detectado": "Objetivo",
+      "titulo_detectado": "IMPRESSÃO",
       "linhas": [
-        "BEG, LOC, mucosas hipocoradas, afebril",
-        "SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA",
-        "AP: MVUD, SRA",
-        "AC: RR 2T BNF",
-        "ABD: distendido, RHA+, sem dor à palpação",
-        "Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável"
+        "# Diarreia por Clostridium difficile",
+        "> ATB: Vanco VO 06/03 - atual (progressão de dose em 12/03)",
+        "> Aciclovir: 09/03 - 14/03",
+        "> Metronidazol EV 13/03 - atual",
+        ""
       ]
     },
     {
-      "titulo_detectado": "Impressão",
+      "titulo_detectado": "COND",
       "linhas": [
-        "Paciente interna devido edema assimétrico em MMII. Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais . No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica."
-      ]
-    },
-    {
-      "titulo_detectado": "Conduta",
-      "linhas": [
-        "-Solicito labs",
-        "- <PHI_0001>",
-        "- Ajusto dese de anticoagulação conforme peso de paciente",
-        "- Manter membro elevado",
-        "- Em caso de instabilidade <PHI_0002>"
+        "Suspendo aciclorvir e hidratação",
+        "Mantenho vanco VO",
+        "Demais conforme intercorrência"
       ]
     }
   ],
-  "messages": "[HumanMessage(content='MEDICINA INTERNA ##\\n\\nEDERSON PEREIRA SENNA, 46 anos\\nE-HNSC 29/10 | MEI 31/10\\nRegistro: 26018527\\n\\nPRÉVIO:\\n# Cirurgia de hérnia inguinal bilateral há 2 anos\\n# Nega comorbidades\\n# Nega alergias\\n\\nHDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo. Nega dispneia, dor torácica ou outras queixas no momento. Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação. Realizou viagem de voo recente para visitar a mãe internada nesta instituição.\\n\\nATUAL \\n# Tromboses pós viagem aérea- a/e\\n# TVP em MIE \\n> Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea.\\n# TEP bilateral \\n> AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda. Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica.\\n# Trombose vasos ilíacos e femorais a E \\n> AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda.\\n\\nSubjetivo:\\nEncontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente. Paciente relata melhora importante de edema MIE. Relata lesões eritematosas em pé esquerdo e em região plantar a direita. Nega prurido associado, nega episódios semelhantes prévios, nega traumas. \\n\\nObjetivo:\\nBEG, LOC, mucosas hipocoradas, afebril\\nSV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA \\nAP: MVUD, SRA\\nAC: RR 2T BNF\\nABD: distendido, RHA+, sem dor à palpação\\nExt: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável\\n\\nImpressão:\\nPaciente interna devido edema assimétrico em MMII. Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais . No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica. \\n\\nConduta:\\n-Solicito labs \\n- Ag consultoria de cx vascular \\n- Ajusto dese de anticoagulação conforme peso de paciente \\n- Manter membro elevado\\n- Em caso de instabilidade Bipar plantão MEI', additional_kwargs={}, response_metadata={}), HumanMessage(content='MEDICINA INTERNA ##\\n\\nEDERSON PEREIRA SENNA, 46 anos\\nE-HNSC 29/10 | MEI 31/10\\nRegistro: 26018527\\n\\nPRÉVIO:\\n# Cirurgia de hérnia inguinal bilateral há 2 anos\\n# Nega comorbidades\\n# Nega alergias\\n\\nHDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo. Nega dispneia, dor torácica ou outras queixas no momento. Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação. Realizou viagem de voo recente para visitar a mãe internada nesta instituição.\\n\\nATUAL \\n# Tromboses pós viagem aérea- a/e\\n# TVP em MIE \\n> Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea.\\n# TEP bilateral \\n> AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda. Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica.\\n# Trombose vasos ilíacos e femorais a E \\n> AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda.\\n\\nSubjetivo:\\nEncontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente. Paciente relata melhora importante de edema MIE. Relata lesões eritematosas em pé esquerdo e em região plantar a direita. Nega prurido associado, nega episódios semelhantes prévios, nega traumas. \\n\\nObjetivo:\\nBEG, LOC, mucosas hipocoradas, afebril\\nSV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA \\nAP: MVUD, SRA\\nAC: RR 2T BNF\\nABD: distendido, RHA+, sem dor à palpação\\nExt: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável\\n\\nImpressão:\\nPaciente interna devido edema assimétrico em MMII. Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais . No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica. \\n\\nConduta:\\n-Solicito labs \\n- Ag consultoria de cx vascular \\n- Ajusto dese de anticoagulação conforme peso de paciente \\n- Manter membro elevado\\n- Em caso de instabilidade Bipar plantão MEI', additional_kwargs={}, response_metadata={})]",
+  "messages": [],
   "chunks": [],
-  "phi_map": {
-    "PHI_0001": "Ag consultoria de cx vascular",
-    "PHI_0002": "Bipar plantão MEI",
-    "PHI_0003": "MEI",
-    "PHI_0004": "26018527"
-  },
-  "clinical_text": "MEDICINA INTERNA ##\n\n<PHI_0001>, 46 anos\n<PHI_0002> 29/10 | <PHI_0003> 31/10\nRegistro: <PHI_0004>\n\n# Cirurgia de hérnia inguinal bilateral há 2 anos\n# Nega comorbidades\n# Nega alergias\n\nHDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo. Nega dispneia, dor torácica ou outras queixas no momento. Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação. Realizou viagem de voo recente para visitar a mãe internada em <PHI_0001>.\n# Tromboses pós viagem aérea- a/e\n# TVP em MIE\n> Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea.\n# TEP bilateral\n> AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda. Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica.\n# Trombose vasos ilíacos e femorais a E\n> AngioTC <PHI_0001>: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda.\nEncontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente. Paciente relata melhora importante de edema MIE. Relata lesões eritematosas em pé esquerdo e em região plantar a direita. Nega prurido associado, nega episódios semelhantes prévios, nega traumas.\nBEG, LOC, mucosas hipocoradas, afebril\nSV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA\nAP: MVUD, SRA\nAC: RR 2T BNF\nABD: distendido, RHA+, sem dor à palpação\nExt: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável\nPaciente interna devido edema assimétrico em MMII. Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais . No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.\n-Solicito labs\n- <PHI_0001>\n- Ajusto dese de anticoagulação conforme peso de paciente\n- Manter membro elevado\n- Em caso de instabilidade <PHI_0002>"
+  "phi_map": {},
+  "clinical_text": "## MEDICINA INTERNA ##\n\nHOSANA DOS SANTOS SEEFELDT, 29 ANOS\n\n# NEGA ALERGIAS\n# INTOLERÂNCIA LACTOSE + GLÚTEN\n# NEGA USO DE MEDICAÇÕES\n\nHDA: PACIENTE QUEIXA DE DIARRÉIA DE INÍCIO 15/02, EVOLUINDO HOJE COM SANGRAMENTO VIVO COM ALGUNS COÁGULOS. NEGA FEBRE NO PERÍODO. NEGA VÔMITOS. QUEIXA DE DOR ABDOMINAL EM EPIGASTRO COM SENSAÇÃO DE ESTUFAMENTO.\n\n# Hematoquezia + diarreia persistente\n- TC de abdome com apêndice cecal com espessura de cerca de 9 mm com aparente realce parietal pelo meio de contraste. Não há adensamento claro de planos adiposos adjacentes ao apêndice.\n- Parasitológico com cistos de entamoeba (não patogênico?)\n- PCR baixo.\n- Av gastro 05/03: SUGERIMOS PESQUISA DE CLOSTRIDIUM. SUGERIMOS TERAPIA EMPIRICA PARA COLITE INFECCIOSA COM IVERMECTINA DU (200MCG/KG)+ ALBENDAZOL 400MG 5 DIAS + CIPROFLOXACINO 500MG 12/12H E METRONIDAZOL 500MG 8/8H POR 5 A 7 DIAS\nAGUARDA ANTI-TRANSGLUTAMINASE IGA. CONFORME EVOLUÇÃO, SE PERSISTENCIA DE SINTOMAS A DESPEITO DE TRATAMENTO, SOLICITAR REAVALIAÇÃO COM VISTAS A COLONOSCOPIA\n- PCR para Clostridium positivo em 06/03. - Colite pseudomembranosa\n# Herpes genital\n\nS: Paciente com 2 episódios de diarreia hoje. Alívio de cólica abdominal desde ontem. Mantém raias de sangue junto as fezes em pequena quantidade. Nega demais queixas.\n\nBEG, LOC, MUC, afebril,eupneica em aa e Sv estáveis\nAC:RR,2T BNF, sem Sopros\nAP:MVUD sem RA\nABD: globoso, RHA+, indolor\nExtremidades: aquecidas, bem perfundidas sem edema\n\n# Diarreia por Clostridium difficile\n> ATB: Vanco VO 06/03 - atual (progressão de dose em 12/03)\n> Aciclovir: 09/03 - 14/03\n> Metronidazol EV 13/03 - atual\n\nSuspendo aciclorvir e hidratação\nMantenho vanco VO\nDemais conforme intercorrência"
 }

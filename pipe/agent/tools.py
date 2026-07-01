@@ -274,21 +274,19 @@ def infer_clinical_category(text: str) -> str:
 def intl_clinical_terms(text: str, max_terms: int = 8) -> str:
     """
     Converte um chunk clínico em termos da literatura médica,
-    estilo SNOMED CT (apenas <Preferred term> (semantic tag), um por linha).
-    Nunca vazio; usa fallback 'Clinical finding (finding)'.
+    estilo SNOMED CT, cada um com span-fonte literal no texto.
     """
     if not isinstance(text, str) or not text.strip():
-        return "Clinical finding (finding)"
+        return ""
 
     prompt = INTL_CLINICAL_TERMS_PROMPT_TEMPLATE.format(text=text, max_terms=max_terms)
     try:
         resp = _llm.invoke([HumanMessage(content=prompt)])
         out = (resp.content or "").strip()
         out = out.replace("\r", "").strip()
-        # garante não vazio
-        return out if out else "Clinical finding (finding)"
+        return out
     except Exception:
-        return "Clinical finding (finding)"
+        return ""
 
 # ============================================================
 # (NODE snomed)TOOL 1 — postcoord_sn

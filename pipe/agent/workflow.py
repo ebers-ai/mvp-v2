@@ -20,6 +20,8 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_experimental.text_splitter import SemanticChunker
 # simple and  special tools 
 from .embeddings import search_snomed
+from .concept_guard import anchor_concepts_to_text
+from .clinical_context import apply_context_to_chunk, build_entities_from_anchored_concepts
 from .persistence import persist_pipeline_state
 from .runtime_status import mark_stage, save_run_result, trace_call
 from .tools import (
@@ -355,8 +357,15 @@ def segment(state: ClinicalState) -> ClinicalState:
                 "normalized": "",
                 "clinical_category": "",
                 "concepts_text": "",
+                "concepts_raw": "",
+                "concepts_anchored": [],
+                "concepts_audit": [],
+                "clinical_entities": [],
+                "context_debug": {},
+                "context_metrics": {},
                 "fhir_structured": {},
                 "primary_snomed": {},
+                "snomed_audit": [],
                 "status": "segmented",
                 "error": None
             })
@@ -448,18 +457,29 @@ def concepts(state: Dict[str, Any]) -> Dict[str, Any]:
             try:
                 # Chamamos a tool passando o texto já normalizado (sem siglas)
                 # O texto normalizado facilita muito a identificação correta pela IA
-                terms = trace_call(
+                raw_terms = trace_call(
                     state.get("session_id"),
                     "concepts",
                     f"intl_clinical_terms:chunk_{chunk.get('id', 0)}",
                     lambda: intl_clinical_terms.invoke({"text": chunk["normalized"], "max_terms": 8}),
                 )
-                
-                chunk["concepts_text"] = terms
+
+                anchored = anchor_concepts_to_text(
+                    chunk.get("normalized") or chunk.get("anon") or "",
+                    raw_terms,
+                )
+
+                chunk["concepts_raw"] = raw_terms
+                chunk["concepts_anchored"] = anchored["accepted"]
+                chunk["concepts_audit"] = anchored["audit"]
+                chunk["concepts_text"] = anchored["concepts_text"]
                 chunk["status"] = "concepts_extracted"
             except Exception as e:
                 chunk["error"] = f"Erro na extração de conceitos: {str(e)}"
-                chunk["concepts_text"] = "Clinical finding (finding)"
+                chunk["concepts_raw"] = ""
+                chunk["concepts_anchored"] = []
+                chunk["concepts_audit"] = []
+                chunk["concepts_text"] = ""
         else:
             # Para categorias não clínicas, mantemos vazio ou fallback
             chunk["concepts_text"] = ""
@@ -475,6 +495,48 @@ def concepts(state: Dict[str, Any]) -> Dict[str, Any]:
 @traceable(name="Structure")
 def structure(state: ClinicalState) -> ClinicalState:
     mark_stage(state.get("session_id"), "structure", "Estruturando recursos clínicos")
+    chunks = state.get("chunks", [])
+    aggregate = {
+        "total_entities": 0,
+        "reviewed_entities": 0,
+        "review_rate": 0.0,
+        "scope_errors": 0,
+        "assertion_conflicts": 0,
+        "fhir_blocked_count": 0,
+    }
+
+    for index, chunk in enumerate(chunks):
+        if chunk.get("clinical_category") not in ["Clinical", "Diagnostics"]:
+            continue
+        if not (chunk.get("clinical_entities") or chunk.get("concepts_anchored")):
+            chunk["clinical_entities"] = []
+            chunk["context_debug"] = {"cues": [], "decisions": []}
+            chunk["context_metrics"] = {
+                "total_entities": 0,
+                "reviewed_entities": 0,
+                "review_rate": 0.0,
+                "scope_errors": 0,
+                "assertion_conflicts": 0,
+                "fhir_blocked_count": 0,
+            }
+            continue
+
+        enriched_chunk = apply_context_to_chunk(chunk)
+        enriched_chunk["status"] = "fhir_structured"
+        chunks[index] = enriched_chunk
+
+        metrics = enriched_chunk.get("context_metrics") or {}
+        for key in ["total_entities", "reviewed_entities", "scope_errors", "assertion_conflicts", "fhir_blocked_count"]:
+            aggregate[key] += int(metrics.get(key) or 0)
+
+    if aggregate["total_entities"]:
+        aggregate["review_rate"] = aggregate["reviewed_entities"] / aggregate["total_entities"]
+
+    metadata = dict(state.get("processing_metadata") or {})
+    metadata["context_metrics"] = aggregate
+    state["processing_metadata"] = metadata
+    state["chunks"] = chunks
+    save_partial_state_to_file(state, "structure")
     return state # Sempre retorne o state!
 # ok
 @traceable(name="Snomed")
@@ -486,15 +548,42 @@ def snomed(state: ClinicalState) -> ClinicalState:
 
     for chunk in chunks:
         # Filtramos categorias clínicas
-        if chunk.get("concepts_text") and chunk.get("clinical_category") in ["Clinical", "Diagnostics"]:
-            
-            raw_concepts = chunk["concepts_text"].strip().split('\n')
-            # Limpeza de numeração (1. Termo, 2. Termo)
-            clean_concepts = [re.sub(r'^\d+[\.\s\-]+', '', c).strip() for c in raw_concepts if c.strip()]
-            
-            snomed_codings = []
+        if chunk.get("clinical_category") in ["Clinical", "Diagnostics"]:
+            entities = chunk.get("clinical_entities") or []
+            if not entities and chunk.get("concepts_anchored"):
+                entities = build_entities_from_anchored_concepts(chunk)
+                chunk["clinical_entities"] = entities
 
-            for concept in clean_concepts:
+            snomed_codings = []
+            snomed_audit = []
+
+            for entity in entities:
+                entity_id = str(entity.get("entity_id") or "")
+                concept = str(entity.get("source_concept") or entity.get("normalized_text") or "").strip()
+                source_span = entity.get("source_span") or {}
+                if not source_span and entity.get("character_offsets"):
+                    offsets = entity.get("character_offsets") or {}
+                    try:
+                        start = int(offsets.get("start", -1))
+                        end = int(offsets.get("end", -1))
+                    except (TypeError, ValueError):
+                        start, end = -1, -1
+                    source_text = (chunk.get("normalized") or chunk.get("anon") or "")[start:end] if start >= 0 and end > start else ""
+                    source_span = {"text": source_text, "start": start, "end": end}
+                    entity["source_span"] = source_span
+                try:
+                    span_start = int(source_span.get("start", -1))
+                    span_end = int(source_span.get("end", -1))
+                except (TypeError, ValueError):
+                    span_start, span_end = -1, -1
+                if not concept or not source_span.get("text") or span_start < 0 or span_end <= span_start:
+                    snomed_audit.append({
+                        "entity_id": entity_id,
+                        "concept": concept,
+                        "accepted": False,
+                        "reason": "missing_anchored_source_span",
+                    })
+                    continue
                 try:
                     # 1. Busca no banco (Retorna lista de dicts: [{'conceptId': ...}, ...])
                     search_results = trace_call(
@@ -502,8 +591,31 @@ def snomed(state: ClinicalState) -> ClinicalState:
                         "snomed",
                         f"search_snomed:chunk_{chunk.get('id', 0)}",
                         lambda: search_snomed(concept, k=1),
-                        metadata={"concept": concept},
+                        metadata={"entity_id": entity_id, "concept": concept, "source_span": source_span},
                     )
+
+                    if not search_results:
+                        entity["snomed_candidates"] = []
+                        entity["selected_snomed"] = {"code": None, "display": None}
+                        entity["requires_human_review"] = True
+                        reason = entity.get("review_reason")
+                        entity["review_reason"] = (
+                            f"{reason};missing_snomed_candidate" if reason else "missing_snomed_candidate"
+                        )
+                        entity["blocking_reason"] = entity.get("blocking_reason") or "missing_snomed_candidate"
+                        entity["fhir_mapping"] = {
+                            **(entity.get("fhir_mapping") or {}),
+                            "resource_type": None,
+                            "blocking_reason": entity["blocking_reason"],
+                        }
+                        snomed_audit.append({
+                            "entity_id": entity_id,
+                            "concept": concept,
+                            "source_span": source_span,
+                            "accepted": False,
+                            "reason": "missing_snomed_candidate",
+                        })
+                        continue
                     
                     # 2. Chama a tool passando o conceito e a LISTA de dicionários
                     final_mapping = trace_call(
@@ -514,13 +626,47 @@ def snomed(state: ClinicalState) -> ClinicalState:
                             "original_concept": concept,
                             "precoord_chunks": search_results
                         }),
-                        metadata={"concept": concept},
+                        metadata={"entity_id": entity_id, "concept": concept, "source_span": source_span},
                     )
-                    
+
+                    final_mapping["entity_id"] = entity_id
+                    final_mapping["source_span"] = source_span
+                    final_mapping["source_concept"] = concept
+                    final_mapping["assertion_status"] = entity.get("assertion_status")
                     snomed_codings.append(final_mapping)
+                    entity["snomed_candidates"] = [
+                        {
+                            "code": str(candidate.get("conceptId", "")),
+                            "display": concept,
+                            "match_type": "approximate",
+                            "score": None,
+                        }
+                        for candidate in search_results
+                    ]
+                    entity["selected_snomed"] = {
+                        "code": final_mapping.get("code"),
+                        "display": final_mapping.get("display"),
+                        "full": final_mapping.get("full"),
+                        "entity_id": entity_id,
+                    }
+                    snomed_audit.append({
+                        "entity_id": entity_id,
+                        "concept": concept,
+                        "source_span": source_span,
+                        "accepted": True,
+                        "assertion_status": entity.get("assertion_status"),
+                        "code": final_mapping.get("code"),
+                    })
                     
                 except Exception as e:
                     print(f"Erro no termo '{concept}': {e}")
+                    snomed_audit.append({
+                        "entity_id": entity_id,
+                        "concept": concept,
+                        "source_span": source_span,
+                        "accepted": False,
+                        "reason": str(e),
+                    })
                     continue
 
             # 3. Atualização do Chunk
@@ -528,6 +674,10 @@ def snomed(state: ClinicalState) -> ClinicalState:
                 "codings": snomed_codings,
                 "count": len(snomed_codings)
             }
+            chunk["snomed_audit"] = snomed_audit
+            chunk["clinical_entities"] = entities
+            if isinstance(chunk.get("fhir_structured"), dict):
+                chunk["fhir_structured"]["clinical_entities"] = entities
             chunk["status"] = "snomed_coded"
 
     state["chunks"] = chunks
