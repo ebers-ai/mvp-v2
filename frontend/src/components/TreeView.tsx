@@ -122,10 +122,19 @@ const TreeView = ({ data }: TreeViewProps) => {
                   <TreeNode label="Bruto" depth={4} content={chunk.raw} onSelect={setSelectedContent} />
                   <TreeNode label="Normalizado" depth={4} content={chunk.normalized} onSelect={setSelectedContent} />
                   <TreeNode label="Conceitos" depth={4} content={chunk.concepts_text} onSelect={setSelectedContent} />
+                  <TreeNode label="Assertion Detection" depth={4} content={chunk.assertion_detection} onSelect={setSelectedContent} />
+                  <TreeNode label="Context Metrics" depth={4} content={chunk.context_metrics} onSelect={setSelectedContent} />
                   <TreeNode label="SNOMED" depth={4} content={chunk.primary_snomed} onSelect={setSelectedContent} />
                   <TreeNode label="FHIR" depth={4} content={chunk.fhir_structured} onSelect={setSelectedContent} />
                 </TreeNode>
               ))}
+              <TreeNode
+                label="Processing Metadata"
+                icon={<Layers className="h-3.5 w-3.5" />}
+                depth={3}
+                content={data.processing_metadata}
+                onSelect={setSelectedContent}
+              />
             </TreeNode>
           </TreeNode>
         </TreeNode>

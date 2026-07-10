@@ -21,7 +21,7 @@ from langchain_experimental.text_splitter import SemanticChunker
 # simple and  special tools 
 from .embeddings import search_snomed
 from .concept_guard import anchor_concepts_to_text
-from .clinical_context import apply_context_to_chunk, build_entities_from_anchored_concepts
+from .clinical_context import assertion_detection_state, build_entities_from_anchored_concepts
 from .persistence import persist_pipeline_state
 from .runtime_status import mark_stage, save_run_result, trace_call
 from .tools import (
@@ -146,7 +146,7 @@ def save_partial_state_to_file(state: Dict[str, Any], stage: str) -> None:
         
 # =============================================================================
 # preprocess -> anonymize -> segment -> categorize -> normalize(só clinicos) -> 
-# structure -> snomed -> fhir 
+# assertion_detection -> snomed -> fhir
 # =============================================================================
 # ok
 @traceable(name="PreProcess")
@@ -363,6 +363,7 @@ def segment(state: ClinicalState) -> ClinicalState:
                 "clinical_entities": [],
                 "context_debug": {},
                 "context_metrics": {},
+                "assertion_detection": {},
                 "fhir_structured": {},
                 "primary_snomed": {},
                 "snomed_audit": [],
@@ -491,53 +492,17 @@ def concepts(state: Dict[str, Any]) -> Dict[str, Any]:
     save_partial_state_to_file(state, "concepts")
     
     return state
-# Não implementado
-@traceable(name="Structure")
+@traceable(name="AssertionDetection")
+def assertion_detection(state: ClinicalState) -> ClinicalState:
+    mark_stage(state.get("session_id"), "assertion_detection", "Aplicando contexto clínico e assertion")
+    updated = assertion_detection_state(state)
+    save_partial_state_to_file(updated, "assertion_detection")
+    return updated
+
+
 def structure(state: ClinicalState) -> ClinicalState:
-    mark_stage(state.get("session_id"), "structure", "Estruturando recursos clínicos")
-    chunks = state.get("chunks", [])
-    aggregate = {
-        "total_entities": 0,
-        "reviewed_entities": 0,
-        "review_rate": 0.0,
-        "scope_errors": 0,
-        "assertion_conflicts": 0,
-        "fhir_blocked_count": 0,
-    }
-
-    for index, chunk in enumerate(chunks):
-        if chunk.get("clinical_category") not in ["Clinical", "Diagnostics"]:
-            continue
-        if not (chunk.get("clinical_entities") or chunk.get("concepts_anchored")):
-            chunk["clinical_entities"] = []
-            chunk["context_debug"] = {"cues": [], "decisions": []}
-            chunk["context_metrics"] = {
-                "total_entities": 0,
-                "reviewed_entities": 0,
-                "review_rate": 0.0,
-                "scope_errors": 0,
-                "assertion_conflicts": 0,
-                "fhir_blocked_count": 0,
-            }
-            continue
-
-        enriched_chunk = apply_context_to_chunk(chunk)
-        enriched_chunk["status"] = "fhir_structured"
-        chunks[index] = enriched_chunk
-
-        metrics = enriched_chunk.get("context_metrics") or {}
-        for key in ["total_entities", "reviewed_entities", "scope_errors", "assertion_conflicts", "fhir_blocked_count"]:
-            aggregate[key] += int(metrics.get(key) or 0)
-
-    if aggregate["total_entities"]:
-        aggregate["review_rate"] = aggregate["reviewed_entities"] / aggregate["total_entities"]
-
-    metadata = dict(state.get("processing_metadata") or {})
-    metadata["context_metrics"] = aggregate
-    state["processing_metadata"] = metadata
-    state["chunks"] = chunks
-    save_partial_state_to_file(state, "structure")
-    return state # Sempre retorne o state!
+    # Backward compatibility: structure now delegates to assertion_detection.
+    return assertion_detection(state)
 # ok
 @traceable(name="Snomed")
 def snomed(state: ClinicalState) -> ClinicalState:

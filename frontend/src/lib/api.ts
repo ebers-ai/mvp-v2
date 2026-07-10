@@ -1,4 +1,12 @@
-import { ClinicalData, ClinicalChunk, ClinicalBlock } from "@/types/clinical";
+import {
+  AssertionDetectionData,
+  ClinicalBlock,
+  ClinicalChunk,
+  ClinicalData,
+  ClinicalEntity,
+  ContextMetrics,
+  JsonRecord,
+} from "@/types/clinical";
 
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:8000";
 
@@ -46,16 +54,52 @@ const toText = (value: unknown): string => {
   return String(value);
 };
 
+const toRecord = (value: unknown): JsonRecord => {
+  if (value && typeof value === "object" && !Array.isArray(value)) {
+    return value as JsonRecord;
+  }
+  return {};
+};
+
+const toRecordArray = (value: unknown): JsonRecord[] => {
+  if (!Array.isArray(value)) return [];
+  return value.filter((item): item is JsonRecord => !!item && typeof item === "object" && !Array.isArray(item));
+};
+
+const toClinicalEntities = (value: unknown): ClinicalEntity[] => {
+  return toRecordArray(value) as ClinicalEntity[];
+};
+
 const normalizeChunk = (chunk: Record<string, unknown>, index: number): ClinicalChunk => {
+  const assertionDetection = toRecord(chunk.assertion_detection) as AssertionDetectionData;
+  const clinicalEntities = toClinicalEntities(
+    chunk.clinical_entities ?? assertionDetection.clinical_entities,
+  );
+  const contextMetrics = toRecord(
+    chunk.context_metrics ?? assertionDetection.metrics,
+  ) as ContextMetrics;
+
   return {
     id: Number(chunk.id ?? index),
+    chunk_id: toText(chunk.chunk_id || chunk.id || index),
     raw: toText(chunk.raw),
     anon: toText(chunk.anon),
     normalized: toText(chunk.normalized),
     clinical_category: toText(chunk.clinical_category),
+    concepts_raw: toText(chunk.concepts_raw),
+    concepts_anchored: toRecordArray(chunk.concepts_anchored),
+    concepts_audit: toRecordArray(chunk.concepts_audit),
     concepts_text: toText(chunk.concepts_text),
-    primary_snomed: (chunk.primary_snomed ?? {}) as Record<string, unknown>,
-    fhir_structured: (chunk.fhir_structured ?? {}) as Record<string, unknown>,
+    clinical_entities: clinicalEntities,
+    context_debug: toRecord(chunk.context_debug ?? assertionDetection.debug),
+    context_metrics: contextMetrics,
+    assertion_detection: {
+      ...assertionDetection,
+      clinical_entities: clinicalEntities,
+      metrics: contextMetrics,
+    },
+    primary_snomed: toRecord(chunk.primary_snomed),
+    fhir_structured: toRecord(chunk.fhir_structured),
     status: toText(chunk.status || "unknown"),
     error: chunk.error == null ? null : toText(chunk.error),
   };
@@ -89,6 +133,7 @@ const mapPipelineStateToClinicalData = (state: Record<string, unknown>): Clinica
     clinical_text: toText(state.clinical_text),
     blocos,
     chunks,
+    processing_metadata: toRecord(state.processing_metadata) as ClinicalData["processing_metadata"],
   };
 };
 

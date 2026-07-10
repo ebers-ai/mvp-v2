@@ -2,7 +2,8 @@ import { useEffect, useState } from "react";
 import { ClinicalData } from "@/types/clinical";
 import PipelineView from "./PipelineView";
 import TreeView from "./TreeView";
-import { FolderTree, Send, Workflow } from "lucide-react";
+import AssertionDashboard from "./AssertionDashboard";
+import { FolderTree, LayoutDashboard, Send, Workflow } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { useIsMobile } from "@/hooks/use-mobile";
 import {
@@ -16,7 +17,7 @@ import {
   subscribePipelineRuntime,
 } from "@/lib/pipelineRuntime";
 
-type ViewMode = "pipeline" | "tree";
+type ViewMode = "pipeline" | "dashboard" | "tree";
 
 type ClinicalAppProps = {
   initialThreadId?: string | null;
@@ -213,6 +214,8 @@ const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
           {data && processed ? (
             viewMode === "pipeline" ? (
               <PipelineView data={data} />
+            ) : viewMode === "dashboard" ? (
+              <AssertionDashboard data={data} />
             ) : (
               <TreeView data={data} />
             )
@@ -263,6 +266,19 @@ const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
               <span className="inline-flex items-center gap-1.5">
                 <Workflow className="h-3.5 w-3.5" />
                 Pipeline
+              </span>
+            </button>
+            <button
+              onClick={() => setViewMode("dashboard")}
+              className={`flex-1 border-l border-border py-3 text-xs font-mono transition-colors duration-150 ${
+                viewMode === "dashboard"
+                  ? "bg-accent text-foreground"
+                  : "text-muted-foreground hover:text-foreground"
+              }`}
+            >
+              <span className="inline-flex items-center gap-1.5">
+                <LayoutDashboard className="h-3.5 w-3.5" />
+                Dashboard
               </span>
             </button>
             <button
@@ -397,6 +413,19 @@ const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
               </span>
             </button>
             <button
+              onClick={() => setViewMode("dashboard")}
+              className={`flex-1 border-l border-border py-2 text-xs font-mono transition-colors duration-150 ${
+                viewMode === "dashboard"
+                  ? "bg-accent text-foreground"
+                  : "text-muted-foreground hover:text-foreground"
+              }`}
+            >
+              <span className="inline-flex items-center gap-1.5">
+                <LayoutDashboard className="h-3.5 w-3.5" />
+                Dashboard
+              </span>
+            </button>
+            <button
               onClick={() => setViewMode("tree")}
               className={`flex-1 border-l border-border py-2 text-xs font-mono transition-colors duration-150 ${
                 viewMode === "tree"
@@ -416,7 +445,13 @@ const ClinicalApp = ({ initialThreadId = null }: ClinicalAppProps) => {
       <div className="flex flex-1 flex-col overflow-hidden bg-background">
         {data && processed ? (
           <div className="flex-1 overflow-y-auto p-5">
-            {viewMode === "pipeline" ? <PipelineView data={data} /> : <TreeView data={data} />}
+            {viewMode === "pipeline" ? (
+              <PipelineView data={data} />
+            ) : viewMode === "dashboard" ? (
+              <AssertionDashboard data={data} />
+            ) : (
+              <TreeView data={data} />
+            )}
           </div>
         ) : (
           <div className="flex flex-1 items-center justify-center">

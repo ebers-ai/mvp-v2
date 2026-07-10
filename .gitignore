@@ -24,6 +24,7 @@ models/
 data/data.zip
 data/vector.zip
 data/vectors
+data/brateca-brazilian-tertiary-care-dataset-a-clinical-information-dataset-for-the-portuguese-language-1.0
 # Logs
 *.log
 sql3.lite

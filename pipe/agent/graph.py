@@ -12,7 +12,7 @@ from pipe.agent.workflow import (
     anonymize,
     segment, categorize,
     normalize,
-    concepts, structure,
+    concepts, assertion_detection,
     snomed, fhir,
 )
 
@@ -29,7 +29,7 @@ def build_pipeline():
     G.add_node("categorize", categorize)
     G.add_node("normalize", normalize)
     G.add_node("concepts", concepts)
-    G.add_node("structure", structure)
+    G.add_node("assertion_detection", assertion_detection)
     G.add_node("snomed", snomed)
     G.add_node("fhir", fhir)
 
@@ -40,8 +40,8 @@ def build_pipeline():
     G.add_edge("segment", "categorize") # Categoriza primeiro
     G.add_edge("categorize", "normalize") # Normaliza sabendo a categoria
     G.add_edge("normalize", "concepts") # Extrai conceitos do texto limpo
-    G.add_edge("concepts", "structure")
-    G.add_edge("structure", "snomed")
+    G.add_edge("concepts", "assertion_detection")
+    G.add_edge("assertion_detection", "snomed")
     G.add_edge("snomed", "fhir")
     G.add_edge("fhir", END)
 
