@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ClinicalChunk } from "@/types/clinical";
+import { ClinicalChunk, ClinicalEntity } from "@/types/clinical";
 import StatusIndicator from "./StatusIndicator";
 import { ChevronRight } from "lucide-react";
 
@@ -7,17 +7,97 @@ interface ChunkCardProps {
   chunk: ClinicalChunk;
 }
 
-type Section = "RAW" | "ANON" | "NORMALIZED" | "CATEGORY" | "CONCEPTS" | "SNOMED" | "FHIR";
+type Section = "RAW" | "ANON" | "NORMALIZED" | "CATEGORY" | "CONCEPTS" | "ASSERTION" | "SNOMED" | "FHIR";
 
-const SECTIONS: Section[] = ["RAW", "ANON", "NORMALIZED", "CATEGORY", "CONCEPTS", "SNOMED", "FHIR"];
+const SECTIONS: Section[] = ["RAW", "ANON", "NORMALIZED", "CATEGORY", "CONCEPTS", "ASSERTION", "SNOMED", "FHIR"];
 const SECTION_LABELS: Record<Section, string> = {
   RAW: "Bruto",
   ANON: "Anonimizado",
   NORMALIZED: "Normalizado",
   CATEGORY: "Categoria",
   CONCEPTS: "Conceitos",
+  ASSERTION: "Assertion",
   SNOMED: "SNOMED",
   FHIR: "FHIR",
+};
+
+const asPercent = (value: unknown) => {
+  if (typeof value !== "number" || !Number.isFinite(value)) return "--";
+  return `${Math.round(value * 100)}%`;
+};
+
+const EntitySummary = ({ entity }: { entity: ClinicalEntity }) => {
+  const fhirDisabled = entity.fhir_mapping?.disabled === true && entity.fhir_mapping?.resource_type == null;
+  return (
+    <div className="rounded-md border border-border bg-background px-3 py-2">
+      <div className="flex flex-col gap-2 md:flex-row md:items-start md:justify-between">
+        <div className="min-w-0">
+          <div className="truncate text-sm font-medium text-foreground">
+            {entity.surface_span || entity.original_text || "(sem texto)"}
+          </div>
+          <div className="mt-1 truncate text-xs text-muted-foreground">
+            {entity.normalized_entity || entity.normalized_text || entity.source_concept || "--"}
+          </div>
+        </div>
+        <div className="flex shrink-0 flex-wrap gap-1">
+          <span className="rounded bg-secondary px-2 py-0.5 font-mono text-[10px] text-muted-foreground">
+            {entity.assertion_status || "unknown"}
+          </span>
+          <span className="rounded bg-secondary px-2 py-0.5 font-mono text-[10px] text-muted-foreground">
+            {entity.semantic_type || "semantic_type"}
+          </span>
+          <span className="rounded bg-secondary px-2 py-0.5 font-mono text-[10px] text-muted-foreground">
+            {entity.semantic_role || "semantic_role"}
+          </span>
+        </div>
+      </div>
+      <div className="mt-2 grid gap-2 text-[11px] font-mono text-muted-foreground md:grid-cols-4">
+        <span>cue: {entity.cue_text || "--"}</span>
+        <span>conf: {asPercent(entity.context_confidence)}</span>
+        <span>deriv: {entity.derivation_type || "--"}</span>
+        <span>FHIR: {fhirDisabled ? "disabled" : entity.fhir_mapping?.resource_type || "--"}</span>
+      </div>
+      {entity.blocking_reason || entity.review_reason ? (
+        <div className="mt-2 text-[11px] font-mono text-muted-foreground">
+          {entity.blocking_reason || entity.review_reason}
+        </div>
+      ) : null}
+    </div>
+  );
+};
+
+const AssertionSection = ({ chunk }: { chunk: ClinicalChunk }) => {
+  const entities = chunk.clinical_entities || [];
+  const metrics = chunk.context_metrics?.engineering || chunk.context_metrics || {};
+  return (
+    <div className="space-y-3">
+      <div className="grid gap-2 text-[11px] font-mono text-muted-foreground sm:grid-cols-3">
+        <div className="rounded-md border border-border bg-background p-2">
+          <div className="text-foreground">{entities.length}</div>
+          <div>entidades</div>
+        </div>
+        <div className="rounded-md border border-border bg-background p-2">
+          <div className="text-foreground">{String(metrics.critical_context_errors ?? 0)}</div>
+          <div>erros críticos</div>
+        </div>
+        <div className="rounded-md border border-border bg-background p-2">
+          <div className="text-foreground">{String(metrics.fhir_disabled_count ?? 0)}</div>
+          <div>FHIR disabled</div>
+        </div>
+      </div>
+      <div className="space-y-2">
+        {entities.length ? (
+          entities.map((entity, index) => (
+            <EntitySummary key={`${entity.entity_id || entity.surface_span || "entity"}-${index}`} entity={entity} />
+          ))
+        ) : (
+          <div className="rounded-md border border-border bg-background p-3 text-xs font-mono text-muted-foreground">
+            Sem entidades contextualizadas
+          </div>
+        )}
+      </div>
+    </div>
+  );
 };
 
 const ChunkCard = ({ chunk }: ChunkCardProps) => {
@@ -41,6 +121,12 @@ const ChunkCard = ({ chunk }: ChunkCardProps) => {
         return chunk.clinical_category;
       case "CONCEPTS":
         return chunk.concepts_text;
+      case "ASSERTION":
+        return JSON.stringify({
+          clinical_entities: chunk.clinical_entities,
+          context_metrics: chunk.context_metrics,
+          context_debug: chunk.context_debug,
+        }, null, 2);
       case "SNOMED":
         return JSON.stringify(chunk.primary_snomed, null, 2);
       case "FHIR":
@@ -80,15 +166,19 @@ const ChunkCard = ({ chunk }: ChunkCardProps) => {
             </button>
             {expandedSections.includes(section) && (
               <div className="px-4 pb-3 animate-fade-in">
-                <pre
-                  className={`text-xs leading-relaxed p-3 rounded bg-secondary/50 overflow-x-auto ${
-                    isJson(section)
-                      ? "font-mono text-muted-foreground"
-                      : "font-sans text-foreground/80 whitespace-pre-wrap"
-                  }`}
-                >
-                  {getContent(section)}
-                </pre>
+                {section === "ASSERTION" ? (
+                  <AssertionSection chunk={chunk} />
+                ) : (
+                  <pre
+                    className={`text-xs leading-relaxed p-3 rounded bg-secondary/50 overflow-x-auto ${
+                      isJson(section)
+                        ? "font-mono text-muted-foreground"
+                        : "font-sans text-foreground/80 whitespace-pre-wrap"
+                    }`}
+                  >
+                    {getContent(section)}
+                  </pre>
+                )}
               </div>
             )}
           </div>

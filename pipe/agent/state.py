@@ -83,6 +83,8 @@ class ClinicalState(TypedDict, total=False):
         clinical_entities: List[Dict],
         context_debug: Dict,
         context_metrics: Dict,
+        assertion_detection: Dict,
+        derivation_type: explicit_span|lexicalized_negation|lexicalized_context|span_group,
         fhir_structured: Dict,
         primary_snomed: Dict,
         snomed_audit: List[Dict],

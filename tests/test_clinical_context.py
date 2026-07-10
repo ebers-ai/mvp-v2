@@ -37,6 +37,12 @@ def _by_id(result):
     return {entity["entity_id"]: entity for entity in result["entities"]}
 
 
+def _assert_fhir_disabled(test_case, entity):
+    mapping = entity.get("fhir_mapping") or {}
+    test_case.assertIsNone(mapping.get("resource_type"))
+    test_case.assertTrue(mapping.get("disabled"))
+
+
 class ClinicalContextLexiconTest(unittest.TestCase):
     def test_lexicon_is_versioned_and_has_required_fields(self):
         entries = load_context_lexicon()
@@ -118,8 +124,7 @@ class ClinicalContextRulesTest(unittest.TestCase):
         pneumonia = _by_id(result)["pneumonia"]
 
         self.assertEqual(pneumonia["assertion_status"], "possible")
-        self.assertEqual(pneumonia["fhir_mapping"]["resource_type"], "Condition")
-        self.assertEqual(pneumonia["fhir_mapping"]["verification_hint"], "provisional")
+        _assert_fhir_disabled(self, pneumonia)
 
     def test_lexicalized_negation_creates_controlled_implicit_entity(self):
         text = "Paciente afebril."
@@ -129,6 +134,8 @@ class ClinicalContextRulesTest(unittest.TestCase):
         self.assertEqual(fever["assertion_status"], "absent")
         self.assertEqual(fever["cue_id"], "lex_neg_afebril")
         self.assertEqual(fever["source_span"]["text"], "afebril")
+        self.assertEqual(fever["normalized_entity"], "Fever")
+        self.assertEqual(fever["derivation_type"], "lexicalized_negation")
         self.assertIn("afebril", fever["evidence_sentence"])
 
     def test_family_experiencer_prefers_family_member_history(self):
@@ -137,7 +144,7 @@ class ClinicalContextRulesTest(unittest.TestCase):
         diabetes = _by_id(result)["diabetes"]
 
         self.assertEqual(diabetes["experiencer"], "mother")
-        self.assertEqual(diabetes["fhir_mapping"]["resource_type"], "FamilyMemberHistory")
+        _assert_fhir_disabled(self, diabetes)
 
     def test_history_and_current_negation_use_new_cue_as_boundary(self):
         text = "Historia previa de asma, atualmente sem sintomas."

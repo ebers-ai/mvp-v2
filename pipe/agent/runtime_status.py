@@ -14,7 +14,7 @@ STAGE_ORDER = [
     "categorize",
     "normalize",
     "concepts",
-    "structure",
+    "assertion_detection",
     "snomed",
     "fhir",
 ]

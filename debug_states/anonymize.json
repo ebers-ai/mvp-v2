@@ -1,19 +1,18 @@
 {
-  "clinical_text_raw": "## MEDICINA INTERNA ##\n\nHOSANA DOS SANTOS SEEFELDT, 29 ANOS\n\n# NEGA ALERGIAS\n# INTOLERÂNCIA LACTOSE + GLÚTEN\n# NEGA USO DE MEDICAÇÕES\n\nHDA: PACIENTE QUEIXA DE DIARRÉIA DE INÍCIO 15/02, EVOLUINDO HOJE COM SANGRAMENTO VIVO COM ALGUNS COÁGULOS. NEGA FEBRE NO PERÍODO. NEGA VÔMITOS. QUEIXA DE DOR ABDOMINAL EM EPIGASTRO COM SENSAÇÃO DE ESTUFAMENTO.\n\nATUAL\n# Hematoquezia + diarreia persistente\n- TC de abdome com apêndice cecal com espessura de cerca de 9 mm com aparente realce parietal pelo meio de contraste. Não há adensamento claro de planos adiposos adjacentes ao apêndice.\n- Parasitológico com cistos de entamoeba (não patogênico?)\n- PCR baixo.\n- Av gastro 05/03: SUGERIMOS PESQUISA DE CLOSTRIDIUM. SUGERIMOS TERAPIA EMPIRICA PARA COLITE INFECCIOSA COM IVERMECTINA DU (200MCG/KG)+ ALBENDAZOL 400MG 5 DIAS + CIPROFLOXACINO 500MG 12/12H E METRONIDAZOL 500MG 8/8H POR 5 A 7 DIAS\nAGUARDA ANTI-TRANSGLUTAMINASE IGA. CONFORME EVOLUÇÃO, SE PERSISTENCIA DE SINTOMAS A DESPEITO DE TRATAMENTO, SOLICITAR REAVALIAÇÃO COM VISTAS A COLONOSCOPIA\n- PCR para Clostridium positivo em 06/03. - Colite pseudomembranosa\n# Herpes genital\n\n\nS: Paciente com 2 episódios de diarreia hoje. Alívio de cólica abdominal desde ontem. Mantém raias de sangue junto as fezes em pequena quantidade. Nega demais queixas.\n\nO:\nBEG, LOC, MUC, afebril,eupneica em aa e Sv estáveis\nAC:RR,2T BNF, sem Sopros\nAP:MVUD sem RA\nABD: globoso, RHA+, indolor\nExtremidades: aquecidas, bem perfundidas sem edema\n\nIMPRESSÃO:\n# Diarreia por Clostridium difficile\n> ATB: Vanco VO 06/03 - atual (progressão de dose em 12/03)\n> Aciclovir: 09/03 - 14/03\n> Metronidazol EV 13/03 - atual\n\nCOND:\nSuspendo aciclorvir e hidratação\nMantenho vanco VO\nDemais conforme intercorrência",
+  "clinical_text_raw": "## MEDICINA INTERNA ##\n\nHOSANA DOS SANTOS SEEFELDT, 29 ANOS\n\n# NEGA ALERGIAS\n# INTOLERÂNCIA LACTOSE + GLÚTEN\n# NEGA USO DE MEDICAÇÕES\n\nHDA: PACIENTE QUEIXA DE DIARRÉIA DE INÍCIO 15/02, EVOLUINDO HOJE COM SANGRAMENTO VIVO COM ALGUNS COÁGULOS. NEGA FEBRE NO PERÍODO. NEGA VÔMITOS. QUEIXA DE DOR ABDOMINAL EM EPIGASTRO COM SENSAÇÃO DE ESTUFAMENTO.\n\nATUAL\n# Hematoquezia + diarreia persistente\n- TC de abdome com apêndice cecal com espessura de cerca de 9 mm com aparente realce parietal pelo meio de contraste. Não há adensamento claro de planos adiposos adjacentes ao apêndice.\n- Parasitológico com cistos de entamoeba (não patogênico?)\n- PCR baixo.\n- Av gastro 05/03: SUGERIMOS PESQUISA DE CLOSTRIDIUM. SUGERIMOS TERAPIA EMPIRICA PARA COLITE INFECCIOSA COM IVERMECTINA DU (200MCG/KG)+ ALBENDAZOL 400MG 5 DIAS + CIPROFLOXACINO 500MG 12/12H E METRONIDAZOL 500MG 8/8H POR 5 A 7 DIAS\nAGUARDA ANTI-TRANSGLUTAMINASE IGA. CONFORME EVOLUÇÃO, SE PERSISTENCIA DE SINTOMAS A DESPEITO DE TRATAMENTO, SOLICITAR REAVALIAÇÃO COM VISTAS A COLONOSCOPIA\n- PCR para Clostridium positivo em 06/03. - Colite pseudomembranosa\n# Herpes genital\n\n\nS: Paciente com 2 episódios de diarreia hoje. Alívio de cólica abdominal desde ontem. Mantém raias de sangue junto as fezes em pequena quantidade. Nega demais queixas.\n\nO:\nBEG, LOC, MUC, afebril,eupneica em aa e Sv estáveis\nAC:RR,2T BNF, sem Sopros\nAP:MVUD sem RA\nABD: globoso, RHA+, indolor\nExtremidades: aquecidas, bem perfundidas sem edema\n\nIMPRESSÃO:\n# Diarreia por Clostridium difficile\n> ATB: Vanco VO 06/03 - atual (progressão de dose em 12/03)\n> Aciclovir: 09/03 - 14/03\n> Metronidazol EV 13/03 - atual\n\nCOND:\nSuspendo aciclorvir e hidratação\nMantenho vanco VO\nDemais conforme intercorrência\n",
   "blocos": [
     {
       "titulo_detectado": "INICIO",
       "linhas": [
         "## MEDICINA INTERNA ##",
         "",
-        "HOSANA DOS SANTOS SEEFELDT, 29 ANOS",
+        "<PHI_0001>, 29 ANOS",
         "",
         "# NEGA ALERGIAS",
         "# INTOLERÂNCIA LACTOSE + GLÚTEN",
         "# NEGA USO DE MEDICAÇÕES",
         "",
-        "HDA: PACIENTE QUEIXA DE DIARRÉIA DE INÍCIO 15/02, EVOLUINDO HOJE COM SANGRAMENTO VIVO COM ALGUNS COÁGULOS. NEGA FEBRE NO PERÍODO. NEGA VÔMITOS. QUEIXA DE DOR ABDOMINAL EM EPIGASTRO COM SENSAÇÃO DE ESTUFAMENTO.",
-        ""
+        "HDA: PACIENTE QUEIXA DE DIARRÉIA DE INÍCIO 15/02, EVOLUINDO HOJE COM SANGRAMENTO VIVO COM ALGUNS COÁGULOS. NEGA FEBRE NO PERÍODO. NEGA VÔMITOS. QUEIXA DE DOR ABDOMINAL EM EPIGASTRO COM SENSAÇÃO DE ESTUFAMENTO."
       ]
     },
     {
@@ -28,19 +27,17 @@
         "- PCR para Clostridium positivo em 06/03. - Colite pseudomembranosa",
         "# Herpes genital",
         "",
-        "S: Paciente com 2 episódios de diarreia hoje. Alívio de cólica abdominal desde ontem. Mantém raias de sangue junto as fezes em pequena quantidade. Nega demais queixas.",
-        ""
+        "S: <PHI_0001> com 2 episódios de diarreia hoje. Alívio de cólica abdominal desde ontem. Mantém raias de sangue junto as fezes em pequena quantidade. Nega demais queixas."
       ]
     },
     {
       "titulo_detectado": "O",
       "linhas": [
-        "BEG, LOC, MUC, afebril,eupneica em aa e Sv estáveis",
+        "<PHI_0001>, <PHI_0002>, <PHI_0003>, afebril,eupneica em aa e Sv estáveis",
         "AC:RR,2T BNF, sem Sopros",
         "AP:MVUD sem RA",
         "ABD: globoso, RHA+, indolor",
-        "Extremidades: aquecidas, bem perfundidas sem edema",
-        ""
+        "Extremidades: aquecidas, bem perfundidas sem edema"
       ]
     },
     {
@@ -49,8 +46,7 @@
         "# Diarreia por Clostridium difficile",
         "> ATB: Vanco VO 06/03 - atual (progressão de dose em 12/03)",
         "> Aciclovir: 09/03 - 14/03",
-        "> Metronidazol EV 13/03 - atual",
-        ""
+        "> Metronidazol EV 13/03 - atual"
       ]
     },
     {
@@ -64,6 +60,10 @@
   ],
   "messages": [],
   "chunks": [],
-  "phi_map": {},
-  "clinical_text": "## MEDICINA INTERNA ##\n\nHOSANA DOS SANTOS SEEFELDT, 29 ANOS\n\n# NEGA ALERGIAS\n# INTOLERÂNCIA LACTOSE + GLÚTEN\n# NEGA USO DE MEDICAÇÕES\n\nHDA: PACIENTE QUEIXA DE DIARRÉIA DE INÍCIO 15/02, EVOLUINDO HOJE COM SANGRAMENTO VIVO COM ALGUNS COÁGULOS. NEGA FEBRE NO PERÍODO. NEGA VÔMITOS. QUEIXA DE DOR ABDOMINAL EM EPIGASTRO COM SENSAÇÃO DE ESTUFAMENTO.\n\n# Hematoquezia + diarreia persistente\n- TC de abdome com apêndice cecal com espessura de cerca de 9 mm com aparente realce parietal pelo meio de contraste. Não há adensamento claro de planos adiposos adjacentes ao apêndice.\n- Parasitológico com cistos de entamoeba (não patogênico?)\n- PCR baixo.\n- Av gastro 05/03: SUGERIMOS PESQUISA DE CLOSTRIDIUM. SUGERIMOS TERAPIA EMPIRICA PARA COLITE INFECCIOSA COM IVERMECTINA DU (200MCG/KG)+ ALBENDAZOL 400MG 5 DIAS + CIPROFLOXACINO 500MG 12/12H E METRONIDAZOL 500MG 8/8H POR 5 A 7 DIAS\nAGUARDA ANTI-TRANSGLUTAMINASE IGA. CONFORME EVOLUÇÃO, SE PERSISTENCIA DE SINTOMAS A DESPEITO DE TRATAMENTO, SOLICITAR REAVALIAÇÃO COM VISTAS A COLONOSCOPIA\n- PCR para Clostridium positivo em 06/03. - Colite pseudomembranosa\n# Herpes genital\n\nS: Paciente com 2 episódios de diarreia hoje. Alívio de cólica abdominal desde ontem. Mantém raias de sangue junto as fezes em pequena quantidade. Nega demais queixas.\n\nBEG, LOC, MUC, afebril,eupneica em aa e Sv estáveis\nAC:RR,2T BNF, sem Sopros\nAP:MVUD sem RA\nABD: globoso, RHA+, indolor\nExtremidades: aquecidas, bem perfundidas sem edema\n\n# Diarreia por Clostridium difficile\n> ATB: Vanco VO 06/03 - atual (progressão de dose em 12/03)\n> Aciclovir: 09/03 - 14/03\n> Metronidazol EV 13/03 - atual\n\nSuspendo aciclorvir e hidratação\nMantenho vanco VO\nDemais conforme intercorrência"
+  "phi_map": {
+    "PHI_0001": "BEG",
+    "PHI_0002": "LOC",
+    "PHI_0003": "MUC"
+  },
+  "clinical_text": "## MEDICINA INTERNA ##\n\n<PHI_0001>, 29 ANOS\n\n# NEGA ALERGIAS\n# INTOLERÂNCIA LACTOSE + GLÚTEN\n# NEGA USO DE MEDICAÇÕES\n\nHDA: PACIENTE QUEIXA DE DIARRÉIA DE INÍCIO 15/02, EVOLUINDO HOJE COM SANGRAMENTO VIVO COM ALGUNS COÁGULOS. NEGA FEBRE NO PERÍODO. NEGA VÔMITOS. QUEIXA DE DOR ABDOMINAL EM EPIGASTRO COM SENSAÇÃO DE ESTUFAMENTO.\n# Hematoquezia + diarreia persistente\n- TC de abdome com apêndice cecal com espessura de cerca de 9 mm com aparente realce parietal pelo meio de contraste. Não há adensamento claro de planos adiposos adjacentes ao apêndice.\n- Parasitológico com cistos de entamoeba (não patogênico?)\n- PCR baixo.\n- Av gastro 05/03: SUGERIMOS PESQUISA DE CLOSTRIDIUM. SUGERIMOS TERAPIA EMPIRICA PARA COLITE INFECCIOSA COM IVERMECTINA DU (200MCG/KG)+ ALBENDAZOL 400MG 5 DIAS + CIPROFLOXACINO 500MG 12/12H E METRONIDAZOL 500MG 8/8H POR 5 A 7 DIAS\nAGUARDA ANTI-TRANSGLUTAMINASE IGA. CONFORME EVOLUÇÃO, SE PERSISTENCIA DE SINTOMAS A DESPEITO DE TRATAMENTO, SOLICITAR REAVALIAÇÃO COM VISTAS A COLONOSCOPIA\n- PCR para Clostridium positivo em 06/03. - Colite pseudomembranosa\n# Herpes genital\n\nS: <PHI_0001> com 2 episódios de diarreia hoje. Alívio de cólica abdominal desde ontem. Mantém raias de sangue junto as fezes em pequena quantidade. Nega demais queixas.\n<PHI_0001>, <PHI_0002>, <PHI_0003>, afebril,eupneica em aa e Sv estáveis\nAC:RR,2T BNF, sem Sopros\nAP:MVUD sem RA\nABD: globoso, RHA+, indolor\nExtremidades: aquecidas, bem perfundidas sem edema\n# Diarreia por Clostridium difficile\n> ATB: Vanco VO 06/03 - atual (progressão de dose em 12/03)\n> Aciclovir: 09/03 - 14/03\n> Metronidazol EV 13/03 - atual\nSuspendo aciclorvir e hidratação\nMantenho vanco VO\nDemais conforme intercorrência"
 }
