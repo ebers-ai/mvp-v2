@@ -26,6 +26,7 @@ _RUN_META_BY_SESSION: Dict[str, Dict[str, str]] = {}
 _LOCK = Lock()
 _DEBUG_SCHEMA_READY = False
 _LAST_DB_ERROR: str | None = None
+_DEBUG_DB_DISABLED_UNTIL = 0.0
 _TRACE_MAX_EVENTS = max(50, int((os.getenv("PIPELINE_TRACE_MAX_EVENTS") or "500").strip()))
 T = TypeVar("T")
 
@@ -40,6 +41,31 @@ def _db_url() -> str:
         return primary
     fallback = (os.getenv("DATABASE_PUBLIC_URL") or "").strip()
     return fallback
+
+
+def _debug_db_enabled() -> bool:
+    return (os.getenv("PIPELINE_DEBUG_DB", "true") or "").strip().lower() in {
+        "1",
+        "true",
+        "yes",
+        "on",
+    }
+
+
+def _debug_db_connect_timeout() -> int:
+    raw = (os.getenv("PIPELINE_DEBUG_DB_CONNECT_TIMEOUT") or "2").strip()
+    try:
+        return max(1, min(10, int(raw)))
+    except ValueError:
+        return 2
+
+
+def _debug_db_cooldown_seconds() -> float:
+    raw = (os.getenv("PIPELINE_DEBUG_DB_COOLDOWN_SECONDS") or "60").strip()
+    try:
+        return max(0.0, min(600.0, float(raw)))
+    except ValueError:
+        return 60.0
 
 
 def _to_json_safe(value: Any) -> Any:
@@ -194,7 +220,16 @@ def _ensure_debug_tables(cur) -> None:
 
 
 def _db_execute(fn: Callable[[Any], Any]) -> Any:
-    global _DEBUG_SCHEMA_READY, _LAST_DB_ERROR
+    global _DEBUG_SCHEMA_READY, _LAST_DB_ERROR, _DEBUG_DB_DISABLED_UNTIL
+    if not _debug_db_enabled():
+        _LAST_DB_ERROR = "PIPELINE_DEBUG_DB desabilitado"
+        return None
+
+    now = time.monotonic()
+    if now < _DEBUG_DB_DISABLED_UNTIL:
+        _LAST_DB_ERROR = "debug DB temporariamente indisponível"
+        return None
+
     db_url = _db_url()
     if not db_url:
         _LAST_DB_ERROR = "DATABASE_URL_PIPELINE/DATABASE_PUBLIC_URL não configurada"
@@ -203,7 +238,7 @@ def _db_execute(fn: Callable[[Any], Any]) -> Any:
     try:
         import psycopg2
 
-        conn = psycopg2.connect(db_url)
+        conn = psycopg2.connect(db_url, connect_timeout=_debug_db_connect_timeout())
         try:
             with conn:
                 with conn.cursor() as cur:
@@ -217,6 +252,9 @@ def _db_execute(fn: Callable[[Any], Any]) -> Any:
             conn.close()
     except Exception as exc:
         _LAST_DB_ERROR = str(exc)
+        cooldown = _debug_db_cooldown_seconds()
+        if cooldown > 0:
+            _DEBUG_DB_DISABLED_UNTIL = time.monotonic() + cooldown
         print(f"[pipeline-debug-db] {_LAST_DB_ERROR}")
         return None
 

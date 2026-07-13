@@ -28,6 +28,14 @@ def _is_db_live() -> bool:
     }
 
 
+def _postgres_connect_timeout() -> int:
+    raw = (os.getenv("PIPELINE_DB_CONNECT_TIMEOUT") or "5").strip()
+    try:
+        return max(1, min(30, int(raw)))
+    except ValueError:
+        return 5
+
+
 def _persist_postgres(state: Dict[str, Any]) -> Dict[str, Any]:
     try:
         import psycopg2
@@ -59,7 +67,7 @@ def _persist_postgres(state: Dict[str, Any]) -> Dict[str, Any]:
     fhir_bundle = _to_json_safe(state.get("fhir_bundle", {}))
 
     try:
-        conn = psycopg2.connect(database_url)
+        conn = psycopg2.connect(database_url, connect_timeout=_postgres_connect_timeout())
         try:
             with conn:
                 with conn.cursor() as cur:
@@ -353,7 +361,7 @@ def _load_latest_postgres(session_id: Optional[str]) -> Dict[str, Any]:
         }
 
     try:
-        conn = psycopg2.connect(database_url)
+        conn = psycopg2.connect(database_url, connect_timeout=_postgres_connect_timeout())
         try:
             with conn:
                 with conn.cursor() as cur:

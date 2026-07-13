@@ -209,10 +209,8 @@ def preprocess(state: ClinicalState) -> ClinicalState:
 def anonymize(state: ClinicalState) -> ClinicalState:
     mark_stage(state.get("session_id"), "anonymize", "Anonimizando PHI")
     blocos = state.get("blocos", [])
-    
     if not blocos:
         return state
-
     anonymized_blocks = []
     global_phi_map = {}
 
@@ -233,11 +231,8 @@ def anonymize(state: ClinicalState) -> ClinicalState:
 
         redacted_text = result.get("redacted_text", texto_bloco)
         phi_map = result.get("phi_map", {})
-
         global_phi_map.update(phi_map)
-
         novas_linhas = redacted_text.split("\n")
-
         anonymized_blocks.append({
             "titulo_detectado": titulo,
             "linhas": novas_linhas
@@ -248,9 +243,7 @@ def anonymize(state: ClinicalState) -> ClinicalState:
     state["clinical_text"] = "\n".join(
         "\n".join(bloco["linhas"]) for bloco in anonymized_blocks
     )
-
     save_partial_state_to_file(state, "anonymize")
-
     return state
 # ok
 @traceable(name="Segment")
@@ -492,6 +485,7 @@ def concepts(state: Dict[str, Any]) -> Dict[str, Any]:
     save_partial_state_to_file(state, "concepts")
     
     return state
+
 @traceable(name="AssertionDetection")
 def assertion_detection(state: ClinicalState) -> ClinicalState:
     mark_stage(state.get("session_id"), "assertion_detection", "Aplicando contexto clínico e assertion")
