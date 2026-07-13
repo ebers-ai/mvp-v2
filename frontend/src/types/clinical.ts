@@ -104,6 +104,7 @@ export interface AssertionDetectionData {
 export interface ClinicalChunk {
   id: number;
   chunk_id?: string;
+  paragrafo?: string;
   raw: string;
   anon: string;
   normalized: string;
@@ -117,6 +118,7 @@ export interface ClinicalChunk {
   context_metrics: ContextMetrics;
   assertion_detection: AssertionDetectionData;
   primary_snomed: Record<string, unknown>;
+  snomed_audit?: JsonRecord[];
   fhir_structured: FhirResource;
   status: string;
   error: string | null;
@@ -130,6 +132,7 @@ export interface ClinicalBlock {
 export interface ClinicalData {
   clinical_text_raw: string;
   clinical_text: string;
+  phi_map?: JsonRecord;
   blocos: ClinicalBlock[];
   chunks: ClinicalChunk[];
   processing_metadata: {
@@ -139,21 +142,28 @@ export interface ClinicalData {
       [key: string]: unknown;
     };
     context_metrics?: AssertionMetricSet;
+    persistence?: {
+      ok?: boolean;
+      reason?: string;
+      error?: string;
+      [key: string]: unknown;
+    };
     [key: string]: unknown;
   };
 }
 
-export const PIPELINE_STAGES = [
-  "Bruto",
-  "Anonimizar",
-  "Blocos",
-  "Segmentar",
-  "Categorizar",
-  "Normalizar",
-  "Conceitos",
-  "Assertion",
-  "SNOMED",
-  "FHIR",
+export const PIPELINE_NODES = [
+  { id: "preprocess", label: "Preprocess" },
+  { id: "anonymize", label: "Anonymize" },
+  { id: "segment", label: "Segment" },
+  { id: "categorize", label: "Categorize" },
+  { id: "normalize", label: "Normalize" },
+  { id: "concepts", label: "Concepts" },
+  { id: "assertion_detection", label: "Assertion" },
+  { id: "snomed", label: "SNOMED" },
+  { id: "fhir", label: "FHIR" },
 ] as const;
 
-export type PipelineStage = (typeof PIPELINE_STAGES)[number];
+export type PipelineStage = (typeof PIPELINE_NODES)[number]["id"];
+
+export const PIPELINE_STAGES = PIPELINE_NODES.map((node) => node.id) as PipelineStage[];

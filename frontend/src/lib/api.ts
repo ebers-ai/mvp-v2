@@ -9,6 +9,7 @@ import {
 } from "@/types/clinical";
 
 const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "http://localhost:8000";
+const CHAT_REQUEST_TIMEOUT_MS = 15_000;
 
 export type ThreadListItem = {
   id: string;
@@ -54,6 +55,23 @@ const toText = (value: unknown): string => {
   return String(value);
 };
 
+const fetchWithTimeout = async (
+  url: string,
+  init: RequestInit,
+  timeoutMs = CHAT_REQUEST_TIMEOUT_MS,
+): Promise<Response> => {
+  const controller = new AbortController();
+  const timeoutId = window.setTimeout(() => controller.abort(), timeoutMs);
+  try {
+    return await fetch(url, {
+      ...init,
+      signal: controller.signal,
+    });
+  } finally {
+    window.clearTimeout(timeoutId);
+  }
+};
+
 const toRecord = (value: unknown): JsonRecord => {
   if (value && typeof value === "object" && !Array.isArray(value)) {
     return value as JsonRecord;
@@ -82,6 +100,7 @@ const normalizeChunk = (chunk: Record<string, unknown>, index: number): Clinical
   return {
     id: Number(chunk.id ?? index),
     chunk_id: toText(chunk.chunk_id || chunk.id || index),
+    paragrafo: toText(chunk.paragrafo),
     raw: toText(chunk.raw),
     anon: toText(chunk.anon),
     normalized: toText(chunk.normalized),
@@ -99,6 +118,7 @@ const normalizeChunk = (chunk: Record<string, unknown>, index: number): Clinical
       metrics: contextMetrics,
     },
     primary_snomed: toRecord(chunk.primary_snomed),
+    snomed_audit: toRecordArray(chunk.snomed_audit),
     fhir_structured: toRecord(chunk.fhir_structured),
     status: toText(chunk.status || "unknown"),
     error: chunk.error == null ? null : toText(chunk.error),
@@ -131,6 +151,7 @@ const mapPipelineStateToClinicalData = (state: Record<string, unknown>): Clinica
   return {
     clinical_text_raw: toText(state.clinical_text_raw),
     clinical_text: toText(state.clinical_text),
+    phi_map: toRecord(state.phi_map),
     blocos,
     chunks,
     processing_metadata: toRecord(state.processing_metadata) as ClinicalData["processing_metadata"],
@@ -141,7 +162,7 @@ export async function processPipelineInput(input: string, sessionId: string): Pr
   const maxAttempts = 3;
 
   for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
-    const response = await fetch(`${API_BASE_URL}/chat`, {
+    const response = await fetchWithTimeout(`${API_BASE_URL}/chat`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ input, session_id: sessionId }),
@@ -173,7 +194,7 @@ export async function processPipelineInputWithUser(
 ): Promise<void> {
   const maxAttempts = 3;
   for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
-    const response = await fetch(`${API_BASE_URL}/chat`, {
+    const response = await fetchWithTimeout(`${API_BASE_URL}/chat`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ input, session_id: sessionId, user_id: userId || undefined }),

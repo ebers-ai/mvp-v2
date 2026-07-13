@@ -111,6 +111,14 @@ def _database_url_pipeline() -> str:
     return value
 
 
+def _postgres_connect_timeout() -> int:
+    raw = (os.getenv("PIPELINE_DB_CONNECT_TIMEOUT") or "5").strip()
+    try:
+        return max(1, min(30, int(raw)))
+    except ValueError:
+        return 5
+
+
 def _sqlite_db_path() -> Path:
     return Path(os.getenv("SQLITE_DB_PATH", "sql3.lite")).resolve()
 
@@ -306,7 +314,7 @@ async def auth_login(payload: LoginRequest):
 
     database_url = _database_url_pipeline()
     try:
-        conn = psycopg2.connect(database_url)
+        conn = psycopg2.connect(database_url, connect_timeout=_postgres_connect_timeout())
         try:
             with conn:
                 with conn.cursor() as cur:
@@ -524,7 +532,7 @@ async def db_usage():
 
     database_url = _database_url_pipeline()
     try:
-        conn = psycopg2.connect(database_url)
+        conn = psycopg2.connect(database_url, connect_timeout=_postgres_connect_timeout())
         try:
             with conn:
                 with conn.cursor() as cur:
