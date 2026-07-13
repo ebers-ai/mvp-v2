@@ -1,0 +1,3 @@
+[submodule "fhir-ig"]
+	path = fhir-ig
+	url = git@github.com:ebers-ai/fhir-ig.git
