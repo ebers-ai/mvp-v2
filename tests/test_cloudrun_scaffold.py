@@ -18,8 +18,18 @@ SERVICE_MODULES = [
     "pipe.grounding_validator.server.webapp",
     "pipe.ig_profile_validator.server.webapp",
     "pipe.fhir_upsert_service.server.webapp",
-    "pipe.human_review_portal.server.webapp",
-    "pipe.ops.dlq_manager.server.webapp",
+]
+
+SERVICE_PACKAGES = [
+    "ingestion_api",
+    "document_preparation",
+    "ai_extraction",
+    "terminology_mapper",
+    "fhir_transaction_factory",
+    "entity_reconciliation",
+    "grounding_validator",
+    "ig_profile_validator",
+    "fhir_upsert_service",
 ]
 
 
@@ -40,6 +50,14 @@ class CloudRunScaffoldTests(unittest.TestCase):
                 schema = json.loads(contract_file.read_text(encoding="utf-8"))
                 self.assertEqual(schema["$schema"], "https://json-schema.org/draft/2020-12/schema")
                 self.assertFalse(schema.get("additionalProperties", True))
+
+    def test_all_dockerfiles_exist_and_start_expected_webapp(self):
+        for package in SERVICE_PACKAGES:
+            with self.subTest(package=package):
+                dockerfile = Path("pipe") / package / "Dockerfile"
+                self.assertTrue(dockerfile.exists())
+                text = dockerfile.read_text(encoding="utf-8")
+                self.assertIn(f"uvicorn pipe.{package}.server.webapp:app", text)
 
     def test_schema_rejects_extra_fields_when_jsonschema_is_installed(self):
         try:

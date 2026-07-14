@@ -1,0 +1,2492 @@
+{
+  "concept_candidates": [
+    {
+      "alternatives": [],
+      "anon": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "Paciente",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "original_text": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "paragrafo": "MEDICINA INTERNA",
+      "raw_line": "1. Paciente | Júlia Martins",
+      "source_span": {
+        "end": 13,
+        "start": 0,
+        "text": "Júlia Martins"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "Idade",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "original_text": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "paragrafo": "MEDICINA INTERNA",
+      "raw_line": "2. Idade | 63 anos",
+      "source_span": {
+        "end": 22,
+        "start": 15,
+        "text": "63 anos"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "Data de emergência",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "original_text": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "paragrafo": "MEDICINA INTERNA",
+      "raw_line": "3. Data de emergência | 12/03",
+      "source_span": {
+        "end": 47,
+        "start": 42,
+        "text": "12/03"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "Data de internação",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "original_text": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "paragrafo": "MEDICINA INTERNA",
+      "raw_line": "4. Data de internação | 14/03",
+      "source_span": {
+        "end": 62,
+        "start": 57,
+        "text": "14/03"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "Nome do médico",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "original_text": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "paragrafo": "MEDICINA INTERNA",
+      "raw_line": "5. Nome do médico | André Luiz",
+      "source_span": {
+        "end": 33,
+        "start": 23,
+        "text": "André Luiz"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "Diagnóstico",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "original_text": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "paragrafo": "MEDICINA INTERNA",
+      "raw_line": "6. Diagnóstico | DI EMER",
+      "source_span": {
+        "end": 41,
+        "start": 34,
+        "text": "DI EMER"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "Diagnóstico",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "original_text": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "paragrafo": "MEDICINA INTERNA",
+      "raw_line": "7. Diagnóstico | DI MEI",
+      "source_span": {
+        "end": 56,
+        "start": 50,
+        "text": "DI MEI"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "Tipo de atendimento",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "original_text": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "paragrafo": "MEDICINA INTERNA",
+      "raw_line": "8. Tipo de atendimento | DI",
+      "source_span": {
+        "end": 36,
+        "start": 34,
+        "text": "DI"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "Hipertensão Arterial Sistêmica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "original_text": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "1. Hipertensão Arterial Sistêmica | HAS  ",
+      "source_span": {
+        "end": 5,
+        "start": 2,
+        "text": "HAS"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "Diabetes Mellitus tipo 2",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "original_text": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "2. Diabetes Mellitus tipo 2 | DM2  ",
+      "source_span": {
+        "end": 11,
+        "start": 8,
+        "text": "DM2"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "Hemoglobina glicada",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "original_text": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "3. Hemoglobina glicada | HbA1c  ",
+      "source_span": {
+        "end": 74,
+        "start": 69,
+        "text": "HbA1c"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "Hiperplasia prostática benigna",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "original_text": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "4. Hiperplasia prostática benigna | Hiperplasia prostática benigna  ",
+      "source_span": {
+        "end": 120,
+        "start": 90,
+        "text": "Hiperplasia prostática benigna"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "Losartana",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "original_text": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "5. Losartana | Losartana 50 mg 12/12h  ",
+      "source_span": {
+        "end": 207,
+        "start": 185,
+        "text": "Losartana 50 mg 12/12h"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "Metformina",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "original_text": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "6. Metformina | Metformina 850 mg 12/12h  ",
+      "source_span": {
+        "end": 234,
+        "start": 210,
+        "text": "Metformina 850 mg 12/12h"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "Tansulosina",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "original_text": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "7. Tansulosina | Tansulosina 0,4 mg/noite  ",
+      "source_span": {
+        "end": 261,
+        "start": 237,
+        "text": "Tansulosina 0,4 mg/noite"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "Infarto Agudo do Miocárdio",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "original_text": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "8. Infarto Agudo do Miocárdio | IAM AOS 59 ANOS",
+      "source_span": {
+        "end": 362,
+        "start": 347,
+        "text": "IAM AOS 59 ANOS"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "Diabetes Mellitus tipo 2",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "original_text": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "1. Diabetes Mellitus tipo 2 | DM2  ",
+      "source_span": {
+        "end": 16,
+        "start": 13,
+        "text": "DM2"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "Doença Renal Crônica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "original_text": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "2. Doença Renal Crônica | DRC  ",
+      "source_span": {
+        "end": 22,
+        "start": 19,
+        "text": "DRC"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "Internação",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "original_text": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "3. Internação | Internação em 11/2024  ",
+      "source_span": {
+        "end": 46,
+        "start": 25,
+        "text": "Internação em 11/2024"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "Infecção do Trato Urinário",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "original_text": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "4. Infecção do Trato Urinário | ITU complicada  ",
+      "source_span": {
+        "end": 65,
+        "start": 51,
+        "text": "ITU complicada"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "Tratamento com Antibióticos",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "original_text": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "5. Tratamento com Antibióticos | ATB EV  ",
+      "source_span": {
+        "end": 85,
+        "start": 79,
+        "text": "ATB EV"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "Necessidade de UTI",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "original_text": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "6. Necessidade de UTI | sem necessidade de UTI  ",
+      "source_span": {
+        "end": 109,
+        "start": 87,
+        "text": "sem necessidade de UTI"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "Complicação",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "original_text": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "7. Complicação | complicada  ",
+      "source_span": {
+        "end": 65,
+        "start": 55,
+        "text": "complicada"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "Data de internação",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "original_text": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "8. Data de internação | 11/2024",
+      "source_span": {
+        "end": 46,
+        "start": 39,
+        "text": "11/2024"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "disúria",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "original_text": "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "paragrafo": "HDA",
+      "raw_line": "1. disúria | disúria  ",
+      "source_span": {
+        "end": 117,
+        "start": 110,
+        "text": "disúria"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "polaciúria",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "original_text": "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "paragrafo": "HDA",
+      "raw_line": "2. polaciúria | polaciúria  ",
+      "source_span": {
+        "end": 129,
+        "start": 119,
+        "text": "polaciúria"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "urgência miccional",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "original_text": "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "paragrafo": "HDA",
+      "raw_line": "3. urgência miccional | urgência miccional  ",
+      "source_span": {
+        "end": 150,
+        "start": 132,
+        "text": "urgência miccional"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "dor em flanco direito",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "original_text": "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "paragrafo": "HDA",
+      "raw_line": "4. dor em flanco direito | dor em flanco direito  ",
+      "source_span": {
+        "end": 197,
+        "start": 176,
+        "text": "dor em flanco direito"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "febre não aferida",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "original_text": "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "paragrafo": "HDA",
+      "raw_line": "5. febre não aferida | febre não aferida  ",
+      "source_span": {
+        "end": 216,
+        "start": 199,
+        "text": "febre não aferida"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "calafrios",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "original_text": "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "paragrafo": "HDA",
+      "raw_line": "6. calafrios | calafrios  ",
+      "source_span": {
+        "end": 227,
+        "start": 218,
+        "text": "calafrios"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "náuseas",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "original_text": "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "paragrafo": "HDA",
+      "raw_line": "7. náuseas | náuseas  ",
+      "source_span": {
+        "end": 236,
+        "start": 229,
+        "text": "náuseas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "redução da ingesta hídrica",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "original_text": "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "paragrafo": "HDA",
+      "raw_line": "8. redução da ingesta hídrica | redução da ingesta hídrica",
+      "source_span": {
+        "end": 265,
+        "start": 239,
+        "text": "redução da ingesta hídrica"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Familiar relata prostração e episódio de confusão no domicílio .",
+      "chunk_id": 4,
+      "clinical_category": "Clinical",
+      "concept": "Prostração",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Familiar relata prostração e episódio de confusão no domicílio .",
+      "original_text": ". Familiar relata prostração e episódio de confusão no domicílio .",
+      "paragrafo": "HDA",
+      "raw_line": "1. Prostração | prostração  ",
+      "source_span": {
+        "end": 28,
+        "start": 18,
+        "text": "prostração"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Familiar relata prostração e episódio de confusão no domicílio .",
+      "chunk_id": 4,
+      "clinical_category": "Clinical",
+      "concept": "Episódio de confusão",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Familiar relata prostração e episódio de confusão no domicílio .",
+      "original_text": ". Familiar relata prostração e episódio de confusão no domicílio .",
+      "paragrafo": "HDA",
+      "raw_line": "2. Episódio de confusão | episódio de confusão  ",
+      "source_span": {
+        "end": 51,
+        "start": 31,
+        "text": "episódio de confusão"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Familiar relata prostração e episódio de confusão no domicílio .",
+      "chunk_id": 4,
+      "clinical_category": "Clinical",
+      "concept": "Domicílio",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Familiar relata prostração e episódio de confusão no domicílio .",
+      "original_text": ". Familiar relata prostração e episódio de confusão no domicílio .",
+      "paragrafo": "HDA",
+      "raw_line": "3. Domicílio | domicílio",
+      "source_span": {
+        "end": 64,
+        "start": 55,
+        "text": "domicílio"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Na admissão apresentava hipotensão responsiva à expansão volêmica e alteração de função renal.",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "hipotensão",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Na admissão apresentava hipotensão responsiva à expansão volêmica e alteração de função renal.",
+      "original_text": "Na admissão apresentava hipotensão responsiva à expansão volêmica e alteração de função renal.",
+      "paragrafo": "HDA",
+      "raw_line": "1. hipotensão | hipotensão  ",
+      "source_span": {
+        "end": 34,
+        "start": 24,
+        "text": "hipotensão"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Na admissão apresentava hipotensão responsiva à expansão volêmica e alteração de função renal.",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "expansão volêmica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Na admissão apresentava hipotensão responsiva à expansão volêmica e alteração de função renal.",
+      "original_text": "Na admissão apresentava hipotensão responsiva à expansão volêmica e alteração de função renal.",
+      "paragrafo": "HDA",
+      "raw_line": "2. expansão volêmica | expansão volêmica  ",
+      "source_span": {
+        "end": 65,
+        "start": 48,
+        "text": "expansão volêmica"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Na admissão apresentava hipotensão responsiva à expansão volêmica e alteração de função renal.",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "alteração de função renal",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Na admissão apresentava hipotensão responsiva à expansão volêmica e alteração de função renal.",
+      "original_text": "Na admissão apresentava hipotensão responsiva à expansão volêmica e alteração de função renal.",
+      "paragrafo": "HDA",
+      "raw_line": "3. alteração de função renal | alteração de função renal",
+      "source_span": {
+        "end": 93,
+        "start": 68,
+        "text": "alteração de função renal"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "Pielonefrite complicada",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "original_text": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "paragrafo": "ATUAL",
+      "raw_line": "1. Pielonefrite complicada | Pielonefrite complicada  ",
+      "source_span": {
+        "end": 25,
+        "start": 2,
+        "text": "Pielonefrite complicada"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "Urocultura",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "original_text": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "paragrafo": "ATUAL",
+      "raw_line": "2. Urocultura | Urocultura com crescimento de Júlia Martins  ",
+      "source_span": {
+        "end": 71,
+        "start": 28,
+        "text": "Urocultura com crescimento de Júlia Martins"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "Ceftriaxona",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "original_text": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "paragrafo": "ATUAL",
+      "raw_line": "3. Ceftriaxona | sensível a ceftriaxona  ",
+      "source_span": {
+        "end": 95,
+        "start": 73,
+        "text": "sensível a ceftriaxona"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "Hemoculturas negativas",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "original_text": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "paragrafo": "ATUAL",
+      "raw_line": "4. Hemoculturas negativas | Hemoculturas negativas até o momento  ",
+      "source_span": {
+        "end": 134,
+        "start": 98,
+        "text": "Hemoculturas negativas até o momento"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "Abscesso renal",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "original_text": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "paragrafo": "ATUAL",
+      "raw_line": "5. Abscesso renal | Sem sinais de abscesso renal à TC  ",
+      "source_span": {
+        "end": 170,
+        "start": 137,
+        "text": "Sem sinais de abscesso renal à TC"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "LRA KDIGO 1",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "original_text": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "paragrafo": "ATUAL",
+      "raw_line": "6. LRA KDIGO 1 | LRA KDIGO 1, provável pré-renal/infecciosa  ",
+      "source_span": {
+        "end": 215,
+        "start": 173,
+        "text": "LRA KDIGO 1, provável pré-renal/infecciosa"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "Cr admissional",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "original_text": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "paragrafo": "ATUAL",
+      "raw_line": "7. Cr admissional | Cr admissional 1,8  ",
+      "source_span": {
+        "end": 236,
+        "start": 218,
+        "text": "Cr admissional 1,8"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "DM2 descompensado",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "original_text": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "paragrafo": "ATUAL",
+      "raw_line": "8. DM2 descompensado | DM2 descompensado",
+      "source_span": {
+        "end": 339,
+        "start": 322,
+        "text": "DM2 descompensado"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "dor em flanco",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "original_text": "S: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "1. dor em flanco | dor em flanco  ",
+      "source_span": {
+        "end": 126,
+        "start": 113,
+        "text": "dor em flanco"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "disúria",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "original_text": "S: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "2. disúria | disúria  ",
+      "source_span": {
+        "end": 139,
+        "start": 132,
+        "text": "disúria"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "paciente",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "original_text": "S: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "3. paciente | paciente  ",
+      "source_span": {
+        "end": 28,
+        "start": 20,
+        "text": "paciente"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "leito de enfermaria",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "original_text": "S: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "4. leito de enfermaria | leito de enfermaria  ",
+      "source_span": {
+        "end": 51,
+        "start": 32,
+        "text": "leito de enfermaria"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "melhora importante",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "original_text": "S: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "5. melhora importante | melhora importante  ",
+      "source_span": {
+        "end": 109,
+        "start": 91,
+        "text": "melhora importante"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "acompanhante",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "original_text": "S: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "6. acompanhante | acompanhado da Júlia Martins  ",
+      "source_span": {
+        "end": 81,
+        "start": 53,
+        "text": "acompanhado da Júlia Martins"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "encontro",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "original_text": "S: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "7. encontro | Encontro  ",
+      "source_span": {
+        "end": 19,
+        "start": 11,
+        "text": "Encontro"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "subjetivo",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "original_text": "S: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "8. subjetivo | Subjetivo",
+      "source_span": {
+        "end": 9,
+        "start": 0,
+        "text": "Subjetivo"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Febre",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "original_text": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "1. Febre | febre  ",
+      "source_span": {
+        "end": 29,
+        "start": 24,
+        "text": "febre"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Calafrios",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "original_text": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "2. Calafrios | calafrios  ",
+      "source_span": {
+        "end": 42,
+        "start": 33,
+        "text": "calafrios"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Náuseas",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "original_text": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "3. Náuseas | náuseas  ",
+      "source_span": {
+        "end": 57,
+        "start": 50,
+        "text": "náuseas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Vômitos",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "original_text": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "4. Vômitos | vômitos  ",
+      "source_span": {
+        "end": 66,
+        "start": 59,
+        "text": "vômitos"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Queixas",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "original_text": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "5. Queixas | queixas  ",
+      "source_span": {
+        "end": 84,
+        "start": 77,
+        "text": "queixas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Diurese preservada",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "original_text": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "6. Diurese preservada | Diurese preservada  ",
+      "source_span": {
+        "end": 105,
+        "start": 87,
+        "text": "Diurese preservada"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Urina concentrada",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "original_text": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "7. Urina concentrada | urina ainda de aspecto concentrado  ",
+      "source_span": {
+        "end": 141,
+        "start": 107,
+        "text": "urina ainda de aspecto concentrado"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Aspecto concentrado",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "original_text": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "8. Aspecto concentrado | aspecto concentrado",
+      "source_span": {
+        "end": 141,
+        "start": 122,
+        "text": "aspecto concentrado"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "evacuação",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "original_text": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "1. evacuação | Evacuou ontem",
+      "source_span": {
+        "end": 13,
+        "start": 0,
+        "text": "Evacuou ontem"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "fezes formadas",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "original_text": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "2. fezes formadas | fezes formadas",
+      "source_span": {
+        "end": 29,
+        "start": 15,
+        "text": "fezes formadas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "dieta",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "original_text": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "3. dieta | dieta VO moderada",
+      "source_span": {
+        "end": 59,
+        "start": 42,
+        "text": "dieta VO moderada"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "deambulação",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "original_text": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "4. deambulação | Deambulando com auxílio",
+      "source_span": {
+        "end": 85,
+        "start": 62,
+        "text": "Deambulando com auxílio"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "VO (via oral)",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "original_text": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "5. VO (via oral) | VO",
+      "source_span": {
+        "end": 50,
+        "start": 48,
+        "text": "VO"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "auxílio",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "original_text": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "6. auxílio | com auxílio",
+      "source_span": {
+        "end": 85,
+        "start": 74,
+        "text": "com auxílio"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "moderada",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "original_text": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "7. moderada | moderada",
+      "source_span": {
+        "end": 59,
+        "start": 51,
+        "text": "moderada"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "ontem",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "original_text": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "8. ontem | ontem",
+      "source_span": {
+        "end": 13,
+        "start": 8,
+        "text": "ontem"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 AR: MV+, bilateralmente, SEM RA ACV: RR 2T SS ABD: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Pressão Arterial Sistólica",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Murmúrio Vesicular presente",
+        "Aparelho Respiratório",
+        "Ruídos Adventícios",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 Aparelho Respiratório: Murmúrio Vesicular presente, bilateralmente, SEM Ruídos Adventícios Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "original_text": "O REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 AR: MV+, bilateralmente, SEM RA ACV: RR 2T SS ABD: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "paragrafo": "OBJETIVO",
+      "raw_line": "1. Pressão Arterial Sistólica | PAS 110-135  ",
+      "source_span": {
+        "end": 40,
+        "start": 29,
+        "text": "PAS 110-135"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 AR: MV+, bilateralmente, SEM RA ACV: RR 2T SS ABD: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Pressão Arterial Diastólica",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Murmúrio Vesicular presente",
+        "Aparelho Respiratório",
+        "Ruídos Adventícios",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 Aparelho Respiratório: Murmúrio Vesicular presente, bilateralmente, SEM Ruídos Adventícios Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "original_text": "O REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 AR: MV+, bilateralmente, SEM RA ACV: RR 2T SS ABD: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "paragrafo": "OBJETIVO",
+      "raw_line": "2. Pressão Arterial Diastólica | PAD 65-80  ",
+      "source_span": {
+        "end": 52,
+        "start": 43,
+        "text": "PAD 65-80"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 AR: MV+, bilateralmente, SEM RA ACV: RR 2T SS ABD: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Frequência Cardíaca",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Murmúrio Vesicular presente",
+        "Aparelho Respiratório",
+        "Ruídos Adventícios",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 Aparelho Respiratório: Murmúrio Vesicular presente, bilateralmente, SEM Ruídos Adventícios Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "original_text": "O REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 AR: MV+, bilateralmente, SEM RA ACV: RR 2T SS ABD: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "paragrafo": "OBJETIVO",
+      "raw_line": "3. Frequência Cardíaca | FC 72-94  ",
+      "source_span": {
+        "end": 63,
+        "start": 55,
+        "text": "FC 72-94"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 AR: MV+, bilateralmente, SEM RA ACV: RR 2T SS ABD: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Frequência Respiratória",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Murmúrio Vesicular presente",
+        "Aparelho Respiratório",
+        "Ruídos Adventícios",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 Aparelho Respiratório: Murmúrio Vesicular presente, bilateralmente, SEM Ruídos Adventícios Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "original_text": "O REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 AR: MV+, bilateralmente, SEM RA ACV: RR 2T SS ABD: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "paragrafo": "OBJETIVO",
+      "raw_line": "4. Frequência Respiratória | FR 16-20  ",
+      "source_span": {
+        "end": 74,
+        "start": 66,
+        "text": "FR 16-20"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 AR: MV+, bilateralmente, SEM RA ACV: RR 2T SS ABD: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Temperatura Axilar",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Murmúrio Vesicular presente",
+        "Aparelho Respiratório",
+        "Ruídos Adventícios",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 Aparelho Respiratório: Murmúrio Vesicular presente, bilateralmente, SEM Ruídos Adventícios Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "original_text": "O REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 AR: MV+, bilateralmente, SEM RA ACV: RR 2T SS ABD: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "paragrafo": "OBJETIVO",
+      "raw_line": "5. Temperatura Axilar | TAx máx 37,2  ",
+      "source_span": {
+        "end": 89,
+        "start": 77,
+        "text": "TAx máx 37,2"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 AR: MV+, bilateralmente, SEM RA ACV: RR 2T SS ABD: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Saturação de Oxigênio",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Murmúrio Vesicular presente",
+        "Aparelho Respiratório",
+        "Ruídos Adventícios",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 Aparelho Respiratório: Murmúrio Vesicular presente, bilateralmente, SEM Ruídos Adventícios Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "original_text": "O REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 AR: MV+, bilateralmente, SEM RA ACV: RR 2T SS ABD: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "paragrafo": "OBJETIVO",
+      "raw_line": "6. Saturação de Oxigênio | Sat O2 96-98%  ",
+      "source_span": {
+        "end": 105,
+        "start": 92,
+        "text": "Sat O2 96-98%"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 AR: MV+, bilateralmente, SEM RA ACV: RR 2T SS ABD: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Abdome Flácido",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Murmúrio Vesicular presente",
+        "Aparelho Respiratório",
+        "Ruídos Adventícios",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 Aparelho Respiratório: Murmúrio Vesicular presente, bilateralmente, SEM Ruídos Adventícios Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "original_text": "O REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 AR: MV+, bilateralmente, SEM RA ACV: RR 2T SS ABD: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "paragrafo": "OBJETIVO",
+      "raw_line": "7. Abdome Flácido | Abdome: flácido, normodistendido  ",
+      "source_span": {
+        "end": 286,
+        "start": 254,
+        "text": "Abdome: flácido, normodistendido"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 AR: MV+, bilateralmente, SEM RA ACV: RR 2T SS ABD: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Escala de Coma de Glasgow",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Murmúrio Vesicular presente",
+        "Aparelho Respiratório",
+        "Ruídos Adventícios",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 Aparelho Respiratório: Murmúrio Vesicular presente, bilateralmente, SEM Ruídos Adventícios Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "original_text": "O REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 AR: MV+, bilateralmente, SEM RA ACV: RR 2T SS ABD: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "paragrafo": "OBJETIVO",
+      "raw_line": "8. Escala de Coma de Glasgow | Glasgow 15",
+      "source_span": {
+        "end": 529,
+        "start": 519,
+        "text": "Glasgow 15"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Hemoglobina",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "original_text": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "paragrafo": "Exames",
+      "raw_line": "1. Hemoglobina | Hb 13,2",
+      "source_span": {
+        "end": 27,
+        "start": 20,
+        "text": "Hb 13,2"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Hematócrito",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "original_text": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "paragrafo": "Exames",
+      "raw_line": "2. Hematócrito | Ht 39,1",
+      "source_span": {
+        "end": 37,
+        "start": 30,
+        "text": "Ht 39,1"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Leucócitos",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "original_text": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "paragrafo": "Exames",
+      "raw_line": "3. Leucócitos | Leuco 17.800",
+      "source_span": {
+        "end": 52,
+        "start": 40,
+        "text": "Leuco 17.800"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Plaquetas",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "original_text": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "paragrafo": "Exames",
+      "raw_line": "4. Plaquetas | Plaq 218.000",
+      "source_span": {
+        "end": 77,
+        "start": 65,
+        "text": "Plaq 218.000"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Proteína C-reativa",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "original_text": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "paragrafo": "Exames",
+      "raw_line": "5. Proteína C-reativa | PCR 186",
+      "source_span": {
+        "end": 87,
+        "start": 80,
+        "text": "PCR 186"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Ureia",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "original_text": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "paragrafo": "Exames",
+      "raw_line": "6. Ureia | Ur 68",
+      "source_span": {
+        "end": 95,
+        "start": 90,
+        "text": "Ur 68"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Creatinina",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "original_text": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "paragrafo": "Exames",
+      "raw_line": "7. Creatinina | Cr 1,8",
+      "source_span": {
+        "end": 104,
+        "start": 98,
+        "text": "Cr 1,8"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Bacteriúria",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "original_text": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "paragrafo": "Exames",
+      "raw_line": "8. Bacteriúria | bacteriúria +++",
+      "source_span": {
+        "end": 351,
+        "start": 336,
+        "text": "bacteriúria +++"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Resistente a ampicilina e sulfametoxazol-trimetoprima .",
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "concept": "Resistente",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Resistente a ampicilina e sulfametoxazol-trimetoprima .",
+      "original_text": ". Resistente a ampicilina e sulfametoxazol-trimetoprima .",
+      "paragrafo": "Exames",
+      "raw_line": "1. Resistente | Resistente a ampicilina e sulfametoxazol-trimetoprima",
+      "source_span": {
+        "end": 55,
+        "start": 2,
+        "text": "Resistente a ampicilina e sulfametoxazol-trimetoprima"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Resistente a ampicilina e sulfametoxazol-trimetoprima .",
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "concept": "Ampicilina",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Resistente a ampicilina e sulfametoxazol-trimetoprima .",
+      "original_text": ". Resistente a ampicilina e sulfametoxazol-trimetoprima .",
+      "paragrafo": "Exames",
+      "raw_line": "2. Ampicilina | ampicilina",
+      "source_span": {
+        "end": 25,
+        "start": 15,
+        "text": "ampicilina"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Resistente a ampicilina e sulfametoxazol-trimetoprima .",
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "concept": "Sulfametoxazol-trimetoprima",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Resistente a ampicilina e sulfametoxazol-trimetoprima .",
+      "original_text": ". Resistente a ampicilina e sulfametoxazol-trimetoprima .",
+      "paragrafo": "Exames",
+      "raw_line": "3. Sulfametoxazol-trimetoprima | sulfametoxazol-trimetoprima",
+      "source_span": {
+        "end": 55,
+        "start": 28,
+        "text": "sulfametoxazol-trimetoprima"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "Rim direito",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "original_text": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "paragrafo": "Exames",
+      "raw_line": "1. Rim direito | Rim direito  ",
+      "source_span": {
+        "end": 40,
+        "start": 29,
+        "text": "Rim direito"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "Dimensões preservadas",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "original_text": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "paragrafo": "Exames",
+      "raw_line": "2. Dimensões preservadas | dimensões preservadas  ",
+      "source_span": {
+        "end": 66,
+        "start": 45,
+        "text": "dimensões preservadas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "Heterogeneidade do nefrograma",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "original_text": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "paragrafo": "Exames",
+      "raw_line": "3. Heterogeneidade do nefrograma | heterogeneidade do nefrograma  ",
+      "source_span": {
+        "end": 119,
+        "start": 90,
+        "text": "heterogeneidade do nefrograma"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "Densificação da gordura perirrenal",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "original_text": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "paragrafo": "Exames",
+      "raw_line": "4. Densificação da gordura perirrenal | densificação da gordura perirrenal  ",
+      "source_span": {
+        "end": 156,
+        "start": 122,
+        "text": "densificação da gordura perirrenal"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "Processo inflamatório",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "original_text": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "paragrafo": "Exames",
+      "raw_line": "5. Processo inflamatório | processo inflamatório  ",
+      "source_span": {
+        "end": 218,
+        "start": 197,
+        "text": "processo inflamatório"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "TC abdome e pelve",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "original_text": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "paragrafo": "Exames",
+      "raw_line": "7. TC abdome e pelve | TC abdome e pelve  ",
+      "source_span": {
+        "end": 17,
+        "start": 0,
+        "text": "TC abdome e pelve"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "Achados",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "original_text": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "paragrafo": "Exames",
+      "raw_line": "8. Achados | achados",
+      "source_span": {
+        "end": 165,
+        "start": 158,
+        "text": "achados"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Ausência de coleções",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "original_text": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "paragrafo": "Exames",
+      "raw_line": "1. Ausência de coleções | Ausência de coleções  ",
+      "source_span": {
+        "end": 22,
+        "start": 2,
+        "text": "Ausência de coleções"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Imagens sugestivas de abscesso",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "original_text": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "paragrafo": "Exames",
+      "raw_line": "2. Imagens sugestivas de abscesso | imagens sugestivas de abscesso  ",
+      "source_span": {
+        "end": 56,
+        "start": 26,
+        "text": "imagens sugestivas de abscesso"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Cálculos ureterais",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "original_text": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "paragrafo": "Exames",
+      "raw_line": "3. Cálculos ureterais | cálculos ureterais  ",
+      "source_span": {
+        "end": 93,
+        "start": 75,
+        "text": "cálculos ureterais"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Dilatação significativa",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "original_text": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "paragrafo": "Exames",
+      "raw_line": "4. Dilatação significativa | dilatação significativa  ",
+      "source_span": {
+        "end": 120,
+        "start": 97,
+        "text": "dilatação significativa"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Sistema pielocalicial",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "original_text": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "paragrafo": "Exames",
+      "raw_line": "5. Sistema pielocalicial | sistema pielocalicial  ",
+      "source_span": {
+        "end": 145,
+        "start": 124,
+        "text": "sistema pielocalicial"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Abscesso",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "original_text": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "paragrafo": "Exames",
+      "raw_line": "6. Abscesso | abscesso  ",
+      "source_span": {
+        "end": 56,
+        "start": 48,
+        "text": "abscesso"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Coleções",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "original_text": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "paragrafo": "Exames",
+      "raw_line": "7. Coleções | coleções  ",
+      "source_span": {
+        "end": 22,
+        "start": 14,
+        "text": "coleções"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Ureterais",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "original_text": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "paragrafo": "Exames",
+      "raw_line": "8. Ureterais | ureterais",
+      "source_span": {
+        "end": 93,
+        "start": 84,
+        "text": "ureterais"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Rim esquerdo sem alterações significativas . Bexiga moderadamente distendida, com paredes discretamente espessadas . Próstata aumentada de volume .",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "Rim esquerdo",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Rim esquerdo sem alterações significativas . Bexiga moderadamente distendida, com paredes discretamente espessadas . Próstata aumentada de volume .",
+      "original_text": "Rim esquerdo sem alterações significativas . Bexiga moderadamente distendida, com paredes discretamente espessadas . Próstata aumentada de volume .",
+      "paragrafo": "Exames",
+      "raw_line": "1. Rim esquerdo | Rim esquerdo sem alterações significativas  ",
+      "source_span": {
+        "end": 42,
+        "start": 0,
+        "text": "Rim esquerdo sem alterações significativas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Rim esquerdo sem alterações significativas . Bexiga moderadamente distendida, com paredes discretamente espessadas . Próstata aumentada de volume .",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "Bexiga distendida",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Rim esquerdo sem alterações significativas . Bexiga moderadamente distendida, com paredes discretamente espessadas . Próstata aumentada de volume .",
+      "original_text": "Rim esquerdo sem alterações significativas . Bexiga moderadamente distendida, com paredes discretamente espessadas . Próstata aumentada de volume .",
+      "paragrafo": "Exames",
+      "raw_line": "2. Bexiga distendida | Bexiga moderadamente distendida  ",
+      "source_span": {
+        "end": 76,
+        "start": 45,
+        "text": "Bexiga moderadamente distendida"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Rim esquerdo sem alterações significativas . Bexiga moderadamente distendida, com paredes discretamente espessadas . Próstata aumentada de volume .",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "Paredes espessadas",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Rim esquerdo sem alterações significativas . Bexiga moderadamente distendida, com paredes discretamente espessadas . Próstata aumentada de volume .",
+      "original_text": "Rim esquerdo sem alterações significativas . Bexiga moderadamente distendida, com paredes discretamente espessadas . Próstata aumentada de volume .",
+      "paragrafo": "Exames",
+      "raw_line": "3. Paredes espessadas | com paredes discretamente espessadas  ",
+      "source_span": {
+        "end": 114,
+        "start": 78,
+        "text": "com paredes discretamente espessadas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Rim esquerdo sem alterações significativas . Bexiga moderadamente distendida, com paredes discretamente espessadas . Próstata aumentada de volume .",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "Próstata aumentada",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Rim esquerdo sem alterações significativas . Bexiga moderadamente distendida, com paredes discretamente espessadas . Próstata aumentada de volume .",
+      "original_text": "Rim esquerdo sem alterações significativas . Bexiga moderadamente distendida, com paredes discretamente espessadas . Próstata aumentada de volume .",
+      "paragrafo": "Exames",
+      "raw_line": "4. Próstata aumentada | Próstata aumentada de volume",
+      "source_span": {
+        "end": 145,
+        "start": 117,
+        "text": "Próstata aumentada de volume"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Ausência de líquido livre ou linfonodomegalias abdominais.",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "Ausência de líquido livre",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Ausência de líquido livre ou linfonodomegalias abdominais.",
+      "original_text": "Ausência de líquido livre ou linfonodomegalias abdominais.",
+      "paragrafo": "Exames",
+      "raw_line": "1. Ausência de líquido livre | Ausência de líquido livre  ",
+      "source_span": {
+        "end": 25,
+        "start": 0,
+        "text": "Ausência de líquido livre"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Ausência de líquido livre ou linfonodomegalias abdominais.",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "Linfonodomegalias",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Ausência de líquido livre ou linfonodomegalias abdominais.",
+      "original_text": "Ausência de líquido livre ou linfonodomegalias abdominais.",
+      "paragrafo": "Exames",
+      "raw_line": "2. Linfonodomegalias | linfonodomegalias  ",
+      "source_span": {
+        "end": 46,
+        "start": 29,
+        "text": "linfonodomegalias"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Ausência de líquido livre ou linfonodomegalias abdominais.",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "Abdominais",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Ausência de líquido livre ou linfonodomegalias abdominais.",
+      "original_text": "Ausência de líquido livre ou linfonodomegalias abdominais.",
+      "paragrafo": "Exames",
+      "raw_line": "3. Abdominais | abdominais",
+      "source_span": {
+        "end": 57,
+        "start": 47,
+        "text": "abdominais"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "chunk_id": 17,
+      "clinical_category": "Clinical",
+      "concept": "pielonefrite complicada",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "original_text": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "1. pielonefrite complicada | pielonefrite complicada  ",
+      "source_span": {
+        "end": 60,
+        "start": 37,
+        "text": "pielonefrite complicada"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "chunk_id": 17,
+      "clinical_category": "Clinical",
+      "concept": "LRA KDIGO 1",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "original_text": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "2. LRA KDIGO 1 | LRA KDIGO 1  ",
+      "source_span": {
+        "end": 84,
+        "start": 73,
+        "text": "LRA KDIGO 1"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "chunk_id": 17,
+      "clinical_category": "Clinical",
+      "concept": "hipovolemia",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "original_text": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "3. hipovolemia | hipovolemia  ",
+      "source_span": {
+        "end": 124,
+        "start": 113,
+        "text": "hipovolemia"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "chunk_id": 17,
+      "clinical_category": "Clinical",
+      "concept": "disfunção orgânica infecciosa",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "original_text": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "4. disfunção orgânica infecciosa | disfunção orgânica infecciosa  ",
+      "source_span": {
+        "end": 165,
+        "start": 136,
+        "text": "disfunção orgânica infecciosa"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "chunk_id": 17,
+      "clinical_category": "Clinical",
+      "concept": "expansão volêmica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "original_text": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "5. expansão volêmica | expansão volêmica  ",
+      "source_span": {
+        "end": 203,
+        "start": 186,
+        "text": "expansão volêmica"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "chunk_id": 17,
+      "clinical_category": "Clinical",
+      "concept": "ATB EV",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "original_text": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "6. ATB EV | ATB EV  ",
+      "source_span": {
+        "end": 212,
+        "start": 206,
+        "text": "ATB EV"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "chunk_id": 17,
+      "clinical_category": "Clinical",
+      "concept": "paciente interna",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "original_text": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "7. paciente interna | Paciente interna  ",
+      "source_span": {
+        "end": 19,
+        "start": 3,
+        "text": "Paciente interna"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "chunk_id": 17,
+      "clinical_category": "Clinical",
+      "concept": "sinais",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "original_text": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "8. sinais | sinais de hipovolemia",
+      "source_span": {
+        "end": 124,
+        "start": 103,
+        "text": "sinais de hipovolemia"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Urocultura com Júlia Martins sensível ao esquema em uso .",
+      "chunk_id": 18,
+      "clinical_category": "Clinical",
+      "concept": "Urocultura",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Urocultura com Júlia Martins sensível ao esquema em uso .",
+      "original_text": ". Urocultura com Júlia Martins sensível ao esquema em uso .",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "1. Urocultura | Urocultura com Júlia Martins sensível ao esquema em uso  ",
+      "source_span": {
+        "end": 57,
+        "start": 2,
+        "text": "Urocultura com Júlia Martins sensível ao esquema em uso"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Urocultura com Júlia Martins sensível ao esquema em uso .",
+      "chunk_id": 18,
+      "clinical_category": "Clinical",
+      "concept": "Júlia Martins",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Urocultura com Júlia Martins sensível ao esquema em uso .",
+      "original_text": ". Urocultura com Júlia Martins sensível ao esquema em uso .",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "2. Júlia Martins | Urocultura com Júlia Martins sensível ao esquema em uso  ",
+      "source_span": {
+        "end": 57,
+        "start": 2,
+        "text": "Urocultura com Júlia Martins sensível ao esquema em uso"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Urocultura com Júlia Martins sensível ao esquema em uso .",
+      "chunk_id": 18,
+      "clinical_category": "Clinical",
+      "concept": "Sensível",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Urocultura com Júlia Martins sensível ao esquema em uso .",
+      "original_text": ". Urocultura com Júlia Martins sensível ao esquema em uso .",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "3. Sensível | Urocultura com Júlia Martins sensível ao esquema em uso  ",
+      "source_span": {
+        "end": 57,
+        "start": 2,
+        "text": "Urocultura com Júlia Martins sensível ao esquema em uso"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Urocultura com Júlia Martins sensível ao esquema em uso .",
+      "chunk_id": 18,
+      "clinical_category": "Clinical",
+      "concept": "Esquema",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Urocultura com Júlia Martins sensível ao esquema em uso .",
+      "original_text": ". Urocultura com Júlia Martins sensível ao esquema em uso .",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "4. Esquema | Urocultura com Júlia Martins sensível ao esquema em uso  ",
+      "source_span": {
+        "end": 57,
+        "start": 2,
+        "text": "Urocultura com Júlia Martins sensível ao esquema em uso"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Urocultura com Júlia Martins sensível ao esquema em uso .",
+      "chunk_id": 18,
+      "clinical_category": "Clinical",
+      "concept": "Uso",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Urocultura com Júlia Martins sensível ao esquema em uso .",
+      "original_text": ". Urocultura com Júlia Martins sensível ao esquema em uso .",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "5. Uso | Urocultura com Júlia Martins sensível ao esquema em uso",
+      "source_span": {
+        "end": 57,
+        "start": 2,
+        "text": "Urocultura com Júlia Martins sensível ao esquema em uso"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "chunk_id": 19,
+      "clinical_category": "Clinical",
+      "concept": "Melhora clínica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "original_text": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "1. Melhora clínica | melhora clínica  ",
+      "source_span": {
+        "end": 25,
+        "start": 10,
+        "text": "melhora clínica"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "chunk_id": 19,
+      "clinical_category": "Clinical",
+      "concept": "Função renal",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "original_text": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "3. Função renal | função renal  ",
+      "source_span": {
+        "end": 57,
+        "start": 45,
+        "text": "função renal"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "chunk_id": 19,
+      "clinical_category": "Clinical",
+      "concept": "Estabilidade hemodinâmica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "original_text": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "4. Estabilidade hemodinâmica | estabilidade hemodinâmica  ",
+      "source_span": {
+        "end": 93,
+        "start": 68,
+        "text": "estabilidade hemodinâmica"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "chunk_id": 19,
+      "clinical_category": "Clinical",
+      "concept": "Afebril",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "original_text": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "5. Afebril | afebril  ",
+      "source_span": {
+        "end": 102,
+        "start": 95,
+        "text": "afebril"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "chunk_id": 19,
+      "clinical_category": "Clinical",
+      "concept": "Sinais de complicações",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "original_text": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "6. Sinais de complicações | sinais de complicações  ",
+      "source_span": {
+        "end": 131,
+        "start": 109,
+        "text": "sinais de complicações"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "chunk_id": 19,
+      "clinical_category": "Clinical",
+      "concept": "Imagem",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "original_text": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "7. Imagem | imagem  ",
+      "source_span": {
+        "end": 140,
+        "start": 134,
+        "text": "imagem"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "chunk_id": 19,
+      "clinical_category": "Clinical",
+      "concept": "Complicações",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "original_text": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "8. Complicações | complicações",
+      "source_span": {
+        "end": 131,
+        "start": 119,
+        "text": "complicações"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "CD Mantenho ceftriaxona EV conforme antibiograma Mantenho controle de HGT e insulinoterapia conforme escala Mantenho metformina suspensa durante LRA Estimulo hidratação VO conforme tolerância Acompanho função renal, eletrólitos e marcadores inflamatórios Solicito controle de labs amanhã Mantenho balanço hídrico e vigilância de diurese Oriento Júlia Martins a avisar equipe de enfermagem em caso de febre, piora da dor, redução da diurese ou novos sintomas Programar seguimento com André Luiz para controle de DM2 e HAS após alta Programar retorno com Mariana Vasconcelos devido HPB e espessamento vesical Mantenho prescrição em vigência Se intercorrências, bipar plantão MEI",
+      "chunk_id": 20,
+      "clinical_category": "Clinical Reasoning",
+      "concepts": [],
+      "concepts_audit": [],
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "CD Mantenho ceftriaxona EV conforme antibiograma Mantenho controle de HGT e insulinoterapia conforme escala Mantenho metformina suspensa durante LRA Estimulo hidratação VO conforme tolerância Acompanho função renal, eletrólitos e marcadores inflamatórios Solicito controle de labs amanhã Mantenho balanço hídrico e vigilância de diurese Oriento Júlia Martins a avisar equipe de enfermagem em caso de febre, piora da dor, redução da diurese ou novos sintomas Programar seguimento com André Luiz para controle de DM2 e HAS após alta Programar retorno com Mariana Vasconcelos devido HPB e espessamento vesical Mantenho prescrição em vigência Se intercorrências, bipar plantão MEI",
+      "original_text": "CD Mantenho ceftriaxona EV conforme antibiograma Mantenho controle de HGT e insulinoterapia conforme escala Mantenho metformina suspensa durante LRA Estimulo hidratação VO conforme tolerância Acompanho função renal, eletrólitos e marcadores inflamatórios Solicito controle de labs amanhã Mantenho balanço hídrico e vigilância de diurese Oriento Júlia Martins a avisar equipe de enfermagem em caso de febre, piora da dor, redução da diurese ou novos sintomas Programar seguimento com André Luiz para controle de DM2 e HAS após alta Programar retorno com Mariana Vasconcelos devido HPB e espessamento vesical Mantenho prescrição em vigência Se intercorrências, bipar plantão MEI",
+      "paragrafo": "CONDUTA"
+    },
+    {
+      "alternatives": [],
+      "anon": "R2 MFC Júlia Martins | R2 MEI André Luiz | Equipe Mariana Vasconcelos",
+      "chunk_id": 21,
+      "clinical_category": "Non-Clinical",
+      "concepts": [],
+      "concepts_audit": [],
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "R2 MFC Júlia Martins | R2 MEI André Luiz | Equipe Mariana Vasconcelos",
+      "original_text": "R2 MFC Júlia Martins | R2 MEI André Luiz | Equipe Mariana Vasconcelos",
+      "paragrafo": "EQUIPE"
+    }
+  ],
+  "confidence": 0.78,
+  "correlation_id": "7bdde3e6-c7e2-5ef0-bd85-be5116c2dfcd",
+  "created_at": "2026-07-14T15:17:44.344216Z",
+  "document_id": "4f7d2b5d-247b-5b99-aa29-52a5dca9f1b8",
+  "run_id": "60ab1b9c-aa05-5e6b-a028-76f50ef9a795",
+  "schemaVersion": "1.0.0",
+  "service": "terminology_mapper",
+  "status": "completed"
+}

@@ -1,0 +1,48 @@
+{
+  "correlation_id": "f58db79e-3aa4-5624-a3b4-9805c635ac11",
+  "created_at": "2026-07-14T16:29:32.568553Z",
+  "document_id": "0fcdf28c-2be1-509f-b4e0-0b60a7253f16",
+  "errors": [],
+  "input_artifacts": [
+    {
+      "correlation_id": "f58db79e-3aa4-5624-a3b4-9805c635ac11",
+      "created_at": "2026-07-14T16:29:32.551092Z",
+      "document_id": "0fcdf28c-2be1-509f-b4e0-0b60a7253f16",
+      "run_id": "65f9081c-13b3-572f-8cd6-b5de24d4fe21",
+      "schema_name": "FhirTransactionCandidate",
+      "schema_version": "1.0.0",
+      "sha256": "2c4465de86033d4cbb70a1e0d0d2b2c822b20ec64e76a5dac81ddcf25d72d606",
+      "uri": "file:///Users/nemo/nautilus/startup_services/ebers/mvp-v2/backend/pipe/artifacts/65f9081c-13b3-572f-8cd6-b5de24d4fe21/fhir_transaction_factory/fhir_transaction_candidate.v1.json"
+    },
+    {
+      "correlation_id": "f58db79e-3aa4-5624-a3b4-9805c635ac11",
+      "created_at": "2026-07-14T16:28:38.328030Z",
+      "document_id": "0fcdf28c-2be1-509f-b4e0-0b60a7253f16",
+      "run_id": "65f9081c-13b3-572f-8cd6-b5de24d4fe21",
+      "schema_name": "DocumentPreparationResult",
+      "schema_version": "1.0.0",
+      "sha256": "13e4e9b48468e8a6b48cb06344606eb09110528ee2cc6011aca236a9b9f2c1d6",
+      "uri": "file:///Users/nemo/nautilus/startup_services/ebers/mvp-v2/backend/pipe/artifacts/65f9081c-13b3-572f-8cd6-b5de24d4fe21/document_preparation/result.v1.json"
+    }
+  ],
+  "output_artifacts": [
+    {
+      "correlation_id": "f58db79e-3aa4-5624-a3b4-9805c635ac11",
+      "created_at": "2026-07-14T16:29:32.568534Z",
+      "document_id": "0fcdf28c-2be1-509f-b4e0-0b60a7253f16",
+      "run_id": "65f9081c-13b3-572f-8cd6-b5de24d4fe21",
+      "schema_name": "GroundingValidationResult",
+      "schema_version": "1.0.0",
+      "sha256": "f2368814b1c6e2240ca617a7726d0349ecaef3b4c9243c3411fd3e9dc307035a",
+      "uri": "file:///Users/nemo/nautilus/startup_services/ebers/mvp-v2/backend/pipe/artifacts/65f9081c-13b3-572f-8cd6-b5de24d4fe21/grounding_validator/grounding_validation_result.v1.json"
+    }
+  ],
+  "run_id": "65f9081c-13b3-572f-8cd6-b5de24d4fe21",
+  "schemaVersion": "1.0.0",
+  "service": "grounding_validator",
+  "status": "completed",
+  "summary": {
+    "findings": 0,
+    "valid": true
+  }
+}

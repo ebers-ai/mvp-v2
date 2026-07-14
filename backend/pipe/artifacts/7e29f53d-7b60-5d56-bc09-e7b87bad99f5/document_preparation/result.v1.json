@@ -1,0 +1,33 @@
+{
+  "anonymized_document": {
+    "phi_map": {},
+    "text": "Paciente refere dor abdominal em epigástrio.\nNega febre e vômitos.\nPrescrito sintomáticos."
+  },
+  "chunks": [
+    {
+      "anon": "Paciente refere dor abdominal em epigástrio . Nega febre e vômitos . Prescrito sintomáticos.",
+      "error": null,
+      "id": 0,
+      "normalized": "",
+      "paragrafo": "HDA",
+      "raw": [
+        "Paciente refere dor abdominal em epigástrio.",
+        "Nega febre e vômitos.",
+        "Prescrito sintomáticos."
+      ],
+      "status": "segmented"
+    }
+  ],
+  "confidence": 0.9,
+  "correlation_id": "fb432798-db9d-5916-b418-4ed053233832",
+  "created_at": "2026-07-14T00:48:34.974782Z",
+  "document_id": "4e8a19e0-a56f-56c7-a604-7d71d3279c2c",
+  "prepared_document": {
+    "block_count": 1,
+    "source_text_sha256": "99dbcd4a3a87737a14f4fa50f1495c4f272ddb6c5467815e704b488e8aef7690"
+  },
+  "run_id": "7e29f53d-7b60-5d56-bc09-e7b87bad99f5",
+  "schemaVersion": "1.0.0",
+  "service": "document_preparation",
+  "status": "completed"
+}

@@ -1,0 +1,1865 @@
+{
+  "concept_candidates": [
+    {
+      "alternatives": [],
+      "anon": "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "dor intensa",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "original_text": "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "paragrafo": "HDA",
+      "raw_line": "1. dor intensa | dor intensa  ",
+      "source_span": {
+        "end": 76,
+        "start": 65,
+        "text": "dor intensa"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "edema",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "original_text": "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "paragrafo": "HDA",
+      "raw_line": "2. edema | edema  ",
+      "source_span": {
+        "end": 94,
+        "start": 89,
+        "text": "edema"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "MIE",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "original_text": "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "paragrafo": "HDA",
+      "raw_line": "3. MIE | MIE  ",
+      "source_span": {
+        "end": 101,
+        "start": 98,
+        "text": "MIE"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "início",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "original_text": "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "paragrafo": "HDA",
+      "raw_line": "4. início | início  ",
+      "source_span": {
+        "end": 112,
+        "start": 106,
+        "text": "início"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "quadro progressivo",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "original_text": "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "paragrafo": "HDA",
+      "raw_line": "5. quadro progressivo | quadro progressivo  ",
+      "source_span": {
+        "end": 146,
+        "start": 128,
+        "text": "quadro progressivo"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "atendimento",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "original_text": "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "paragrafo": "HDA",
+      "raw_line": "6. atendimento | atendimento  ",
+      "source_span": {
+        "end": 60,
+        "start": 49,
+        "text": "atendimento"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "paciente",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "original_text": "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "paragrafo": "HDA",
+      "raw_line": "7. paciente | paciente  ",
+      "source_span": {
+        "end": 40,
+        "start": 32,
+        "text": "paciente"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "doença atual",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "original_text": "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "paragrafo": "HDA",
+      "raw_line": "8. doença atual | Doença Atual",
+      "source_span": {
+        "end": 24,
+        "start": 12,
+        "text": "Doença Atual"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Nega dispneia, dor torácica ou outras queixas no momento .",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "dispneia",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Nega dispneia, dor torácica ou outras queixas no momento .",
+      "original_text": "Nega dispneia, dor torácica ou outras queixas no momento .",
+      "paragrafo": "HDA",
+      "raw_line": "1. dispneia | \"dispneia\"",
+      "source_span": {
+        "end": 13,
+        "start": 5,
+        "text": "dispneia"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Nega dispneia, dor torácica ou outras queixas no momento .",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "dor torácica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Nega dispneia, dor torácica ou outras queixas no momento .",
+      "original_text": "Nega dispneia, dor torácica ou outras queixas no momento .",
+      "paragrafo": "HDA",
+      "raw_line": "2. dor torácica | \"dor torácica\"",
+      "source_span": {
+        "end": 27,
+        "start": 15,
+        "text": "dor torácica"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Nega dispneia, dor torácica ou outras queixas no momento .",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "queixas",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Nega dispneia, dor torácica ou outras queixas no momento .",
+      "original_text": "Nega dispneia, dor torácica ou outras queixas no momento .",
+      "paragrafo": "HDA",
+      "raw_line": "3. queixas | \"outras queixas\"",
+      "source_span": {
+        "end": 45,
+        "start": 31,
+        "text": "outras queixas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Nega dispneia, dor torácica ou outras queixas no momento .",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "nega",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Nega dispneia, dor torácica ou outras queixas no momento .",
+      "original_text": "Nega dispneia, dor torácica ou outras queixas no momento .",
+      "paragrafo": "HDA",
+      "raw_line": "4. nega | \"Nega\"",
+      "source_span": {
+        "end": 4,
+        "start": 0,
+        "text": "Nega"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação .",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "constipação",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação .",
+      "original_text": "Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação .",
+      "paragrafo": "HDA",
+      "raw_line": "1. constipação | quadro de constipação  ",
+      "source_span": {
+        "end": 103,
+        "start": 82,
+        "text": "quadro de constipação"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação .",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "internação",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação .",
+      "original_text": "Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação .",
+      "paragrafo": "HDA",
+      "raw_line": "2. internação | internação recente  ",
+      "source_span": {
+        "end": 77,
+        "start": 59,
+        "text": "internação recente"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação .",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "ausência de evacuação",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação .",
+      "original_text": "Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação .",
+      "paragrafo": "HDA",
+      "raw_line": "3. ausência de evacuação | ausência de evacuação  ",
+      "source_span": {
+        "end": 28,
+        "start": 7,
+        "text": "ausência de evacuação"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação .",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "3 dias",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação .",
+      "original_text": "Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação .",
+      "paragrafo": "HDA",
+      "raw_line": "4. 3 dias | 3 dias",
+      "source_span": {
+        "end": 38,
+        "start": 32,
+        "text": "3 dias"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Realizou viagem de voo recente para visitar a mãe internada nesta instituição.",
+      "chunk_id": 3,
+      "clinical_category": "Non-Clinical",
+      "concepts": [],
+      "concepts_audit": [],
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Realizou viagem de voo recente para visitar a mãe internada nesta instituição.",
+      "original_text": "Realizou viagem de voo recente para visitar a mãe internada nesta instituição.",
+      "paragrafo": "HDA"
+    },
+    {
+      "alternatives": [],
+      "anon": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea",
+      "chunk_id": 4,
+      "clinical_category": "Clinical",
+      "concept": "Trombose venosa profunda",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea",
+      "original_text": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea",
+      "paragrafo": "ATUAL",
+      "raw_line": "1. Trombose venosa profunda | extensa trombose venosa profunda  ",
+      "source_span": {
+        "end": 132,
+        "start": 100,
+        "text": "extensa trombose venosa profunda"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea",
+      "chunk_id": 4,
+      "clinical_category": "Clinical",
+      "concept": "Veia femoral comum",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea",
+      "original_text": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea",
+      "paragrafo": "ATUAL",
+      "raw_line": "2. Veia femoral comum | veia femoral comum  ",
+      "source_span": {
+        "end": 162,
+        "start": 144,
+        "text": "veia femoral comum"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea",
+      "chunk_id": 4,
+      "clinical_category": "Clinical",
+      "concept": "Veia poplítea",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea",
+      "original_text": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea",
+      "paragrafo": "ATUAL",
+      "raw_line": "5. Veia poplítea | veia poplítea  ",
+      "source_span": {
+        "end": 210,
+        "start": 197,
+        "text": "veia poplítea"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea",
+      "chunk_id": 4,
+      "clinical_category": "Clinical",
+      "concept": "Eco doppler",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea",
+      "original_text": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea",
+      "paragrafo": "ATUAL",
+      "raw_line": "6. Eco doppler | Eco doppler MIE  ",
+      "source_span": {
+        "end": 64,
+        "start": 49,
+        "text": "Eco doppler MIE"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea",
+      "chunk_id": 4,
+      "clinical_category": "Clinical",
+      "concept": "Aspecto ecográfico",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea",
+      "original_text": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea",
+      "paragrafo": "ATUAL",
+      "raw_line": "7. Aspecto ecográfico | Aspecto ecográfico compatível  ",
+      "source_span": {
+        "end": 95,
+        "start": 66,
+        "text": "Aspecto ecográfico compatível"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea",
+      "chunk_id": 4,
+      "clinical_category": "Clinical",
+      "concept": "MIE",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea",
+      "original_text": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea",
+      "paragrafo": "ATUAL",
+      "raw_line": "8. MIE | MIE",
+      "source_span": {
+        "end": 46,
+        "start": 43,
+        "text": "MIE"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "TEP bilateral",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "original_text": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "paragrafo": "ATUAL",
+      "raw_line": "1. TEP bilateral | TEP bilateral  ",
+      "source_span": {
+        "end": 17,
+        "start": 4,
+        "text": "TEP bilateral"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "AngioTC pulmonar",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "original_text": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "paragrafo": "ATUAL",
+      "raw_line": "2. AngioTC pulmonar | AngioTC pulmonar  ",
+      "source_span": {
+        "end": 36,
+        "start": 20,
+        "text": "AngioTC pulmonar"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "defeitos de enchimento",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "original_text": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "paragrafo": "ATUAL",
+      "raw_line": "3. defeitos de enchimento | defeitos de enchimento  ",
+      "source_span": {
+        "end": 75,
+        "start": 53,
+        "text": "defeitos de enchimento"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "artéria pulmonar principal",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "original_text": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "paragrafo": "ATUAL",
+      "raw_line": "4. artéria pulmonar principal | artéria pulmonar principal  ",
+      "source_span": {
+        "end": 105,
+        "start": 79,
+        "text": "artéria pulmonar principal"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "ramos lobares",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "original_text": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "paragrafo": "ATUAL",
+      "raw_line": "5. ramos lobares | ramos lobares  ",
+      "source_span": {
+        "end": 124,
+        "start": 111,
+        "text": "ramos lobares"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "esquerda",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "original_text": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "paragrafo": "ATUAL",
+      "raw_line": "7. esquerda | à esquerda  ",
+      "source_span": {
+        "end": 150,
+        "start": 140,
+        "text": "à esquerda"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "pulmão",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "original_text": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "paragrafo": "ATUAL",
+      "raw_line": "8. pulmão | pulmonar",
+      "source_span": {
+        "end": 36,
+        "start": 28,
+        "text": "pulmonar"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Também há trombos segmentares para o lobo inferior direito .",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "trombos",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Também há trombos segmentares para o lobo inferior direito .",
+      "original_text": ". Também há trombos segmentares para o lobo inferior direito .",
+      "paragrafo": "ATUAL",
+      "raw_line": "1. trombos | trombos segmentares  ",
+      "source_span": {
+        "end": 31,
+        "start": 12,
+        "text": "trombos segmentares"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Também há trombos segmentares para o lobo inferior direito .",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "lobo inferior",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Também há trombos segmentares para o lobo inferior direito .",
+      "original_text": ". Também há trombos segmentares para o lobo inferior direito .",
+      "paragrafo": "ATUAL",
+      "raw_line": "2. lobo inferior | lobo inferior direito  ",
+      "source_span": {
+        "end": 60,
+        "start": 39,
+        "text": "lobo inferior direito"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Também há trombos segmentares para o lobo inferior direito .",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "segmento",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Também há trombos segmentares para o lobo inferior direito .",
+      "original_text": ". Também há trombos segmentares para o lobo inferior direito .",
+      "paragrafo": "ATUAL",
+      "raw_line": "3. segmento | segmentares  ",
+      "source_span": {
+        "end": 31,
+        "start": 20,
+        "text": "segmentares"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Também há trombos segmentares para o lobo inferior direito .",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "direito",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Também há trombos segmentares para o lobo inferior direito .",
+      "original_text": ". Também há trombos segmentares para o lobo inferior direito .",
+      "paragrafo": "ATUAL",
+      "raw_line": "4. direito | direito  ",
+      "source_span": {
+        "end": 60,
+        "start": 53,
+        "text": "direito"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Também há trombos segmentares para o lobo inferior direito .",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "trombose",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Também há trombos segmentares para o lobo inferior direito .",
+      "original_text": ". Também há trombos segmentares para o lobo inferior direito .",
+      "paragrafo": "ATUAL",
+      "raw_line": "5. trombose | trombos  ",
+      "source_span": {
+        "end": 19,
+        "start": 12,
+        "text": "trombos"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Também há trombos segmentares para o lobo inferior direito .",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "pulmão",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Também há trombos segmentares para o lobo inferior direito .",
+      "original_text": ". Também há trombos segmentares para o lobo inferior direito .",
+      "paragrafo": "ATUAL",
+      "raw_line": "6. pulmão | lobo inferior direito  ",
+      "source_span": {
+        "end": 60,
+        "start": 39,
+        "text": "lobo inferior direito"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Também há trombos segmentares para o lobo inferior direito .",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "vascular",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Também há trombos segmentares para o lobo inferior direito .",
+      "original_text": ". Também há trombos segmentares para o lobo inferior direito .",
+      "paragrafo": "ATUAL",
+      "raw_line": "7. vascular | trombos segmentares  ",
+      "source_span": {
+        "end": 31,
+        "start": 12,
+        "text": "trombos segmentares"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Também há trombos segmentares para o lobo inferior direito .",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "patologia",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Também há trombos segmentares para o lobo inferior direito .",
+      "original_text": ". Também há trombos segmentares para o lobo inferior direito .",
+      "paragrafo": "ATUAL",
+      "raw_line": "8. patologia | trombos segmentares",
+      "source_span": {
+        "end": 31,
+        "start": 12,
+        "text": "trombos segmentares"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "Opacidade",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica .",
+      "original_text": "Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica .",
+      "paragrafo": "ATUAL",
+      "raw_line": "1. Opacidade | opacidade  ",
+      "source_span": {
+        "end": 23,
+        "start": 14,
+        "text": "opacidade"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "Densidade de partes moles",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica .",
+      "original_text": "Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica .",
+      "paragrafo": "ATUAL",
+      "raw_line": "2. Densidade de partes moles | densidade de partes moles  ",
+      "source_span": {
+        "end": 53,
+        "start": 28,
+        "text": "densidade de partes moles"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "Grosseiramente arredondada",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica .",
+      "original_text": "Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica .",
+      "paragrafo": "ATUAL",
+      "raw_line": "3. Grosseiramente arredondada | grosseiramente arredonda  ",
+      "source_span": {
+        "end": 79,
+        "start": 55,
+        "text": "grosseiramente arredonda"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "Tamanho",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica .",
+      "original_text": "Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica .",
+      "paragrafo": "ATUAL",
+      "raw_line": "4. Tamanho | 2,3 cm  ",
+      "source_span": {
+        "end": 91,
+        "start": 85,
+        "text": "2,3 cm"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "Inespecífica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica .",
+      "original_text": "Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica .",
+      "paragrafo": "ATUAL",
+      "raw_line": "5. Inespecífica | inespecífica",
+      "source_span": {
+        "end": 105,
+        "start": 93,
+        "text": "inespecífica"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Trombose",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "original_text": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "paragrafo": "ATUAL",
+      "raw_line": "1. Trombose | Trombose vasos ilíacos e femorais",
+      "source_span": {
+        "end": 35,
+        "start": 2,
+        "text": "Trombose vasos ilíacos e femorais"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "AngioTC",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "original_text": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "paragrafo": "ATUAL",
+      "raw_line": "2. AngioTC | AngioTC 01/11",
+      "source_span": {
+        "end": 55,
+        "start": 42,
+        "text": "AngioTC 01/11"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Trombose parcial subtotal",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "original_text": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "paragrafo": "ATUAL",
+      "raw_line": "3. Trombose parcial subtotal | Trombose parcial subtotal da veia cava inferior",
+      "source_span": {
+        "end": 104,
+        "start": 57,
+        "text": "Trombose parcial subtotal da veia cava inferior"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Veia cava inferior",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "original_text": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "paragrafo": "ATUAL",
+      "raw_line": "4. Veia cava inferior | veia cava inferior (segmento infraRrenal)",
+      "source_span": {
+        "end": 127,
+        "start": 86,
+        "text": "veia cava inferior (segmento infraRrenal)"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Trombose parcial",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "original_text": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "paragrafo": "ATUAL",
+      "raw_line": "5. Trombose parcial | Trombose parcial da veia ilíaca comum direita",
+      "source_span": {
+        "end": 173,
+        "start": 128,
+        "text": "Trombose parcial da veia ilíaca comum direita"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Veia ilíaca comum",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "original_text": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "paragrafo": "ATUAL",
+      "raw_line": "6. Veia ilíaca comum | veia ilíaca comum direita",
+      "source_span": {
+        "end": 173,
+        "start": 148,
+        "text": "veia ilíaca comum direita"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Segmento infraRrenal",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "original_text": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "paragrafo": "ATUAL",
+      "raw_line": "7. Segmento infraRrenal | segmento infraRrenal",
+      "source_span": {
+        "end": 126,
+        "start": 106,
+        "text": "segmento infraRrenal"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Veia",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "original_text": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "paragrafo": "ATUAL",
+      "raw_line": "8. Veia | veia ilíaca comum direita",
+      "source_span": {
+        "end": 173,
+        "start": 148,
+        "text": "veia ilíaca comum direita"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "Trombose",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "original_text": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "paragrafo": "ATUAL",
+      "raw_line": "1. Trombose | Trombose completa dos vasos venosos ilíacos e femorais à esquerda",
+      "source_span": {
+        "end": 67,
+        "start": 2,
+        "text": "Trombose completa dos vasos venosos ilíacos e femorais à esquerda"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "Vasos venosos",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "original_text": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "paragrafo": "ATUAL",
+      "raw_line": "2. Vasos venosos | vasos venosos ilíacos e femorais",
+      "source_span": {
+        "end": 56,
+        "start": 24,
+        "text": "vasos venosos ilíacos e femorais"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "Ilíacos",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "original_text": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "paragrafo": "ATUAL",
+      "raw_line": "3. Ilíacos | vasos venosos ilíacos",
+      "source_span": {
+        "end": 45,
+        "start": 24,
+        "text": "vasos venosos ilíacos"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "Completa",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "original_text": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "paragrafo": "ATUAL",
+      "raw_line": "5. Completa | Trombose completa",
+      "source_span": {
+        "end": 19,
+        "start": 2,
+        "text": "Trombose completa"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "Esquerda",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "original_text": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "paragrafo": "ATUAL",
+      "raw_line": "6. Esquerda | à esquerda",
+      "source_span": {
+        "end": 67,
+        "start": 57,
+        "text": "à esquerda"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "Vasos",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "original_text": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "paragrafo": "ATUAL",
+      "raw_line": "7. Vasos | vasos venosos ilíacos e femorais",
+      "source_span": {
+        "end": 56,
+        "start": 24,
+        "text": "vasos venosos ilíacos e femorais"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "Venosos",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "original_text": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "paragrafo": "ATUAL",
+      "raw_line": "8. Venosos | vasos venosos ilíacos e femorais",
+      "source_span": {
+        "end": 56,
+        "start": 24,
+        "text": "vasos venosos ilíacos e femorais"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Paciente",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "original_text": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "paragrafo": "Subjetivo",
+      "raw_line": "1. Paciente | paciente  ",
+      "source_span": {
+        "end": 17,
+        "start": 9,
+        "text": "paciente"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Leito de enfermaria",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "original_text": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "paragrafo": "Subjetivo",
+      "raw_line": "2. Leito de enfermaria | leito de enfermaria  ",
+      "source_span": {
+        "end": 40,
+        "start": 21,
+        "text": "leito de enfermaria"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Desacompanhado",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "original_text": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "paragrafo": "Subjetivo",
+      "raw_line": "3. Desacompanhado | desacompanhado  ",
+      "source_span": {
+        "end": 56,
+        "start": 42,
+        "text": "desacompanhado"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Lúcido",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "original_text": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "paragrafo": "Subjetivo",
+      "raw_line": "4. Lúcido | lúcido  ",
+      "source_span": {
+        "end": 64,
+        "start": 58,
+        "text": "lúcido"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Orientado",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "original_text": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "paragrafo": "Subjetivo",
+      "raw_line": "5. Orientado | orientado  ",
+      "source_span": {
+        "end": 76,
+        "start": 67,
+        "text": "orientado"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Eupneico",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "original_text": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "paragrafo": "Subjetivo",
+      "raw_line": "6. Eupneico | eupneico  ",
+      "source_span": {
+        "end": 86,
+        "start": 78,
+        "text": "eupneico"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Ar ambiente",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "original_text": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "paragrafo": "Subjetivo",
+      "raw_line": "7. Ar ambiente | ar ambiente  ",
+      "source_span": {
+        "end": 101,
+        "start": 90,
+        "text": "ar ambiente"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Encontro",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "original_text": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "paragrafo": "Subjetivo",
+      "raw_line": "8. Encontro | encontro",
+      "source_span": {
+        "end": 8,
+        "start": 0,
+        "text": "Encontro"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "chunk_id": 11,
+      "clinical_category": "Clinical",
+      "concept": "Edema",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "original_text": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "paragrafo": "Subjetivo",
+      "raw_line": "1. Edema | edema MIE  ",
+      "source_span": {
+        "end": 47,
+        "start": 38,
+        "text": "edema MIE"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "chunk_id": 11,
+      "clinical_category": "Clinical",
+      "concept": "Lesões eritematosas",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "original_text": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "paragrafo": "Subjetivo",
+      "raw_line": "2. Lesões eritematosas | lesões eritematosas  ",
+      "source_span": {
+        "end": 76,
+        "start": 57,
+        "text": "lesões eritematosas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "chunk_id": 11,
+      "clinical_category": "Clinical",
+      "concept": "Pé esquerdo",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "original_text": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "paragrafo": "Subjetivo",
+      "raw_line": "3. Pé esquerdo | pé esquerdo  ",
+      "source_span": {
+        "end": 91,
+        "start": 80,
+        "text": "pé esquerdo"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "chunk_id": 11,
+      "clinical_category": "Clinical",
+      "concept": "Região plantar",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "original_text": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "paragrafo": "Subjetivo",
+      "raw_line": "4. Região plantar | região plantar  ",
+      "source_span": {
+        "end": 111,
+        "start": 97,
+        "text": "região plantar"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "chunk_id": 11,
+      "clinical_category": "Clinical",
+      "concept": "Melhora importante",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "original_text": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "paragrafo": "Subjetivo",
+      "raw_line": "5. Melhora importante | melhora importante  ",
+      "source_span": {
+        "end": 34,
+        "start": 16,
+        "text": "melhora importante"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "chunk_id": 11,
+      "clinical_category": "Clinical",
+      "concept": "Paciente",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "original_text": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "paragrafo": "Subjetivo",
+      "raw_line": "6. Paciente | Paciente  ",
+      "source_span": {
+        "end": 8,
+        "start": 0,
+        "text": "Paciente"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "chunk_id": 11,
+      "clinical_category": "Clinical",
+      "concept": "Direita",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "original_text": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "paragrafo": "Subjetivo",
+      "raw_line": "7. Direita | direita  ",
+      "source_span": {
+        "end": 121,
+        "start": 114,
+        "text": "direita"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "chunk_id": 11,
+      "clinical_category": "Clinical",
+      "concept": "Relata",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "original_text": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "paragrafo": "Subjetivo",
+      "raw_line": "8. Relata | Relata",
+      "source_span": {
+        "end": 56,
+        "start": 50,
+        "text": "Relata"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Nega prurido associado, nega episódios semelhantes prévios, nega traumas.",
+      "chunk_id": 12,
+      "clinical_category": "Clinical Reasoning",
+      "concepts": [],
+      "concepts_audit": [],
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Nega prurido associado, nega episódios semelhantes prévios, nega traumas.",
+      "original_text": "Nega prurido associado, nega episódios semelhantes prévios, nega traumas.",
+      "paragrafo": "Subjetivo"
+    },
+    {
+      "alternatives": [],
+      "anon": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF ABD: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "BEG",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Abdome"
+      ],
+      "normalized_text": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF Abdome: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "original_text": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF ABD: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "paragrafo": "Objetivo",
+      "raw_line": "1. BEG | BEG  ",
+      "source_span": {
+        "end": 3,
+        "start": 0,
+        "text": "BEG"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF ABD: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "LOC",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Abdome"
+      ],
+      "normalized_text": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF Abdome: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "original_text": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF ABD: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "paragrafo": "Objetivo",
+      "raw_line": "2. LOC | LOC  ",
+      "source_span": {
+        "end": 8,
+        "start": 5,
+        "text": "LOC"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF ABD: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "mucosas hipocoradas",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Abdome"
+      ],
+      "normalized_text": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF Abdome: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "original_text": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF ABD: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "paragrafo": "Objetivo",
+      "raw_line": "3. mucosas hipocoradas | mucosas hipocoradas  ",
+      "source_span": {
+        "end": 29,
+        "start": 10,
+        "text": "mucosas hipocoradas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF ABD: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "afebril",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Abdome"
+      ],
+      "normalized_text": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF Abdome: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "original_text": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF ABD: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "paragrafo": "Objetivo",
+      "raw_line": "4. afebril | afebril  ",
+      "source_span": {
+        "end": 38,
+        "start": 31,
+        "text": "afebril"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF ABD: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "eupneico",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Abdome"
+      ],
+      "normalized_text": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF Abdome: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "original_text": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF ABD: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "paragrafo": "Objetivo",
+      "raw_line": "5. eupneico | eupneico  ",
+      "source_span": {
+        "end": 97,
+        "start": 89,
+        "text": "eupneico"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF ABD: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "satO2 93-97%",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Abdome"
+      ],
+      "normalized_text": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF Abdome: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "original_text": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF ABD: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "paragrafo": "Objetivo",
+      "raw_line": "6. satO2 93-97% | satO2 93-97%  ",
+      "source_span": {
+        "end": 122,
+        "start": 110,
+        "text": "satO2 93-97%"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF ABD: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "Abdome distendido",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Abdome"
+      ],
+      "normalized_text": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF Abdome: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "original_text": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF ABD: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "paragrafo": "Objetivo",
+      "raw_line": "7. Abdome distendido | Abdome: distendido  ",
+      "source_span": {
+        "end": 172,
+        "start": 154,
+        "text": "Abdome: distendido"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF ABD: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "edemaciado",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Abdome"
+      ],
+      "normalized_text": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF Abdome: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "original_text": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF ABD: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "paragrafo": "Objetivo",
+      "raw_line": "8. edemaciado | edemaciado ++/4+",
+      "source_span": {
+        "end": 261,
+        "start": 245,
+        "text": "edemaciado ++/4+"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Paciente interna devido edema assimétrico em MMII .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Paciente",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Paciente interna devido edema assimétrico em MMII .",
+      "original_text": "Paciente interna devido edema assimétrico em MMII .",
+      "paragrafo": "Impressão",
+      "raw_line": "1. Paciente | Paciente  ",
+      "source_span": {
+        "end": 8,
+        "start": 0,
+        "text": "Paciente"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Paciente interna devido edema assimétrico em MMII .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "interna",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Paciente interna devido edema assimétrico em MMII .",
+      "original_text": "Paciente interna devido edema assimétrico em MMII .",
+      "paragrafo": "Impressão",
+      "raw_line": "2. interna | interna  ",
+      "source_span": {
+        "end": 16,
+        "start": 9,
+        "text": "interna"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Paciente interna devido edema assimétrico em MMII .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "edema",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Paciente interna devido edema assimétrico em MMII .",
+      "original_text": "Paciente interna devido edema assimétrico em MMII .",
+      "paragrafo": "Impressão",
+      "raw_line": "3. edema | edema  ",
+      "source_span": {
+        "end": 29,
+        "start": 24,
+        "text": "edema"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Paciente interna devido edema assimétrico em MMII .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "assimétrico",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Paciente interna devido edema assimétrico em MMII .",
+      "original_text": "Paciente interna devido edema assimétrico em MMII .",
+      "paragrafo": "Impressão",
+      "raw_line": "4. assimétrico | assimétrico  ",
+      "source_span": {
+        "end": 41,
+        "start": 30,
+        "text": "assimétrico"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Paciente interna devido edema assimétrico em MMII .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "MMII",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Paciente interna devido edema assimétrico em MMII .",
+      "original_text": "Paciente interna devido edema assimétrico em MMII .",
+      "paragrafo": "Impressão",
+      "raw_line": "5. MMII | MMII  ",
+      "source_span": {
+        "end": 49,
+        "start": 45,
+        "text": "MMII"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Paciente interna devido edema assimétrico em MMII .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "devido",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Paciente interna devido edema assimétrico em MMII .",
+      "original_text": "Paciente interna devido edema assimétrico em MMII .",
+      "paragrafo": "Impressão",
+      "raw_line": "6. devido | devido  ",
+      "source_span": {
+        "end": 23,
+        "start": 17,
+        "text": "devido"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Paciente interna devido edema assimétrico em MMII .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "edema assimétrico",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Paciente interna devido edema assimétrico em MMII .",
+      "original_text": "Paciente interna devido edema assimétrico em MMII .",
+      "paragrafo": "Impressão",
+      "raw_line": "7. edema assimétrico | edema assimétrico  ",
+      "source_span": {
+        "end": 41,
+        "start": 24,
+        "text": "edema assimétrico"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Paciente interna devido edema assimétrico em MMII .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "interna devido",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Paciente interna devido edema assimétrico em MMII .",
+      "original_text": "Paciente interna devido edema assimétrico em MMII .",
+      "paragrafo": "Impressão",
+      "raw_line": "8. interna devido | interna devido",
+      "source_span": {
+        "end": 23,
+        "start": 9,
+        "text": "interna devido"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "TVP",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "original_text": "Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "paragrafo": "Impressão",
+      "raw_line": "1. TVP | TVP extenso de MIE  ",
+      "source_span": {
+        "end": 29,
+        "start": 11,
+        "text": "TVP extenso de MIE"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "TEP",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "original_text": "Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "paragrafo": "Impressão",
+      "raw_line": "2. TEP | TEP extenso bilateral  ",
+      "source_span": {
+        "end": 60,
+        "start": 39,
+        "text": "TEP extenso bilateral"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "trombose",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "original_text": "Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "paragrafo": "Impressão",
+      "raw_line": "3. trombose | trombose de vasos ilíacos  ",
+      "source_span": {
+        "end": 88,
+        "start": 63,
+        "text": "trombose de vasos ilíacos"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "MIE",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "original_text": "Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "paragrafo": "Impressão",
+      "raw_line": "5. MIE | MIE  ",
+      "source_span": {
+        "end": 29,
+        "start": 26,
+        "text": "MIE"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "bilateral",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "original_text": "Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "paragrafo": "Impressão",
+      "raw_line": "6. bilateral | bilateral  ",
+      "source_span": {
+        "end": 60,
+        "start": 51,
+        "text": "bilateral"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "vasos ilíacos",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "original_text": "Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "paragrafo": "Impressão",
+      "raw_line": "7. vasos ilíacos | vasos ilíacos  ",
+      "source_span": {
+        "end": 88,
+        "start": 75,
+        "text": "vasos ilíacos"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "Anticoagulação plena",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.",
+      "original_text": "No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.",
+      "paragrafo": "Impressão",
+      "raw_line": "1. Anticoagulação plena | anticoagulação plena  ",
+      "source_span": {
+        "end": 35,
+        "start": 15,
+        "text": "anticoagulação plena"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "Estável clínica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.",
+      "original_text": "No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.",
+      "paragrafo": "Impressão",
+      "raw_line": "2. Estável clínica | estável clínica  ",
+      "source_span": {
+        "end": 52,
+        "start": 37,
+        "text": "estável clínica"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "Estável hemodinamicamente",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.",
+      "original_text": "No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.",
+      "paragrafo": "Impressão",
+      "raw_line": "3. Estável hemodinamicamente | hemodinamicamente  ",
+      "source_span": {
+        "end": 72,
+        "start": 55,
+        "text": "hemodinamicamente"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "Investigação etiológica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.",
+      "original_text": "No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.",
+      "paragrafo": "Impressão",
+      "raw_line": "4. Investigação etiológica | investigação etiológica",
+      "source_span": {
+        "end": 100,
+        "start": 77,
+        "text": "investigação etiológica"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "-Solicito labs - Ag consultoria de cx vascular - Ajusto dese de anticoagulação conforme peso de paciente - Manter membro elevado - Em caso de instabilidade Bipar plantão MEI",
+      "chunk_id": 17,
+      "clinical_category": "Clinical Reasoning",
+      "concepts": [],
+      "concepts_audit": [],
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "-Solicito labs - Ag consultoria de cx vascular - Ajusto dese de anticoagulação conforme peso de paciente - Manter membro elevado - Em caso de instabilidade Bipar plantão MEI",
+      "original_text": "-Solicito labs - Ag consultoria de cx vascular - Ajusto dese de anticoagulação conforme peso de paciente - Manter membro elevado - Em caso de instabilidade Bipar plantão MEI",
+      "paragrafo": "Conduta"
+    }
+  ],
+  "confidence": 0.78,
+  "correlation_id": "da88fd18-109e-5b5b-9bbe-4a80dd21e13a",
+  "created_at": "2026-07-14T00:43:30.064967Z",
+  "document_id": "5b24ad99-7754-5462-8824-7c47e1a9fb0b",
+  "run_id": "ce99814e-2ab7-578c-a8ce-34110b200ddf",
+  "schemaVersion": "1.0.0",
+  "service": "terminology_mapper",
+  "status": "completed"
+}

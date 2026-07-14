@@ -1,0 +1,38 @@
+{
+  "correlation_id": "fb432798-db9d-5916-b418-4ed053233832",
+  "created_at": "2026-07-14T00:48:34.975717Z",
+  "document_id": "4e8a19e0-a56f-56c7-a604-7d71d3279c2c",
+  "errors": [],
+  "input_artifacts": [
+    {
+      "correlation_id": "fb432798-db9d-5916-b418-4ed053233832",
+      "created_at": "2026-07-14T00:48:32.660132Z",
+      "document_id": "4e8a19e0-a56f-56c7-a604-7d71d3279c2c",
+      "run_id": "7e29f53d-7b60-5d56-bc09-e7b87bad99f5",
+      "schema_name": "IngestionResult",
+      "schema_version": "1.0.0",
+      "sha256": "2cf1657cb5d44859ede32af4b30eba3d4815326c0d999ab331ab79e5773df71c",
+      "uri": "file:///Users/nemo/nautilus/startup_services/ebers/mvp-v2/backend/pipe/artifacts/7e29f53d-7b60-5d56-bc09-e7b87bad99f5/ingestion_api/raw_document.v1.json"
+    }
+  ],
+  "output_artifacts": [
+    {
+      "correlation_id": "fb432798-db9d-5916-b418-4ed053233832",
+      "created_at": "2026-07-14T00:48:34.975678Z",
+      "document_id": "4e8a19e0-a56f-56c7-a604-7d71d3279c2c",
+      "run_id": "7e29f53d-7b60-5d56-bc09-e7b87bad99f5",
+      "schema_name": "DocumentPreparationResult",
+      "schema_version": "1.0.0",
+      "sha256": "9e0b377580e6976586eef4032d17e49343bc6511030e69bd3692dfe5852627bf",
+      "uri": "file:///Users/nemo/nautilus/startup_services/ebers/mvp-v2/backend/pipe/artifacts/7e29f53d-7b60-5d56-bc09-e7b87bad99f5/document_preparation/result.v1.json"
+    }
+  ],
+  "run_id": "7e29f53d-7b60-5d56-bc09-e7b87bad99f5",
+  "schemaVersion": "1.0.0",
+  "service": "document_preparation",
+  "status": "completed",
+  "summary": {
+    "blocks": 1,
+    "chunks": 1
+  }
+}

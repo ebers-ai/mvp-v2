@@ -1,0 +1,2522 @@
+{
+  "assertions": [
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 0,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-0-854712",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "dor intensa",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "dor intensa",
+      "source_span": {
+        "end": 76,
+        "start": 65,
+        "text": "dor intensa"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 0,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-0-241443",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "edema",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "edema",
+      "source_span": {
+        "end": 94,
+        "start": 89,
+        "text": "edema"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 0,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-0-458325",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "MIE",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "MIE",
+      "source_span": {
+        "end": 101,
+        "start": 98,
+        "text": "MIE"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 0,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-0-571642",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "início",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "início",
+      "source_span": {
+        "end": 112,
+        "start": 106,
+        "text": "início"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 0,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-0-177880",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "quadro progressivo",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "quadro progressivo",
+      "source_span": {
+        "end": 146,
+        "start": 128,
+        "text": "quadro progressivo"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 0,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-0-400248",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "atendimento",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "atendimento",
+      "source_span": {
+        "end": 60,
+        "start": 49,
+        "text": "atendimento"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 0,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-0-899612",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "paciente",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "paciente",
+      "source_span": {
+        "end": 40,
+        "start": 32,
+        "text": "paciente"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 0,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-0-765384",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "doença atual",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "doença atual",
+      "source_span": {
+        "end": 24,
+        "start": 12,
+        "text": "Doença Atual"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "absent",
+      "certainty": "certain",
+      "chunk_id": 1,
+      "context_confidence": 0.96,
+      "cue_text": "nega",
+      "entity_id": "ent-1-94696",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "dispneia",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "dispneia",
+      "source_span": {
+        "end": 13,
+        "start": 5,
+        "text": "dispneia"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "absent",
+      "certainty": "certain",
+      "chunk_id": 1,
+      "context_confidence": 0.96,
+      "cue_text": "nega",
+      "entity_id": "ent-1-63615",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "dor torácica",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "dor torácica",
+      "source_span": {
+        "end": 27,
+        "start": 15,
+        "text": "dor torácica"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "absent",
+      "certainty": "certain",
+      "chunk_id": 1,
+      "context_confidence": 0.96,
+      "cue_text": "nega",
+      "entity_id": "ent-1-828257",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "queixas",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "queixas",
+      "source_span": {
+        "end": 45,
+        "start": 31,
+        "text": "outras queixas"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "absent",
+      "certainty": "certain",
+      "chunk_id": 1,
+      "context_confidence": 0.96,
+      "cue_text": "nega",
+      "entity_id": "ent-1-26590",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "momento",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "momento",
+      "source_span": {
+        "end": 56,
+        "start": 46,
+        "text": "no momento"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 2,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-2-91894",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "constipação",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "constipação",
+      "source_span": {
+        "end": 103,
+        "start": 82,
+        "text": "quadro de constipação"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 2,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-2-482282",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "internação",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "internação",
+      "source_span": {
+        "end": 77,
+        "start": 59,
+        "text": "internação recente"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 2,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-2-579849",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "ausência de evacuação",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "ausência de evacuação",
+      "source_span": {
+        "end": 28,
+        "start": 7,
+        "text": "ausência de evacuação"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 2,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-2-309990",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "3 dias",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "3 dias",
+      "source_span": {
+        "end": 38,
+        "start": 32,
+        "text": "3 dias"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 3,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-3-740818",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": null,
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": null,
+      "source_span": {},
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 4,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-4-931012",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Trombose venosa profunda",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Trombose venosa profunda",
+      "source_span": {
+        "end": 132,
+        "start": 100,
+        "text": "extensa trombose venosa profunda"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 4,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-4-114891",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Veia femoral comum",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Veia femoral comum",
+      "source_span": {
+        "end": 162,
+        "start": 144,
+        "text": "veia femoral comum"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 4,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-4-734306",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Veia poplítea",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Veia poplítea",
+      "source_span": {
+        "end": 210,
+        "start": 197,
+        "text": "veia poplítea"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 4,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-4-643249",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Eco doppler",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Eco doppler",
+      "source_span": {
+        "end": 64,
+        "start": 49,
+        "text": "Eco doppler MIE"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 4,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-4-224199",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Aspecto ecográfico",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Aspecto ecográfico",
+      "source_span": {
+        "end": 95,
+        "start": 66,
+        "text": "Aspecto ecográfico compatível"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 4,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-4-267943",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "MIE",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "MIE",
+      "source_span": {
+        "end": 46,
+        "start": 43,
+        "text": "MIE"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 4,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-4-800142",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "TVP",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "TVP",
+      "source_span": {
+        "end": 46,
+        "start": 36,
+        "text": "TVP em MIE"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 5,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-5-497880",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "TEP bilateral",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "TEP bilateral",
+      "source_span": {
+        "end": 17,
+        "start": 4,
+        "text": "TEP bilateral"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 5,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-5-500340",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "AngioTC pulmonar",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "AngioTC pulmonar",
+      "source_span": {
+        "end": 36,
+        "start": 20,
+        "text": "AngioTC pulmonar"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 5,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-5-819510",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Defeitos de enchimento",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Defeitos de enchimento",
+      "source_span": {
+        "end": 75,
+        "start": 53,
+        "text": "defeitos de enchimento"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 5,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-5-304063",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Artéria pulmonar principal",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Artéria pulmonar principal",
+      "source_span": {
+        "end": 105,
+        "start": 79,
+        "text": "artéria pulmonar principal"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 5,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-5-209098",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Ramos lobares",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Ramos lobares",
+      "source_span": {
+        "end": 124,
+        "start": 111,
+        "text": "ramos lobares"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 5,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-5-136946",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Identificação",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Identificação",
+      "source_span": {
+        "end": 52,
+        "start": 38,
+        "text": "Identificam-se"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 5,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-5-547419",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Pulmão",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Pulmão",
+      "source_span": {
+        "end": 36,
+        "start": 28,
+        "text": "pulmonar"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 6,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-6-651760",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "trombos segmentares",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "trombos segmentares",
+      "source_span": {
+        "end": 31,
+        "start": 12,
+        "text": "trombos segmentares"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 6,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-6-80358",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "lobo inferior direito",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "lobo inferior direito",
+      "source_span": {
+        "end": 60,
+        "start": 39,
+        "text": "lobo inferior direito"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 7,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-7-778049",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "opacidade",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "opacidade",
+      "source_span": {
+        "end": 53,
+        "start": 14,
+        "text": "opacidade com densidade de partes moles"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 7,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-7-165517",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "densidade",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "densidade",
+      "source_span": {
+        "end": 53,
+        "start": 28,
+        "text": "densidade de partes moles"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 7,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-7-391265",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "arredondada",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "arredondada",
+      "source_span": {
+        "end": 79,
+        "start": 55,
+        "text": "grosseiramente arredonda"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 7,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-7-807068",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "tamanho",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "tamanho",
+      "source_span": {
+        "end": 91,
+        "start": 85,
+        "text": "2,3 cm"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 7,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-7-924137",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "inespecífica",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "inespecífica",
+      "source_span": {
+        "end": 105,
+        "start": 93,
+        "text": "inespecífica"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 8,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-8-789333",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Trombose",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Trombose",
+      "source_span": {
+        "end": 35,
+        "start": 2,
+        "text": "Trombose vasos ilíacos e femorais"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 8,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-8-983048",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "AngioTC",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "AngioTC",
+      "source_span": {
+        "end": 55,
+        "start": 42,
+        "text": "AngioTC 01/11"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 8,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-8-413348",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Trombose parcial subtotal",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Trombose parcial subtotal",
+      "source_span": {
+        "end": 104,
+        "start": 57,
+        "text": "Trombose parcial subtotal da veia cava inferior"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 8,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-8-558612",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Veia cava inferior",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Veia cava inferior",
+      "source_span": {
+        "end": 127,
+        "start": 86,
+        "text": "veia cava inferior (segmento infraRrenal)"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 8,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-8-803687",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Trombose parcial",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Trombose parcial",
+      "source_span": {
+        "end": 173,
+        "start": 128,
+        "text": "Trombose parcial da veia ilíaca comum direita"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 8,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-8-121079",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Veia ilíaca comum",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Veia ilíaca comum",
+      "source_span": {
+        "end": 173,
+        "start": 148,
+        "text": "veia ilíaca comum direita"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 8,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-8-670669",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Segmento infraRrenal",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Segmento infraRrenal",
+      "source_span": {
+        "end": 126,
+        "start": 106,
+        "text": "segmento infraRrenal"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 8,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-8-218241",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Veia femoral",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Veia femoral",
+      "source_span": {
+        "end": 35,
+        "start": 2,
+        "text": "Trombose vasos ilíacos e femorais"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 9,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-9-488169",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Trombose",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Trombose",
+      "source_span": {
+        "end": 67,
+        "start": 2,
+        "text": "Trombose completa dos vasos venosos ilíacos e femorais à esquerda"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 9,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-9-431258",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Vasos venosos",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Vasos venosos",
+      "source_span": {
+        "end": 56,
+        "start": 24,
+        "text": "vasos venosos ilíacos e femorais"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 9,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-9-248732",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Ilíacos",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Ilíacos",
+      "source_span": {
+        "end": 45,
+        "start": 38,
+        "text": "ilíacos"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 9,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-9-831209",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Femorais",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Femorais",
+      "source_span": {
+        "end": 56,
+        "start": 48,
+        "text": "femorais"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 9,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-9-513875",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Completa",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Completa",
+      "source_span": {
+        "end": 19,
+        "start": 11,
+        "text": "completa"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 9,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-9-593200",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "À esquerda",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "À esquerda",
+      "source_span": {
+        "end": 67,
+        "start": 57,
+        "text": "à esquerda"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 9,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-9-808929",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Vasos",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Vasos",
+      "source_span": {
+        "end": 29,
+        "start": 24,
+        "text": "vasos"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 9,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-9-561227",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Venosos",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Venosos",
+      "source_span": {
+        "end": 37,
+        "start": 30,
+        "text": "venosos"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 10,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-10-280557",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Paciente",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Paciente",
+      "source_span": {
+        "end": 17,
+        "start": 9,
+        "text": "paciente"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 10,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-10-27267",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Leito de enfermaria",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Leito de enfermaria",
+      "source_span": {
+        "end": 40,
+        "start": 21,
+        "text": "leito de enfermaria"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 10,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-10-144684",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Desacompanhado",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Desacompanhado",
+      "source_span": {
+        "end": 56,
+        "start": 42,
+        "text": "desacompanhado"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 10,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-10-837901",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Lúcido",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Lúcido",
+      "source_span": {
+        "end": 64,
+        "start": 58,
+        "text": "lúcido"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 10,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-10-963076",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Orientado",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Orientado",
+      "source_span": {
+        "end": 76,
+        "start": 67,
+        "text": "orientado"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 10,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-10-721402",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Eupneico",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Eupneico",
+      "source_span": {
+        "end": 86,
+        "start": 78,
+        "text": "eupneico"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 10,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-10-886079",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Ar ambiente",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Ar ambiente",
+      "source_span": {
+        "end": 101,
+        "start": 90,
+        "text": "ar ambiente"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 11,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-11-352639",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Edema",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Edema",
+      "source_span": {
+        "end": 47,
+        "start": 38,
+        "text": "edema MIE"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 11,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-11-393570",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Lesões eritematosas",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Lesões eritematosas",
+      "source_span": {
+        "end": 76,
+        "start": 57,
+        "text": "lesões eritematosas"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 11,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-11-56909",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Pé esquerdo",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Pé esquerdo",
+      "source_span": {
+        "end": 91,
+        "start": 80,
+        "text": "pé esquerdo"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 11,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-11-611322",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Região plantar",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Região plantar",
+      "source_span": {
+        "end": 111,
+        "start": 97,
+        "text": "região plantar"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 11,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-11-287959",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Melhora importante",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Melhora importante",
+      "source_span": {
+        "end": 34,
+        "start": 16,
+        "text": "melhora importante"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 11,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-11-934739",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Paciente",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Paciente",
+      "source_span": {
+        "end": 8,
+        "start": 0,
+        "text": "Paciente"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 11,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-11-322996",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Direita",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Direita",
+      "source_span": {
+        "end": 121,
+        "start": 114,
+        "text": "direita"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 11,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-11-131765",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Relata",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Relata",
+      "source_span": {
+        "end": 56,
+        "start": 50,
+        "text": "Relata"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 12,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-12-740818",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": null,
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": null,
+      "source_span": {},
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 13,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-13-556308",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "BEG",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "BEG",
+      "source_span": {
+        "end": 3,
+        "start": 0,
+        "text": "BEG"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 13,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-13-710838",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "LOC",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "LOC",
+      "source_span": {
+        "end": 8,
+        "start": 5,
+        "text": "LOC"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 13,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-13-573252",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "mucosas hipocoradas",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "mucosas hipocoradas",
+      "source_span": {
+        "end": 29,
+        "start": 10,
+        "text": "mucosas hipocoradas"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 13,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-13-657933",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "afebril",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "afebril",
+      "source_span": {
+        "end": 38,
+        "start": 31,
+        "text": "afebril"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 13,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-13-911882",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "eupneico",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "eupneico",
+      "source_span": {
+        "end": 97,
+        "start": 89,
+        "text": "eupneico"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 13,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-13-744152",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "distendido",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "distendido",
+      "source_span": {
+        "end": 172,
+        "start": 154,
+        "text": "Abdome: distendido"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 13,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-13-849984",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "edemaciado",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "edemaciado",
+      "source_span": {
+        "end": 255,
+        "start": 230,
+        "text": "MIE aqeucido e edemaciado"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 13,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-13-657139",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "pulso pedioso palpável",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "pulso pedioso palpável",
+      "source_span": {
+        "end": 345,
+        "start": 323,
+        "text": "pulso pedioso palpável"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 14,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-14-790111",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Edema",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Edema",
+      "source_span": {
+        "end": 41,
+        "start": 24,
+        "text": "edema assimétrico"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 14,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-14-345948",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Assimétrico",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Assimétrico",
+      "source_span": {
+        "end": 41,
+        "start": 30,
+        "text": "assimétrico"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 14,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-14-287791",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "MMII",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "MMII",
+      "source_span": {
+        "end": 49,
+        "start": 45,
+        "text": "MMII"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 14,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-14-934739",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Paciente",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Paciente",
+      "source_span": {
+        "end": 8,
+        "start": 0,
+        "text": "Paciente"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 14,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-14-952727",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Interna",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Interna",
+      "source_span": {
+        "end": 16,
+        "start": 9,
+        "text": "interna"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 14,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-14-120721",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Devido",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Devido",
+      "source_span": {
+        "end": 23,
+        "start": 17,
+        "text": "devido"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 14,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-14-490995",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Em",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Em",
+      "source_span": {
+        "end": 28,
+        "start": 26,
+        "text": "em"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 14,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-14-612650",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Edema",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Edema",
+      "source_span": {
+        "end": 29,
+        "start": 24,
+        "text": "edema"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 15,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-15-660548",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "TVP",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "TVP",
+      "source_span": {
+        "end": 29,
+        "start": 11,
+        "text": "TVP extenso de MIE"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 15,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-15-284075",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "TEP",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "TEP",
+      "source_span": {
+        "end": 60,
+        "start": 39,
+        "text": "TEP extenso bilateral"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 15,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-15-979122",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "trombose",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "trombose",
+      "source_span": {
+        "end": 88,
+        "start": 63,
+        "text": "trombose de vasos ilíacos"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 15,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-15-981780",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "MIE",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "MIE",
+      "source_span": {
+        "end": 29,
+        "start": 26,
+        "text": "MIE"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 15,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-15-159874",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "ilíacos",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "ilíacos",
+      "source_span": {
+        "end": 88,
+        "start": 75,
+        "text": "vasos ilíacos"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 15,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-15-322463",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "extenso",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "extenso",
+      "source_span": {
+        "end": 60,
+        "start": 43,
+        "text": "extenso bilateral"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 16,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-16-638382",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Anticoagulação",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Anticoagulação",
+      "source_span": {
+        "end": 35,
+        "start": 15,
+        "text": "anticoagulação plena"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 16,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-16-851964",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Estável clínica",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Estável clínica",
+      "source_span": {
+        "end": 52,
+        "start": 37,
+        "text": "estável clínica"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 16,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-16-581197",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Hemodinâmica",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Hemodinâmica",
+      "source_span": {
+        "end": 72,
+        "start": 55,
+        "text": "hemodinamicamente"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 16,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-16-480370",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": "Investigação etiológica",
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": "Investigação etiológica",
+      "source_span": {
+        "end": 100,
+        "start": 77,
+        "text": "investigação etiológica"
+      },
+      "temporality": "current"
+    },
+    {
+      "assertion_status": "present",
+      "certainty": "certain",
+      "chunk_id": 17,
+      "context_confidence": 0.86,
+      "cue_text": null,
+      "entity_id": "ent-17-740818",
+      "experiencer": "patient",
+      "fhir_mapping": {
+        "disabled": true,
+        "reason": "FHIR mapping temporarily disabled at assertion_detection layer",
+        "resource_type": null,
+        "status_hint": null,
+        "verification_hint": null
+      },
+      "normalized_text": null,
+      "requires_human_review": false,
+      "review_reason": null,
+      "source_concept": null,
+      "source_span": {},
+      "temporality": "current"
+    }
+  ],
+  "confidence": 0.84,
+  "correlation_id": "96c18276-7b98-5c0d-8bcb-fe678fc0f12f",
+  "created_at": "2026-07-14T00:44:44.930289Z",
+  "document_id": "5b24ad99-7754-5462-8824-7c47e1a9fb0b",
+  "run_id": "a0e49853-5697-5728-b09e-a9b6af2ee95d",
+  "schemaVersion": "1.0.0",
+  "service": "ai_extraction",
+  "status": "completed"
+}

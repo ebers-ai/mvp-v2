@@ -1,0 +1,263 @@
+{
+  "anonymized_document": {
+    "phi_map": {},
+    "text": "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo. Nega dispneia, dor torácica ou outras queixas no momento. Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação. Realizou viagem de voo recente para visitar a mãe internada nesta instituição.\n# Tromboses pós viagem aérea- a/e\n# TVP em MIE\n> Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea.\n# TEP bilateral\n> AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda. Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica.\n# Trombose vasos ilíacos e femorais a E\n> AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda.\nEncontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente. Paciente relata melhora importante de edema MIE. Relata lesões eritematosas em pé esquerdo e em região plantar a direita. Nega prurido associado, nega episódios semelhantes prévios, nega traumas.\nBEG, LOC, mucosas hipocoradas, afebril\nSV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA\nAP: MVUD, SRA\nAC: RR 2T BNF\nABD: distendido, RHA+, sem dor à palpação\nExt: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável\nPaciente interna devido edema assimétrico em MMII. Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais. No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.\n-Solicito labs\n- Ag consultoria de cx vascular\n- Ajusto dese de anticoagulação conforme peso de paciente\n- Manter membro elevado\n- Em caso de instabilidade Bipar plantão MEI"
+  },
+  "chunks": [
+    {
+      "anon": "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo .",
+      "error": null,
+      "id": 0,
+      "normalized": "",
+      "paragrafo": "HDA",
+      "raw": [
+        "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo. Nega dispneia, dor torácica ou outras queixas no momento. Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação. Realizou viagem de voo recente para visitar a mãe internada nesta instituição."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Nega dispneia, dor torácica ou outras queixas no momento .",
+      "error": null,
+      "id": 1,
+      "normalized": "",
+      "paragrafo": "HDA",
+      "raw": [
+        "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo. Nega dispneia, dor torácica ou outras queixas no momento. Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação. Realizou viagem de voo recente para visitar a mãe internada nesta instituição."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação .",
+      "error": null,
+      "id": 2,
+      "normalized": "",
+      "paragrafo": "HDA",
+      "raw": [
+        "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo. Nega dispneia, dor torácica ou outras queixas no momento. Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação. Realizou viagem de voo recente para visitar a mãe internada nesta instituição."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Realizou viagem de voo recente para visitar a mãe internada nesta instituição.",
+      "error": null,
+      "id": 3,
+      "normalized": "",
+      "paragrafo": "HDA",
+      "raw": [
+        "HDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo. Nega dispneia, dor torácica ou outras queixas no momento. Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação. Realizou viagem de voo recente para visitar a mãe internada nesta instituição."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "# Tromboses pós viagem aérea- a/e # TVP em MIE > Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea",
+      "error": null,
+      "id": 4,
+      "normalized": "",
+      "paragrafo": "ATUAL",
+      "raw": [
+        "# Tromboses pós viagem aérea- a/e",
+        "# TVP em MIE",
+        "> Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea.",
+        "# TEP bilateral",
+        "> AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda. Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica.",
+        "# Trombose vasos ilíacos e femorais a E",
+        "> AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": ". # TEP bilateral > AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda",
+      "error": null,
+      "id": 5,
+      "normalized": "",
+      "paragrafo": "ATUAL",
+      "raw": [
+        "# Tromboses pós viagem aérea- a/e",
+        "# TVP em MIE",
+        "> Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea.",
+        "# TEP bilateral",
+        "> AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda. Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica.",
+        "# Trombose vasos ilíacos e femorais a E",
+        "> AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": ". Também há trombos segmentares para o lobo inferior direito .",
+      "error": null,
+      "id": 6,
+      "normalized": "",
+      "paragrafo": "ATUAL",
+      "raw": [
+        "# Tromboses pós viagem aérea- a/e",
+        "# TVP em MIE",
+        "> Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea.",
+        "# TEP bilateral",
+        "> AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda. Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica.",
+        "# Trombose vasos ilíacos e femorais a E",
+        "> AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica .",
+      "error": null,
+      "id": 7,
+      "normalized": "",
+      "paragrafo": "ATUAL",
+      "raw": [
+        "# Tromboses pós viagem aérea- a/e",
+        "# TVP em MIE",
+        "> Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea.",
+        "# TEP bilateral",
+        "> AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda. Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica.",
+        "# Trombose vasos ilíacos e femorais a E",
+        "> AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "# Trombose vasos ilíacos e femorais a E > AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita",
+      "error": null,
+      "id": 8,
+      "normalized": "",
+      "paragrafo": "ATUAL",
+      "raw": [
+        "# Tromboses pós viagem aérea- a/e",
+        "# TVP em MIE",
+        "> Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea.",
+        "# TEP bilateral",
+        "> AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda. Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica.",
+        "# Trombose vasos ilíacos e femorais a E",
+        "> AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": ". Trombose completa dos vasos venosos ilíacos e femorais à esquerda.",
+      "error": null,
+      "id": 9,
+      "normalized": "",
+      "paragrafo": "ATUAL",
+      "raw": [
+        "# Tromboses pós viagem aérea- a/e",
+        "# TVP em MIE",
+        "> Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea.",
+        "# TEP bilateral",
+        "> AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda. Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica.",
+        "# Trombose vasos ilíacos e femorais a E",
+        "> AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente .",
+      "error": null,
+      "id": 10,
+      "normalized": "",
+      "paragrafo": "Subjetivo",
+      "raw": [
+        "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente. Paciente relata melhora importante de edema MIE. Relata lesões eritematosas em pé esquerdo e em região plantar a direita. Nega prurido associado, nega episódios semelhantes prévios, nega traumas."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Paciente relata melhora importante de edema MIE . Relata lesões eritematosas em pé esquerdo e em região plantar a direita .",
+      "error": null,
+      "id": 11,
+      "normalized": "",
+      "paragrafo": "Subjetivo",
+      "raw": [
+        "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente. Paciente relata melhora importante de edema MIE. Relata lesões eritematosas em pé esquerdo e em região plantar a direita. Nega prurido associado, nega episódios semelhantes prévios, nega traumas."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Nega prurido associado, nega episódios semelhantes prévios, nega traumas.",
+      "error": null,
+      "id": 12,
+      "normalized": "",
+      "paragrafo": "Subjetivo",
+      "raw": [
+        "Encontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente. Paciente relata melhora importante de edema MIE. Relata lesões eritematosas em pé esquerdo e em região plantar a direita. Nega prurido associado, nega episódios semelhantes prévios, nega traumas."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "BEG, LOC, mucosas hipocoradas, afebril SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA AP: MVUD, SRA AC: RR 2T BNF ABD: distendido, RHA+, sem dor à palpação Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável",
+      "error": null,
+      "id": 13,
+      "normalized": "",
+      "paragrafo": "Objetivo",
+      "raw": [
+        "BEG, LOC, mucosas hipocoradas, afebril",
+        "SV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA",
+        "AP: MVUD, SRA",
+        "AC: RR 2T BNF",
+        "ABD: distendido, RHA+, sem dor à palpação",
+        "Ext: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável"
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Paciente interna devido edema assimétrico em MMII .",
+      "error": null,
+      "id": 14,
+      "normalized": "",
+      "paragrafo": "Impressão",
+      "raw": [
+        "Paciente interna devido edema assimétrico em MMII. Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais. No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais .",
+      "error": null,
+      "id": 15,
+      "normalized": "",
+      "paragrafo": "Impressão",
+      "raw": [
+        "Paciente interna devido edema assimétrico em MMII. Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais. No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica.",
+      "error": null,
+      "id": 16,
+      "normalized": "",
+      "paragrafo": "Impressão",
+      "raw": [
+        "Paciente interna devido edema assimétrico em MMII. Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais. No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "-Solicito labs - Ag consultoria de cx vascular - Ajusto dese de anticoagulação conforme peso de paciente - Manter membro elevado - Em caso de instabilidade Bipar plantão MEI",
+      "error": null,
+      "id": 17,
+      "normalized": "",
+      "paragrafo": "Conduta",
+      "raw": [
+        "-Solicito labs",
+        "- Ag consultoria de cx vascular",
+        "- Ajusto dese de anticoagulação conforme peso de paciente",
+        "- Manter membro elevado",
+        "- Em caso de instabilidade Bipar plantão MEI"
+      ],
+      "status": "segmented"
+    }
+  ],
+  "confidence": 0.9,
+  "correlation_id": "96c18276-7b98-5c0d-8bcb-fe678fc0f12f",
+  "created_at": "2026-07-14T00:44:09.700496Z",
+  "document_id": "5b24ad99-7754-5462-8824-7c47e1a9fb0b",
+  "prepared_document": {
+    "block_count": 6,
+    "source_text_sha256": "1a15aa92eae97bd0007c46c158f847d1ce811fc5b73c194876978b05cef31c1c"
+  },
+  "run_id": "a0e49853-5697-5728-b09e-a9b6af2ee95d",
+  "schemaVersion": "1.0.0",
+  "service": "document_preparation",
+  "status": "completed"
+}

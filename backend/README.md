@@ -1,6 +1,6 @@
 # backend
 
-Django project for backend services.
+Django project for backend services and workflow orchestration.
 
 Structure:
 
@@ -10,9 +10,10 @@ backend/
   core/
     settings.py
     urls.py
-  control_review/
+  workflow/
     models.py
     admin.py
+    runner.py
     urls.py
 ```
 
@@ -22,11 +23,26 @@ Local commands:
 cd backend
 python manage.py migrate
 python manage.py createsuperuser
-python manage.py runserver 8001
+python manage.py runserver
 ```
 
 Health check:
 
 ```bash
-curl http://127.0.0.1:8001/control-review/health/
+curl http://127.0.0.1:8000/workflow/health/
 ```
+
+Start a service-orchestrated run:
+
+```bash
+curl -X POST http://127.0.0.1:8000/workflow/runs/ \
+  -H 'Content-Type: application/json' \
+  -d '{"text":"Paciente refere dor abdominal. Nega febre.","session_id":"demo"}'
+```
+
+The workflow app coordinates the nine Cloud Run packages through HTTP when
+`PIPE_SERVICE_<SERVICE>_URL` is configured. Without those URLs it uses the local
+FastAPI apps directly, which keeps development and tests self-contained.
+
+Artifacts are referenced by `ArtifactReference` and stored under
+`PIPE_ARTIFACT_ROOT` or `pipe/artifacts` by default.

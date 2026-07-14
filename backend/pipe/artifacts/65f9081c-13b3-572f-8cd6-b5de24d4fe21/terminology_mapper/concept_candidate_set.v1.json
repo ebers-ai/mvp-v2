@@ -1,0 +1,2379 @@
+{
+  "concept_candidates": [
+    {
+      "alternatives": [],
+      "anon": "Bruna Moreira, 58 anos Henrique Lima DI EMER 16/05 | DI MEI 17/05",
+      "chunk_id": 0,
+      "clinical_category": "Non-Clinical",
+      "concepts": [],
+      "concepts_audit": [],
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Bruna Moreira, 58 anos Henrique Lima DI EMER 16/05 | DI MEI 17/05",
+      "original_text": "Bruna Moreira, 58 anos Henrique Lima DI EMER 16/05 | DI MEI 17/05",
+      "paragrafo": "Medicina Interna"
+    },
+    {
+      "alternatives": [],
+      "anon": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "DPOC",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "original_text": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "paragrafo": "Prévio",
+      "raw_line": "1. DPOC | DPOC GOLD 3",
+      "source_span": {
+        "end": 13,
+        "start": 2,
+        "text": "DPOC GOLD 3"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "Espirometria",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "original_text": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "paragrafo": "Prévio",
+      "raw_line": "2. Espirometria | Espirometria 2024",
+      "source_span": {
+        "end": 33,
+        "start": 16,
+        "text": "Espirometria 2024"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "VEF1",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "original_text": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "paragrafo": "Prévio",
+      "raw_line": "3. VEF1 | VEF1 42%",
+      "source_span": {
+        "end": 43,
+        "start": 35,
+        "text": "VEF1 42%"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "Exacerbações",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "original_text": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "paragrafo": "Prévio",
+      "raw_line": "4. Exacerbações | Duas exacerbações no último ano",
+      "source_span": {
+        "end": 77,
+        "start": 46,
+        "text": "Duas exacerbações no último ano"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "Tabagismo",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "original_text": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "paragrafo": "Prévio",
+      "raw_line": "5. Tabagismo | Tabagismo ativo",
+      "source_span": {
+        "end": 115,
+        "start": 100,
+        "text": "Tabagismo ativo"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "Carga tabágica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "original_text": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "paragrafo": "Prévio",
+      "raw_line": "6. Carga tabágica | Carga tabágica estimada em 60 maços-ano",
+      "source_span": {
+        "end": 157,
+        "start": 118,
+        "text": "Carga tabágica estimada em 60 maços-ano"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "HAS",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "original_text": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "paragrafo": "Prévio",
+      "raw_line": "7. HAS | HAS",
+      "source_span": {
+        "end": 163,
+        "start": 160,
+        "text": "HAS"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "Etilismo",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "original_text": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "paragrafo": "Prévio",
+      "raw_line": "8. Etilismo | Etilismo eventual",
+      "source_span": {
+        "end": 319,
+        "start": 302,
+        "text": "Etilismo eventual"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "CA DE PULMÃO",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "original_text": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "paragrafo": "Prévio",
+      "raw_line": "1. CA DE PULMÃO | CA DE PULMÃO  ",
+      "source_span": {
+        "end": 28,
+        "start": 16,
+        "text": "CA DE PULMÃO"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "Internação",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "original_text": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "paragrafo": "Prévio",
+      "raw_line": "2. Internação | Internação em 08/2025  ",
+      "source_span": {
+        "end": 52,
+        "start": 31,
+        "text": "Internação em 08/2025"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "Exacerbação",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "original_text": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "paragrafo": "Prévio",
+      "raw_line": "3. Exacerbação | exacerbação de DPOC  ",
+      "source_span": {
+        "end": 76,
+        "start": 57,
+        "text": "exacerbação de DPOC"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "DPOC",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "original_text": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "paragrafo": "Prévio",
+      "raw_line": "4. DPOC | DPOC  ",
+      "source_span": {
+        "end": 76,
+        "start": 72,
+        "text": "DPOC"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "Pneumonia comunitária",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "original_text": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "paragrafo": "Prévio",
+      "raw_line": "5. Pneumonia comunitária | pneumonia comunitária  ",
+      "source_span": {
+        "end": 110,
+        "start": 89,
+        "text": "pneumonia comunitária"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "08/2025",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "original_text": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "paragrafo": "Prévio",
+      "raw_line": "6. 08/2025 | 08/2025  ",
+      "source_span": {
+        "end": 52,
+        "start": 45,
+        "text": "08/2025"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "Associada",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "original_text": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "paragrafo": "Prévio",
+      "raw_line": "7. Associada | associada  ",
+      "source_span": {
+        "end": 86,
+        "start": 77,
+        "text": "associada"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "Henrique Lima",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "original_text": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "paragrafo": "Prévio",
+      "raw_line": "8. Henrique Lima | Henrique Lima",
+      "source_span": {
+        "end": 15,
+        "start": 2,
+        "text": "Henrique Lima"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "dispneia",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "original_text": "HDA conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "paragrafo": "Hemorragia Digestiva Alta",
+      "raw_line": "1. dispneia | \"piora da dispneia habitual\"",
+      "source_span": {
+        "end": 93,
+        "start": 67,
+        "text": "piora da dispneia habitual"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "escarro",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "original_text": "HDA conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "paragrafo": "Hemorragia Digestiva Alta",
+      "raw_line": "2. escarro | \"mudança da coloração do escarro\"",
+      "source_span": {
+        "end": 184,
+        "start": 153,
+        "text": "mudança da coloração do escarro"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "tosse produtiva",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "original_text": "HDA conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "paragrafo": "Hemorragia Digestiva Alta",
+      "raw_line": "3. tosse produtiva | \"tosse produtiva\"",
+      "source_span": {
+        "end": 231,
+        "start": 216,
+        "text": "tosse produtiva"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "febre",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "original_text": "HDA conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "paragrafo": "Hemorragia Digestiva Alta",
+      "raw_line": "4. febre | \"febre não aferida\"",
+      "source_span": {
+        "end": 251,
+        "start": 234,
+        "text": "febre não aferida"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "volume do escarro",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "original_text": "HDA conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "paragrafo": "Hemorragia Digestiva Alta",
+      "raw_line": "5. volume do escarro | \"aumento do volume e mudança da coloração do escarro\"",
+      "source_span": {
+        "end": 184,
+        "start": 133,
+        "text": "aumento do volume e mudança da coloração do escarro"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "história da doença atual",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "original_text": "HDA conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "paragrafo": "Hemorragia Digestiva Alta",
+      "raw_line": "6. história da doença atual | \"História da Doença Atual\"",
+      "source_span": {
+        "end": 24,
+        "start": 0,
+        "text": "História da Doença Atual"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "prontuário",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "original_text": "HDA conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "paragrafo": "Hemorragia Digestiva Alta",
+      "raw_line": "7. prontuário | \"conforme prontuário\"",
+      "source_span": {
+        "end": 44,
+        "start": 25,
+        "text": "conforme prontuário"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "Bruna Moreira",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "original_text": "HDA conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "paragrafo": "Hemorragia Digestiva Alta",
+      "raw_line": "8. Bruna Moreira | \"Bruna Moreira\"",
+      "source_span": {
+        "end": 59,
+        "start": 46,
+        "text": "Bruna Moreira"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "chunk_id": 4,
+      "clinical_category": "Clinical",
+      "concept": "dispneia",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "original_text": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "paragrafo": "Hemorragia Digestiva Alta",
+      "raw_line": "1. dispneia | \"dispneia em repouso\"",
+      "source_span": {
+        "end": 49,
+        "start": 30,
+        "text": "dispneia em repouso"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "chunk_id": 4,
+      "clinical_category": "Clinical",
+      "concept": "dificuldade para completar frases",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "original_text": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "paragrafo": "Hemorragia Digestiva Alta",
+      "raw_line": "2. dificuldade para completar frases | \"dificuldade para completar frases\"",
+      "source_span": {
+        "end": 85,
+        "start": 52,
+        "text": "dificuldade para completar frases"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "chunk_id": 4,
+      "clinical_category": "Clinical",
+      "concept": "dor torácica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "original_text": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "paragrafo": "Hemorragia Digestiva Alta",
+      "raw_line": "3. dor torácica | \"dor torácica típica\"",
+      "source_span": {
+        "end": 112,
+        "start": 93,
+        "text": "dor torácica típica"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "chunk_id": 4,
+      "clinical_category": "Clinical",
+      "concept": "hemoptise",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "original_text": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "paragrafo": "Hemorragia Digestiva Alta",
+      "raw_line": "4. hemoptise | \"hemoptise\"",
+      "source_span": {
+        "end": 123,
+        "start": 114,
+        "text": "hemoptise"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "chunk_id": 4,
+      "clinical_category": "Clinical",
+      "concept": "síncope",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "original_text": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "paragrafo": "Hemorragia Digestiva Alta",
+      "raw_line": "5. síncope | \"síncope\"",
+      "source_span": {
+        "end": 132,
+        "start": 125,
+        "text": "síncope"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "chunk_id": 4,
+      "clinical_category": "Clinical",
+      "concept": "edema",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "original_text": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "paragrafo": "Hemorragia Digestiva Alta",
+      "raw_line": "6. edema | \"edema de MMII\"",
+      "source_span": {
+        "end": 149,
+        "start": 136,
+        "text": "edema de MMII"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "chunk_id": 4,
+      "clinical_category": "Clinical",
+      "concept": "MMII",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "original_text": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "paragrafo": "Hemorragia Digestiva Alta",
+      "raw_line": "7. MMII | \"MMII\"",
+      "source_span": {
+        "end": 149,
+        "start": 145,
+        "text": "MMII"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "chunk_id": 4,
+      "clinical_category": "Clinical",
+      "concept": "evolução clínica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "original_text": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "paragrafo": "Hemorragia Digestiva Alta",
+      "raw_line": "8. evolução clínica | \"Evoluiu nas últimas 24h\"",
+      "source_span": {
+        "end": 25,
+        "start": 2,
+        "text": "Evoluiu nas últimas 24h"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "Exacerbação infecciosa de DPOC",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "original_text": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "paragrafo": "Atual",
+      "raw_line": "1. Exacerbação infecciosa de DPOC | Exacerbação infecciosa de DPOC  ",
+      "source_span": {
+        "end": 32,
+        "start": 2,
+        "text": "Exacerbação infecciosa de DPOC"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "Dispneia",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "original_text": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "paragrafo": "Atual",
+      "raw_line": "2. Dispneia | Aumento de dispneia  ",
+      "source_span": {
+        "end": 54,
+        "start": 35,
+        "text": "Aumento de dispneia"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "Escarro",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "original_text": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "paragrafo": "Atual",
+      "raw_line": "3. Escarro | volume e purulência do escarro  ",
+      "source_span": {
+        "end": 86,
+        "start": 56,
+        "text": "volume e purulência do escarro"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "Antibióticos (ATB)",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "original_text": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "paragrafo": "Atual",
+      "raw_line": "4. Antibióticos (ATB) | Em ATB  ",
+      "source_span": {
+        "end": 95,
+        "start": 89,
+        "text": "Em ATB"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "Corticoterapia sistêmica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "original_text": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "paragrafo": "Atual",
+      "raw_line": "5. Corticoterapia sistêmica | corticoterapia sistêmica  ",
+      "source_span": {
+        "end": 122,
+        "start": 98,
+        "text": "corticoterapia sistêmica"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "CURB-65",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "original_text": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "paragrafo": "Atual",
+      "raw_line": "6. CURB-65 | CURB-65: 1  ",
+      "source_span": {
+        "end": 176,
+        "start": 166,
+        "text": "CURB-65: 1"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "Insuficiência respiratória aguda hipoxêmica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "original_text": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "paragrafo": "Atual",
+      "raw_line": "7. Insuficiência respiratória aguda hipoxêmica | Insuficiência respiratória aguda hipoxêmica  ",
+      "source_span": {
+        "end": 247,
+        "start": 204,
+        "text": "Insuficiência respiratória aguda hipoxêmica"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "O2 suplementar",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "original_text": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "paragrafo": "Atual",
+      "raw_line": "8. O2 suplementar | Em O2 suplementar",
+      "source_span": {
+        "end": 299,
+        "start": 282,
+        "text": "Em O2 suplementar"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "dispneia",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "original_text": "S: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "1. dispneia | \"dispneia\"",
+      "source_span": {
+        "end": 109,
+        "start": 101,
+        "text": "dispneia"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "tosse",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "original_text": "S: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "2. tosse | \"tosse\"",
+      "source_span": {
+        "end": 128,
+        "start": 123,
+        "text": "tosse"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "tratamento",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "original_text": "S: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "3. tratamento | \"tratamento\"",
+      "source_span": {
+        "end": 154,
+        "start": 144,
+        "text": "tratamento"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "enfermaria",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "original_text": "S: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "4. enfermaria | \"enfermaria\"",
+      "source_span": {
+        "end": 56,
+        "start": 46,
+        "text": "enfermaria"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "melhora",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "original_text": "S: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "5. melhora | \"melhora\"",
+      "source_span": {
+        "end": 89,
+        "start": 82,
+        "text": "melhora"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "desacompanhado",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "original_text": "S: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "6. desacompanhado | \"desacompanhado\"",
+      "source_span": {
+        "end": 72,
+        "start": 58,
+        "text": "desacompanhado"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "parcial",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "original_text": "S: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "7. parcial | \"parcial\"",
+      "source_span": {
+        "end": 97,
+        "start": 90,
+        "text": "parcial"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "concept": "início",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "original_text": "S: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "8. início | \"início\"",
+      "source_span": {
+        "end": 140,
+        "start": 134,
+        "text": "início"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "expectoração",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "original_text": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "1. expectoração | expectoração amarelada  ",
+      "source_span": {
+        "end": 29,
+        "start": 7,
+        "text": "expectoração amarelada"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "febre",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "original_text": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "2. febre | febre  ",
+      "source_span": {
+        "end": 62,
+        "start": 57,
+        "text": "febre"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "dor torácica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "original_text": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "3. dor torácica | dor torácica  ",
+      "source_span": {
+        "end": 76,
+        "start": 64,
+        "text": "dor torácica"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "hemoptise",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "original_text": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "4. hemoptise | hemoptise  ",
+      "source_span": {
+        "end": 87,
+        "start": 78,
+        "text": "hemoptise"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "diurese",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "original_text": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "5. diurese | Diurese  ",
+      "source_span": {
+        "end": 115,
+        "start": 108,
+        "text": "Diurese"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "evacuações",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "original_text": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "6. evacuações | evacuações preservadas  ",
+      "source_span": {
+        "end": 140,
+        "start": 118,
+        "text": "evacuações preservadas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "queixas",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "original_text": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "7. queixas | outras queixas  ",
+      "source_span": {
+        "end": 105,
+        "start": 91,
+        "text": "outras queixas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "quantidade",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "original_text": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "8. quantidade | menor quantidade",
+      "source_span": {
+        "end": 49,
+        "start": 33,
+        "text": "menor quantidade"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Aceitando dieta VO . Deambula até o banheiro com dispneia leve.",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "dieta VO",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Aceitando dieta VO . Deambula até o banheiro com dispneia leve.",
+      "original_text": "Aceitando dieta VO . Deambula até o banheiro com dispneia leve.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "1. dieta VO | dieta VO  ",
+      "source_span": {
+        "end": 18,
+        "start": 10,
+        "text": "dieta VO"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Aceitando dieta VO . Deambula até o banheiro com dispneia leve.",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "deambula",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Aceitando dieta VO . Deambula até o banheiro com dispneia leve.",
+      "original_text": "Aceitando dieta VO . Deambula até o banheiro com dispneia leve.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "2. deambula | Deambula  ",
+      "source_span": {
+        "end": 29,
+        "start": 21,
+        "text": "Deambula"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Aceitando dieta VO . Deambula até o banheiro com dispneia leve.",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "banheiro",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Aceitando dieta VO . Deambula até o banheiro com dispneia leve.",
+      "original_text": "Aceitando dieta VO . Deambula até o banheiro com dispneia leve.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "3. banheiro | banheiro  ",
+      "source_span": {
+        "end": 44,
+        "start": 36,
+        "text": "banheiro"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Aceitando dieta VO . Deambula até o banheiro com dispneia leve.",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "dispneia leve",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Aceitando dieta VO . Deambula até o banheiro com dispneia leve.",
+      "original_text": "Aceitando dieta VO . Deambula até o banheiro com dispneia leve.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "4. dispneia leve | dispneia leve",
+      "source_span": {
+        "end": 62,
+        "start": 49,
+        "text": "dispneia leve"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min AR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento ACV: RR 2T SS ABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "Pressão Arterial Sistólica",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Aparelho Respiratório",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min Aparelho Respiratório: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "original_text": "O REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min AR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento ACV: RR 2T SS ABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "paragrafo": "Objetivo",
+      "raw_line": "1. Pressão Arterial Sistólica | PAS 115-140  ",
+      "source_span": {
+        "end": 40,
+        "start": 29,
+        "text": "PAS 115-140"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min AR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento ACV: RR 2T SS ABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "Pressão Arterial Diastólica",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Aparelho Respiratório",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min Aparelho Respiratório: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "original_text": "O REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min AR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento ACV: RR 2T SS ABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "paragrafo": "Objetivo",
+      "raw_line": "2. Pressão Arterial Diastólica | PAD 65-85  ",
+      "source_span": {
+        "end": 52,
+        "start": 43,
+        "text": "PAD 65-85"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min AR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento ACV: RR 2T SS ABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "Frequência Cardíaca",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Aparelho Respiratório",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min Aparelho Respiratório: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "original_text": "O REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min AR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento ACV: RR 2T SS ABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "paragrafo": "Objetivo",
+      "raw_line": "3. Frequência Cardíaca | FC 82-104  ",
+      "source_span": {
+        "end": 64,
+        "start": 55,
+        "text": "FC 82-104"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min AR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento ACV: RR 2T SS ABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "Frequência Respiratória",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Aparelho Respiratório",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min Aparelho Respiratório: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "original_text": "O REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min AR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento ACV: RR 2T SS ABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "paragrafo": "Objetivo",
+      "raw_line": "4. Frequência Respiratória | FR 20-26  ",
+      "source_span": {
+        "end": 75,
+        "start": 67,
+        "text": "FR 20-26"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min AR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento ACV: RR 2T SS ABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "Temperatura Axilar",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Aparelho Respiratório",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min Aparelho Respiratório: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "original_text": "O REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min AR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento ACV: RR 2T SS ABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "paragrafo": "Objetivo",
+      "raw_line": "5. Temperatura Axilar | TAx máx 37,4  ",
+      "source_span": {
+        "end": 90,
+        "start": 78,
+        "text": "TAx máx 37,4"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min AR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento ACV: RR 2T SS ABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "Saturação de Oxigênio",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Aparelho Respiratório",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min Aparelho Respiratório: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "original_text": "O REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min AR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento ACV: RR 2T SS ABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "paragrafo": "Objetivo",
+      "raw_line": "6. Saturação de Oxigênio | Sat O2 90-94%  ",
+      "source_span": {
+        "end": 106,
+        "start": 93,
+        "text": "Sat O2 90-94%"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min AR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento ACV: RR 2T SS ABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "Murmúrio Vesicular",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Aparelho Respiratório",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min Aparelho Respiratório: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "original_text": "O REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min AR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento ACV: RR 2T SS ABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "paragrafo": "Objetivo",
+      "raw_line": "7. Murmúrio Vesicular | MV globalmente diminuído  ",
+      "source_span": {
+        "end": 167,
+        "start": 143,
+        "text": "MV globalmente diminuído"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min AR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento ACV: RR 2T SS ABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "Escala de Coma de Glasgow",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Aparelho Respiratório",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min Aparelho Respiratório: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "original_text": "O REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min AR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento ACV: RR 2T SS ABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "paragrafo": "Objetivo",
+      "raw_line": "8. Escala de Coma de Glasgow | Glasgow 15",
+      "source_span": {
+        "end": 494,
+        "start": 484,
+        "text": "Glasgow 15"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados",
+      "chunk_id": 10,
+      "clinical_category": "Diagnostics",
+      "concept": "Hemoglobina",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Avaliação"
+      ],
+      "normalized_text": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza Avaliação/B, SARS-CoV-2 e VSR não detectados",
+      "original_text": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados",
+      "paragrafo": "Exames",
+      "raw_line": "1. Hemoglobina | Hb 14,8",
+      "source_span": {
+        "end": 27,
+        "start": 20,
+        "text": "Hb 14,8"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados",
+      "chunk_id": 10,
+      "clinical_category": "Diagnostics",
+      "concept": "Hematócrito",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Avaliação"
+      ],
+      "normalized_text": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza Avaliação/B, SARS-CoV-2 e VSR não detectados",
+      "original_text": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados",
+      "paragrafo": "Exames",
+      "raw_line": "2. Hematócrito | Ht 44,2",
+      "source_span": {
+        "end": 37,
+        "start": 30,
+        "text": "Ht 44,2"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados",
+      "chunk_id": 10,
+      "clinical_category": "Diagnostics",
+      "concept": "Leucócitos",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Avaliação"
+      ],
+      "normalized_text": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza Avaliação/B, SARS-CoV-2 e VSR não detectados",
+      "original_text": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados",
+      "paragrafo": "Exames",
+      "raw_line": "3. Leucócitos | Leuco 15.600",
+      "source_span": {
+        "end": 52,
+        "start": 40,
+        "text": "Leuco 15.600"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados",
+      "chunk_id": 10,
+      "clinical_category": "Diagnostics",
+      "concept": "Plaquetas",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Avaliação"
+      ],
+      "normalized_text": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza Avaliação/B, SARS-CoV-2 e VSR não detectados",
+      "original_text": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados",
+      "paragrafo": "Exames",
+      "raw_line": "4. Plaquetas | Plaq 279.000",
+      "source_span": {
+        "end": 77,
+        "start": 65,
+        "text": "Plaq 279.000"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados",
+      "chunk_id": 10,
+      "clinical_category": "Diagnostics",
+      "concept": "Proteína C-reativa",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Avaliação"
+      ],
+      "normalized_text": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza Avaliação/B, SARS-CoV-2 e VSR não detectados",
+      "original_text": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados",
+      "paragrafo": "Exames",
+      "raw_line": "5. Proteína C-reativa | PCR 98",
+      "source_span": {
+        "end": 86,
+        "start": 80,
+        "text": "PCR 98"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados",
+      "chunk_id": 10,
+      "clinical_category": "Diagnostics",
+      "concept": "Ureia",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Avaliação"
+      ],
+      "normalized_text": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza Avaliação/B, SARS-CoV-2 e VSR não detectados",
+      "original_text": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados",
+      "paragrafo": "Exames",
+      "raw_line": "6. Ureia | Ur 39",
+      "source_span": {
+        "end": 94,
+        "start": 89,
+        "text": "Ur 39"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados",
+      "chunk_id": 10,
+      "clinical_category": "Diagnostics",
+      "concept": "Creatinina",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Avaliação"
+      ],
+      "normalized_text": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza Avaliação/B, SARS-CoV-2 e VSR não detectados",
+      "original_text": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados",
+      "paragrafo": "Exames",
+      "raw_line": "7. Creatinina | Cr 0,9",
+      "source_span": {
+        "end": 103,
+        "start": 97,
+        "text": "Cr 0,9"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados",
+      "chunk_id": 10,
+      "clinical_category": "Diagnostics",
+      "concept": "pH arterial",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Avaliação"
+      ],
+      "normalized_text": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza Avaliação/B, SARS-CoV-2 e VSR não detectados",
+      "original_text": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados",
+      "paragrafo": "Exames",
+      "raw_line": "8. pH arterial | pH 7,40",
+      "source_span": {
+        "end": 276,
+        "start": 269,
+        "text": "pH 7,40"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Hiperinsuflação pulmonar",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "original_text": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "paragrafo": "Exames",
+      "raw_line": "1. Hiperinsuflação pulmonar | Hiperinsuflação pulmonar  ",
+      "source_span": {
+        "end": 42,
+        "start": 18,
+        "text": "Hiperinsuflação pulmonar"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Retificação das cúpulas diafragmáticas",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "original_text": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "paragrafo": "Exames",
+      "raw_line": "2. Retificação das cúpulas diafragmáticas | retificação das cúpulas diafragmáticas  ",
+      "source_span": {
+        "end": 82,
+        "start": 44,
+        "text": "retificação das cúpulas diafragmáticas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Aumento dos espaços intercostais",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "original_text": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "paragrafo": "Exames",
+      "raw_line": "3. Aumento dos espaços intercostais | aumento dos espaços intercostais  ",
+      "source_span": {
+        "end": 117,
+        "start": 85,
+        "text": "aumento dos espaços intercostais"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "RX tórax",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "original_text": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "paragrafo": "Exames",
+      "raw_line": "4. RX tórax | RX tórax  ",
+      "source_span": {
+        "end": 10,
+        "start": 2,
+        "text": "RX tórax"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Data do exame",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "original_text": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "paragrafo": "Exames",
+      "raw_line": "5. Data do exame | 16/05  ",
+      "source_span": {
+        "end": 16,
+        "start": 11,
+        "text": "16/05"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Diafragma",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "original_text": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "paragrafo": "Exames",
+      "raw_line": "7. Diafragma | diafragmáticas  ",
+      "source_span": {
+        "end": 82,
+        "start": 68,
+        "text": "diafragmáticas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Espaços intercostais",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "original_text": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "paragrafo": "Exames",
+      "raw_line": "8. Espaços intercostais | intercostais",
+      "source_span": {
+        "end": 117,
+        "start": 105,
+        "text": "intercostais"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "concept": "Opacidade alveolar",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "original_text": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "paragrafo": "Exames",
+      "raw_line": "1. Opacidade alveolar | Opacidade alveolar em base pulmonar direita  ",
+      "source_span": {
+        "end": 43,
+        "start": 0,
+        "text": "Opacidade alveolar em base pulmonar direita"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "concept": "Base pulmonar",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "original_text": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "paragrafo": "Exames",
+      "raw_line": "2. Base pulmonar | em base pulmonar direita  ",
+      "source_span": {
+        "end": 43,
+        "start": 19,
+        "text": "em base pulmonar direita"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "concept": "Foco infeccioso",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "original_text": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "paragrafo": "Exames",
+      "raw_line": "3. Foco infeccioso | podendo corresponder a foco infeccioso  ",
+      "source_span": {
+        "end": 83,
+        "start": 45,
+        "text": "podendo corresponder a foco infeccioso"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "concept": "Derrame pleural",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "original_text": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "paragrafo": "Exames",
+      "raw_line": "4. Derrame pleural | Ausência de derrame pleural significativo  ",
+      "source_span": {
+        "end": 127,
+        "start": 86,
+        "text": "Ausência de derrame pleural significativo"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "concept": "Ausência",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "original_text": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "paragrafo": "Exames",
+      "raw_line": "5. Ausência | Ausência de derrame pleural significativo  ",
+      "source_span": {
+        "end": 127,
+        "start": 86,
+        "text": "Ausência de derrame pleural significativo"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "concept": "Significativo",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "original_text": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "paragrafo": "Exames",
+      "raw_line": "6. Significativo | derrame pleural significativo  ",
+      "source_span": {
+        "end": 127,
+        "start": 98,
+        "text": "derrame pleural significativo"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "concept": "Pulmonar",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "original_text": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "paragrafo": "Exames",
+      "raw_line": "7. Pulmonar | base pulmonar direita  ",
+      "source_span": {
+        "end": 43,
+        "start": 22,
+        "text": "base pulmonar direita"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "concept": "Infeccioso",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "original_text": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "paragrafo": "Exames",
+      "raw_line": "8. Infeccioso | foco infeccioso",
+      "source_span": {
+        "end": 83,
+        "start": 68,
+        "text": "foco infeccioso"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "Enfisema centrolobular",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "original_text": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "paragrafo": "Exames",
+      "raw_line": "1. Enfisema centrolobular | enfisema centrolobular  ",
+      "source_span": {
+        "end": 52,
+        "start": 30,
+        "text": "enfisema centrolobular"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "Lobos superiores",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "original_text": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "paragrafo": "Exames",
+      "raw_line": "3. Lobos superiores | lobos superiores  ",
+      "source_span": {
+        "end": 100,
+        "start": 84,
+        "text": "lobos superiores"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "TC tórax",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "original_text": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "paragrafo": "Exames",
+      "raw_line": "4. TC tórax | TC tórax  ",
+      "source_span": {
+        "end": 8,
+        "start": 0,
+        "text": "TC tórax"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "Sinais de enfisema",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "original_text": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "paragrafo": "Exames",
+      "raw_line": "5. Sinais de enfisema | Sinais de enfisema  ",
+      "source_span": {
+        "end": 38,
+        "start": 20,
+        "text": "Sinais de enfisema"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "Data do exame",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "original_text": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "paragrafo": "Exames",
+      "raw_line": "6. Data do exame | 17/05  ",
+      "source_span": {
+        "end": 18,
+        "start": 13,
+        "text": "17/05"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "Sem contraste",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "original_text": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "paragrafo": "Exames",
+      "raw_line": "7. Sem contraste | s/c  ",
+      "source_span": {
+        "end": 12,
+        "start": 9,
+        "text": "s/c"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "Predominância",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "original_text": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "paragrafo": "Exames",
+      "raw_line": "8. Predominância | predominando",
+      "source_span": {
+        "end": 80,
+        "start": 68,
+        "text": "predominando"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Opacidades em vidro fosco",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso .",
+      "original_text": "Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso .",
+      "paragrafo": "Exames",
+      "raw_line": "1. Opacidades em vidro fosco | Opacidades em vidro fosco  ",
+      "source_span": {
+        "end": 25,
+        "start": 0,
+        "text": "Opacidades em vidro fosco"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Consolidação segmentar",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso .",
+      "original_text": "Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso .",
+      "paragrafo": "Exames",
+      "raw_line": "2. Consolidação segmentar | consolidação segmentar  ",
+      "source_span": {
+        "end": 50,
+        "start": 28,
+        "text": "consolidação segmentar"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Lobo inferior direito",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso .",
+      "original_text": "Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso .",
+      "paragrafo": "Exames",
+      "raw_line": "3. Lobo inferior direito | lobo inferior direito  ",
+      "source_span": {
+        "end": 75,
+        "start": 54,
+        "text": "lobo inferior direito"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso .",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Processo infeccioso",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso .",
+      "original_text": "Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso .",
+      "paragrafo": "Exames",
+      "raw_line": "4. Processo infeccioso | processo infeccioso",
+      "source_span": {
+        "end": 112,
+        "start": 93,
+        "text": "processo infeccioso"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Ausência de cavitações ou derrame pleural . Linfonodos mediastinais subcentimétricos, de aspecto reacional.",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "Ausência de cavitações",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Ausência de cavitações ou derrame pleural . Linfonodos mediastinais subcentimétricos, de aspecto reacional.",
+      "original_text": "Ausência de cavitações ou derrame pleural . Linfonodos mediastinais subcentimétricos, de aspecto reacional.",
+      "paragrafo": "Exames",
+      "raw_line": "1. Ausência de cavitações | Ausência de cavitações  ",
+      "source_span": {
+        "end": 22,
+        "start": 0,
+        "text": "Ausência de cavitações"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Ausência de cavitações ou derrame pleural . Linfonodos mediastinais subcentimétricos, de aspecto reacional.",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "Derrame pleural",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Ausência de cavitações ou derrame pleural . Linfonodos mediastinais subcentimétricos, de aspecto reacional.",
+      "original_text": "Ausência de cavitações ou derrame pleural . Linfonodos mediastinais subcentimétricos, de aspecto reacional.",
+      "paragrafo": "Exames",
+      "raw_line": "2. Derrame pleural | derrame pleural  ",
+      "source_span": {
+        "end": 41,
+        "start": 26,
+        "text": "derrame pleural"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Ausência de cavitações ou derrame pleural . Linfonodos mediastinais subcentimétricos, de aspecto reacional.",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "Linfonodos mediastinais",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Ausência de cavitações ou derrame pleural . Linfonodos mediastinais subcentimétricos, de aspecto reacional.",
+      "original_text": "Ausência de cavitações ou derrame pleural . Linfonodos mediastinais subcentimétricos, de aspecto reacional.",
+      "paragrafo": "Exames",
+      "raw_line": "3. Linfonodos mediastinais | Linfonodos mediastinais  ",
+      "source_span": {
+        "end": 67,
+        "start": 44,
+        "text": "Linfonodos mediastinais"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Ausência de cavitações ou derrame pleural . Linfonodos mediastinais subcentimétricos, de aspecto reacional.",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "Subcentimétricos",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Ausência de cavitações ou derrame pleural . Linfonodos mediastinais subcentimétricos, de aspecto reacional.",
+      "original_text": "Ausência de cavitações ou derrame pleural . Linfonodos mediastinais subcentimétricos, de aspecto reacional.",
+      "paragrafo": "Exames",
+      "raw_line": "4. Subcentimétricos | subcentimétricos  ",
+      "source_span": {
+        "end": 84,
+        "start": 68,
+        "text": "subcentimétricos"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Ausência de cavitações ou derrame pleural . Linfonodos mediastinais subcentimétricos, de aspecto reacional.",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "Aspecto reacional",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Ausência de cavitações ou derrame pleural . Linfonodos mediastinais subcentimétricos, de aspecto reacional.",
+      "original_text": "Ausência de cavitações ou derrame pleural . Linfonodos mediastinais subcentimétricos, de aspecto reacional.",
+      "paragrafo": "Exames",
+      "raw_line": "5. Aspecto reacional | aspecto reacional",
+      "source_span": {
+        "end": 106,
+        "start": 89,
+        "text": "aspecto reacional"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "DPOC",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "original_text": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "paragrafo": "Avaliação",
+      "raw_line": "1. DPOC | DPOC  ",
+      "source_span": {
+        "end": 59,
+        "start": 55,
+        "text": "DPOC"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "exacerbação infecciosa",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "original_text": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "paragrafo": "Avaliação",
+      "raw_line": "2. exacerbação infecciosa | exacerbação infecciosa  ",
+      "source_span": {
+        "end": 51,
+        "start": 29,
+        "text": "exacerbação infecciosa"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "PAC",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "original_text": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "paragrafo": "Avaliação",
+      "raw_line": "3. PAC | PAC  ",
+      "source_span": {
+        "end": 75,
+        "start": 72,
+        "text": "PAC"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "lobo inferior direito",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "original_text": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "paragrafo": "Avaliação",
+      "raw_line": "4. lobo inferior direito | lobo inferior direito  ",
+      "source_span": {
+        "end": 100,
+        "start": 79,
+        "text": "lobo inferior direito"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "insuficiência respiratória",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "original_text": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "paragrafo": "Avaliação",
+      "raw_line": "5. insuficiência respiratória | insuficiência respiratória  ",
+      "source_span": {
+        "end": 132,
+        "start": 106,
+        "text": "insuficiência respiratória"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "hipoxêmica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "original_text": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "paragrafo": "Avaliação",
+      "raw_line": "6. hipoxêmica | hipoxêmica  ",
+      "source_span": {
+        "end": 143,
+        "start": 133,
+        "text": "hipoxêmica"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "leve",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "original_text": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "paragrafo": "Avaliação",
+      "raw_line": "7. leve | leve  ",
+      "source_span": {
+        "end": 148,
+        "start": 144,
+        "text": "leve"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "interna",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "original_text": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "paragrafo": "Avaliação",
+      "raw_line": "8. interna | interna",
+      "source_span": {
+        "end": 24,
+        "start": 17,
+        "text": "interna"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2 .",
+      "chunk_id": 17,
+      "clinical_category": "Clinical",
+      "concept": "melhora clínica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2 .",
+      "original_text": "Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2 .",
+      "paragrafo": "Avaliação",
+      "raw_line": "1. melhora clínica | melhora clínica  ",
+      "source_span": {
+        "end": 25,
+        "start": 10,
+        "text": "melhora clínica"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2 .",
+      "chunk_id": 17,
+      "clinical_category": "Clinical",
+      "concept": "broncodilatadores",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2 .",
+      "original_text": "Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2 .",
+      "paragrafo": "Avaliação",
+      "raw_line": "3. broncodilatadores | broncodilatadores  ",
+      "source_span": {
+        "end": 73,
+        "start": 56,
+        "text": "broncodilatadores"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2 .",
+      "chunk_id": 17,
+      "clinical_category": "Clinical",
+      "concept": "corticoterapia",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2 .",
+      "original_text": "Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2 .",
+      "paragrafo": "Avaliação",
+      "raw_line": "4. corticoterapia | corticoterapia  ",
+      "source_span": {
+        "end": 89,
+        "start": 75,
+        "text": "corticoterapia"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2 .",
+      "chunk_id": 17,
+      "clinical_category": "Clinical",
+      "concept": "ATB",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2 .",
+      "original_text": "Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2 .",
+      "paragrafo": "Avaliação",
+      "raw_line": "5. ATB | ATB  ",
+      "source_span": {
+        "end": 95,
+        "start": 92,
+        "text": "ATB"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2 .",
+      "chunk_id": 17,
+      "clinical_category": "Clinical",
+      "concept": "necessidade de baixo fluxo de O2",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2 .",
+      "original_text": "Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2 .",
+      "paragrafo": "Avaliação",
+      "raw_line": "6. necessidade de baixo fluxo de O2 | necessidade de baixo fluxo de O2",
+      "source_span": {
+        "end": 138,
+        "start": 106,
+        "text": "necessidade de baixo fluxo de O2"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Sem sinais atuais de fadiga respiratória ou retenção significativa de CO2.",
+      "chunk_id": 18,
+      "clinical_category": "Clinical",
+      "concept": "Fadiga respiratória",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Sem sinais atuais de fadiga respiratória ou retenção significativa de CO2.",
+      "original_text": "Sem sinais atuais de fadiga respiratória ou retenção significativa de CO2.",
+      "paragrafo": "Avaliação",
+      "raw_line": "1. Fadiga respiratória | fadiga respiratória  ",
+      "source_span": {
+        "end": 40,
+        "start": 21,
+        "text": "fadiga respiratória"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Sem sinais atuais de fadiga respiratória ou retenção significativa de CO2.",
+      "chunk_id": 18,
+      "clinical_category": "Clinical",
+      "concept": "Retenção de CO2",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Sem sinais atuais de fadiga respiratória ou retenção significativa de CO2.",
+      "original_text": "Sem sinais atuais de fadiga respiratória ou retenção significativa de CO2.",
+      "paragrafo": "Avaliação",
+      "raw_line": "2. Retenção de CO2 | retenção significativa de CO2  ",
+      "source_span": {
+        "end": 73,
+        "start": 44,
+        "text": "retenção significativa de CO2"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Sem sinais atuais de fadiga respiratória ou retenção significativa de CO2.",
+      "chunk_id": 18,
+      "clinical_category": "Clinical",
+      "concept": "Sinais atuais",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Sem sinais atuais de fadiga respiratória ou retenção significativa de CO2.",
+      "original_text": "Sem sinais atuais de fadiga respiratória ou retenção significativa de CO2.",
+      "paragrafo": "Avaliação",
+      "raw_line": "3. Sinais atuais | sinais atuais  ",
+      "source_span": {
+        "end": 17,
+        "start": 4,
+        "text": "sinais atuais"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Sem sinais atuais de fadiga respiratória ou retenção significativa de CO2.",
+      "chunk_id": 18,
+      "clinical_category": "Clinical",
+      "concept": "Significativa",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Sem sinais atuais de fadiga respiratória ou retenção significativa de CO2.",
+      "original_text": "Sem sinais atuais de fadiga respiratória ou retenção significativa de CO2.",
+      "paragrafo": "Avaliação",
+      "raw_line": "4. Significativa | significativa",
+      "source_span": {
+        "end": 66,
+        "start": 53,
+        "text": "significativa"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "CD Mantenho amoxicilina-clavulanato associado a azitromicina Mantenho prednisona 40 mg/dia por 5 dias Mantenho salbutamol e ipratrópio inalatório de horário Mantenho budesonida/formoterol Titular O2 para Sat alvo entre 88-92% Fisioterapia respiratória e motora Estimulo higiene brônquica e hidratação VO Solicito controle de labs amanhã Avaliar retirada progressiva de O2 conforme tolerância Orientação intensiva para cessação do tabagismo Avaliar encaminhamento para pneumologia e reabilitação pulmonar na alta Oriento Bruna Moreira a avisar equipe de enfermagem em caso de piora da dispneia, sonolência ou dor torácica Mantenho prescrição em vigência Se intercorrências, bipar plantão MEI",
+      "chunk_id": 19,
+      "clinical_category": "Medications",
+      "concepts": [],
+      "concepts_audit": [],
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "CD Mantenho amoxicilina-clavulanato associado a azitromicina Mantenho prednisona 40 mg/dia por 5 dias Mantenho salbutamol e ipratrópio inalatório de horário Mantenho budesonida/formoterol Titular O2 para Sat alvo entre 88-92% Fisioterapia respiratória e motora Estimulo higiene brônquica e hidratação VO Solicito controle de labs amanhã Avaliar retirada progressiva de O2 conforme tolerância Orientação intensiva para cessação do tabagismo Avaliar encaminhamento para pneumologia e reabilitação pulmonar na alta Oriento Bruna Moreira a avisar equipe de enfermagem em caso de piora da dispneia, sonolência ou dor torácica Mantenho prescrição em vigência Se intercorrências, bipar plantão MEI",
+      "original_text": "CD Mantenho amoxicilina-clavulanato associado a azitromicina Mantenho prednisona 40 mg/dia por 5 dias Mantenho salbutamol e ipratrópio inalatório de horário Mantenho budesonida/formoterol Titular O2 para Sat alvo entre 88-92% Fisioterapia respiratória e motora Estimulo higiene brônquica e hidratação VO Solicito controle de labs amanhã Avaliar retirada progressiva de O2 conforme tolerância Orientação intensiva para cessação do tabagismo Avaliar encaminhamento para pneumologia e reabilitação pulmonar na alta Oriento Bruna Moreira a avisar equipe de enfermagem em caso de piora da dispneia, sonolência ou dor torácica Mantenho prescrição em vigência Se intercorrências, bipar plantão MEI",
+      "paragrafo": "CONDUTA"
+    },
+    {
+      "alternatives": [],
+      "anon": "R2 MFC Bruna Moreira | R2 MEI Henrique Lima | Equipe Roberto Menezes",
+      "chunk_id": 20,
+      "clinical_category": "Non-Clinical",
+      "concepts": [],
+      "concepts_audit": [],
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "R2 MFC Bruna Moreira | R2 MEI Henrique Lima | Equipe Roberto Menezes",
+      "original_text": "R2 MFC Bruna Moreira | R2 MEI Henrique Lima | Equipe Roberto Menezes",
+      "paragrafo": "Equipe"
+    }
+  ],
+  "confidence": 0.78,
+  "correlation_id": "f58db79e-3aa4-5624-a3b4-9805c635ac11",
+  "created_at": "2026-07-14T16:29:32.498388Z",
+  "document_id": "0fcdf28c-2be1-509f-b4e0-0b60a7253f16",
+  "run_id": "65f9081c-13b3-572f-8cd6-b5de24d4fe21",
+  "schemaVersion": "1.0.0",
+  "service": "terminology_mapper",
+  "status": "completed"
+}

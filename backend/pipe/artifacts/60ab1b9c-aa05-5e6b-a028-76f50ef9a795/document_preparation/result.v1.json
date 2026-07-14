@@ -1,0 +1,409 @@
+{
+  "anonymized_document": {
+    "phi_map": {
+      "PHI_0001": "Júlia Martins",
+      "PHI_0002": "André Luiz",
+      "PHI_0003": "Mariana Vasconcelos",
+      "PHI_0004": "MEI"
+    },
+    "text": "<PHI_0001>, 63 anos\n<PHI_0002>\nDI EMER 12/03 | DI MEI 14/03\n# HAS\n\n# DM2 há 12 anos\n\n> Em acompanhamento irregular na APS\n> Última HbA1c desconhecida\n\n# Hiperplasia prostática benigna\n\n> Em acompanhamento ambulatorial com URO\n\n# Nega alergias\n\n# MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite\n\n# Ex-tabagista 30 maços-ano, cessou há 8 anos\n\n# Etilismo social\n\n# HMF: <PHI_0001> IAM AOS 59 ANOS. <PHI_0002> DM2 E DRC\n\n# Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.\nHDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica. Familiar relata prostração e episódio de confusão no domicílio. Na admissão apresentava hipotensão responsiva à expansão volêmica e alteração de função renal.\n# Pielonefrite complicada\n\n> Urocultura com crescimento de <PHI_0001>, sensível a ceftriaxona\n> Hemoculturas negativas até o momento\n> Sem sinais de abscesso renal à TC\n\n# LRA KDIGO 1, provável pré-renal/infecciosa\n\n> Cr admissional 1,8 | Cr basal estimada 1,0\n> Em melhora após hidratação e controle do foco infeccioso\n\n# DM2 descompensado\n\n> HGTs elevados durante internação\n> Sem critérios para CAD ou EHH\nS: Encontro paciente em leito de enfermaria, acompanhado da <PHI_0001>. Refere melhora importante da dor em flanco e da disúria. Nega novos episódios de febre ou calafrios. Nega náuseas, vômitos ou outras queixas. Diurese preservada, urina ainda de aspecto concentrado. Evacuou ontem, fezes formadas. Aceitando dieta VO moderada. Deambulando com auxílio.\nO\n\nREG LOC MUC\nSV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA\nHGT: 168-242\n\nAR: MV+, bilateralmente, SEM RA\nACV: RR 2T SS\nABD: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo\nGU: Giordano discretamente positivo à direita, negativo à esquerda\nEXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento\nNEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes\nExames:\n\nLabs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286\n\nLabs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0\n\nEQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++\n\nUrocultura 12/03: <PHI_0001> >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína. Resistente a ampicilina e sulfametoxazol-trimetoprima.\n\nTC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso. Ausência de coleções ou imagens sugestivas de abscesso. Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial. Rim esquerdo sem alterações significativas. Bexiga moderadamente distendida, com paredes discretamente espessadas. Próstata aumentada de volume. Ausência de líquido livre ou linfonodomegalias abdominais.\nI: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV. Urocultura com <PHI_0001> sensível ao esquema em uso. Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.\nCD\n\nMantenho ceftriaxona EV conforme antibiograma\nMantenho controle de HGT e insulinoterapia conforme escala\nMantenho metformina suspensa durante LRA\nEstimulo hidratação VO conforme tolerância\nAcompanho função renal, eletrólitos e marcadores inflamatórios\nSolicito controle de labs amanhã\nMantenho balanço hídrico e vigilância de diurese\nOriento <PHI_0001> a avisar equipe de enfermagem em caso de febre, piora da dor, redução da diurese ou novos sintomas\nProgramar seguimento com <PHI_0002> para controle de DM2 e HAS após alta\nProgramar retorno com <PHI_0003> devido HPB e espessamento vesical\nMantenho prescrição em vigência\nSe intercorrências, bipar plantão <PHI_0004>\nR2 MFC <PHI_0001> | R2 MEI <PHI_0002> | Equipe <PHI_0003>"
+  },
+  "chunks": [
+    {
+      "anon": "Júlia Martins, 63 anos André Luiz DI EMER 12/03 | DI MEI 14/03",
+      "error": null,
+      "id": 0,
+      "normalized": "",
+      "paragrafo": "MEDICINA INTERNA",
+      "raw": [
+        "<PHI_0001>, 63 anos",
+        "<PHI_0002>",
+        "DI EMER 12/03 | DI MEI 14/03"
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "# HAS # DM2 há 12 anos > Em acompanhamento irregular na APS > Última HbA1c desconhecida # Hiperplasia prostática benigna > Em acompanhamento ambulatorial com URO # Nega alergias # MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite # Ex-tabagista 30 maços-ano, cessou há 8 anos # Etilismo social # HMF: Júlia Martins IAM AOS 59 ANOS",
+      "error": null,
+      "id": 1,
+      "normalized": "",
+      "paragrafo": "PRÉVIO",
+      "raw": [
+        "# HAS",
+        "",
+        "# DM2 há 12 anos",
+        "",
+        "> Em acompanhamento irregular na APS",
+        "> Última HbA1c desconhecida",
+        "",
+        "# Hiperplasia prostática benigna",
+        "",
+        "> Em acompanhamento ambulatorial com URO",
+        "",
+        "# Nega alergias",
+        "",
+        "# MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite",
+        "",
+        "# Ex-tabagista 30 maços-ano, cessou há 8 anos",
+        "",
+        "# Etilismo social",
+        "",
+        "# HMF: <PHI_0001> IAM AOS 59 ANOS. <PHI_0002> DM2 E DRC",
+        "",
+        "# Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": ". André Luiz DM2 E DRC # Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI.",
+      "error": null,
+      "id": 2,
+      "normalized": "",
+      "paragrafo": "PRÉVIO",
+      "raw": [
+        "# HAS",
+        "",
+        "# DM2 há 12 anos",
+        "",
+        "> Em acompanhamento irregular na APS",
+        "> Última HbA1c desconhecida",
+        "",
+        "# Hiperplasia prostática benigna",
+        "",
+        "> Em acompanhamento ambulatorial com URO",
+        "",
+        "# Nega alergias",
+        "",
+        "# MUC: Losartana 50 mg 12/12h | Metformina 850 mg 12/12h | Tansulosina 0,4 mg/noite",
+        "",
+        "# Ex-tabagista 30 maços-ano, cessou há 8 anos",
+        "",
+        "# Etilismo social",
+        "",
+        "# HMF: <PHI_0001> IAM AOS 59 ANOS. <PHI_0002> DM2 E DRC",
+        "",
+        "# Internação em 11/2024 por ITU complicada, tratada com ATB EV, sem necessidade de UTI."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica",
+      "error": null,
+      "id": 3,
+      "normalized": "",
+      "paragrafo": "HDA",
+      "raw": [
+        "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica. Familiar relata prostração e episódio de confusão no domicílio. Na admissão apresentava hipotensão responsiva à expansão volêmica e alteração de função renal."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": ". Familiar relata prostração e episódio de confusão no domicílio .",
+      "error": null,
+      "id": 4,
+      "normalized": "",
+      "paragrafo": "HDA",
+      "raw": [
+        "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica. Familiar relata prostração e episódio de confusão no domicílio. Na admissão apresentava hipotensão responsiva à expansão volêmica e alteração de função renal."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Na admissão apresentava hipotensão responsiva à expansão volêmica e alteração de função renal.",
+      "error": null,
+      "id": 5,
+      "normalized": "",
+      "paragrafo": "HDA",
+      "raw": [
+        "HDA conforme prontuário: Paciente refere que há aproximadamente 5 dias iniciou quadro de disúria, polaciúria e urgência miccional, evoluindo há 2 dias com dor em flanco direito, febre não aferida, calafrios, náuseas e redução da ingesta hídrica. Familiar relata prostração e episódio de confusão no domicílio. Na admissão apresentava hipotensão responsiva à expansão volêmica e alteração de função renal."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "# Pielonefrite complicada > Urocultura com crescimento de Júlia Martins, sensível a ceftriaxona > Hemoculturas negativas até o momento > Sem sinais de abscesso renal à TC # LRA KDIGO 1, provável pré-renal/infecciosa > Cr admissional 1,8 | Cr basal estimada 1,0 > Em melhora após hidratação e controle do foco infeccioso # DM2 descompensado > HGTs elevados durante internação > Sem critérios para CAD ou EHH",
+      "error": null,
+      "id": 6,
+      "normalized": "",
+      "paragrafo": "ATUAL",
+      "raw": [
+        "# Pielonefrite complicada",
+        "",
+        "> Urocultura com crescimento de <PHI_0001>, sensível a ceftriaxona",
+        "> Hemoculturas negativas até o momento",
+        "> Sem sinais de abscesso renal à TC",
+        "",
+        "# LRA KDIGO 1, provável pré-renal/infecciosa",
+        "",
+        "> Cr admissional 1,8 | Cr basal estimada 1,0",
+        "> Em melhora após hidratação e controle do foco infeccioso",
+        "",
+        "# DM2 descompensado",
+        "",
+        "> HGTs elevados durante internação",
+        "> Sem critérios para CAD ou EHH"
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "S: Encontro paciente em leito de enfermaria, acompanhado da Júlia Martins . Refere melhora importante da dor em flanco e da disúria .",
+      "error": null,
+      "id": 7,
+      "normalized": "",
+      "paragrafo": "SUBJETIVO",
+      "raw": [
+        "S: Encontro paciente em leito de enfermaria, acompanhado da <PHI_0001>. Refere melhora importante da dor em flanco e da disúria. Nega novos episódios de febre ou calafrios. Nega náuseas, vômitos ou outras queixas. Diurese preservada, urina ainda de aspecto concentrado. Evacuou ontem, fezes formadas. Aceitando dieta VO moderada. Deambulando com auxílio."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Nega novos episódios de febre ou calafrios . Nega náuseas, vômitos ou outras queixas . Diurese preservada, urina ainda de aspecto concentrado .",
+      "error": null,
+      "id": 8,
+      "normalized": "",
+      "paragrafo": "SUBJETIVO",
+      "raw": [
+        "S: Encontro paciente em leito de enfermaria, acompanhado da <PHI_0001>. Refere melhora importante da dor em flanco e da disúria. Nega novos episódios de febre ou calafrios. Nega náuseas, vômitos ou outras queixas. Diurese preservada, urina ainda de aspecto concentrado. Evacuou ontem, fezes formadas. Aceitando dieta VO moderada. Deambulando com auxílio."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Evacuou ontem, fezes formadas . Aceitando dieta VO moderada . Deambulando com auxílio.",
+      "error": null,
+      "id": 9,
+      "normalized": "",
+      "paragrafo": "SUBJETIVO",
+      "raw": [
+        "S: Encontro paciente em leito de enfermaria, acompanhado da <PHI_0001>. Refere melhora importante da dor em flanco e da disúria. Nega novos episódios de febre ou calafrios. Nega náuseas, vômitos ou outras queixas. Diurese preservada, urina ainda de aspecto concentrado. Evacuou ontem, fezes formadas. Aceitando dieta VO moderada. Deambulando com auxílio."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "O REG LOC MUC SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA HGT: 168-242 AR: MV+, bilateralmente, SEM RA ACV: RR 2T SS ABD: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo GU: Giordano discretamente positivo à direita, negativo à esquerda EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes",
+      "error": null,
+      "id": 10,
+      "normalized": "",
+      "paragrafo": "OBJETIVO",
+      "raw": [
+        "O",
+        "",
+        "REG LOC MUC",
+        "SV 24h: PAS 110-135 | PAD 65-80 | FC 72-94 | FR 16-20 | TAx máx 37,2 | Sat O2 96-98% AA",
+        "HGT: 168-242",
+        "",
+        "AR: MV+, bilateralmente, SEM RA",
+        "ACV: RR 2T SS",
+        "ABD: flácido, normodistendido, RHA+, indolor à palpação superficial e profunda, sem defesa, sem sinais de peritonismo",
+        "GU: Giordano discretamente positivo à direita, negativo à esquerda",
+        "EXT: bem perfundidas, TEC < 3s, sem edema, sem sinais de empastamento",
+        "NEURO: Glasgow 15, pupilas isocóricas e fotorreagentes, sem déficits focais evidentes"
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Exames: Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286 Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0 EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++ Urocultura 12/03: Júlia Martins >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína",
+      "error": null,
+      "id": 11,
+      "normalized": "",
+      "paragrafo": "Exames",
+      "raw": [
+        "Exames:",
+        "",
+        "Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286",
+        "",
+        "Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0",
+        "",
+        "EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++",
+        "",
+        "Urocultura 12/03: <PHI_0001> >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína. Resistente a ampicilina e sulfametoxazol-trimetoprima.",
+        "",
+        "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso. Ausência de coleções ou imagens sugestivas de abscesso. Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial. Rim esquerdo sem alterações significativas. Bexiga moderadamente distendida, com paredes discretamente espessadas. Próstata aumentada de volume. Ausência de líquido livre ou linfonodomegalias abdominais."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": ". Resistente a ampicilina e sulfametoxazol-trimetoprima .",
+      "error": null,
+      "id": 12,
+      "normalized": "",
+      "paragrafo": "Exames",
+      "raw": [
+        "Exames:",
+        "",
+        "Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286",
+        "",
+        "Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0",
+        "",
+        "EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++",
+        "",
+        "Urocultura 12/03: <PHI_0001> >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína. Resistente a ampicilina e sulfametoxazol-trimetoprima.",
+        "",
+        "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso. Ausência de coleções ou imagens sugestivas de abscesso. Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial. Rim esquerdo sem alterações significativas. Bexiga moderadamente distendida, com paredes discretamente espessadas. Próstata aumentada de volume. Ausência de líquido livre ou linfonodomegalias abdominais."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso",
+      "error": null,
+      "id": 13,
+      "normalized": "",
+      "paragrafo": "Exames",
+      "raw": [
+        "Exames:",
+        "",
+        "Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286",
+        "",
+        "Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0",
+        "",
+        "EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++",
+        "",
+        "Urocultura 12/03: <PHI_0001> >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína. Resistente a ampicilina e sulfametoxazol-trimetoprima.",
+        "",
+        "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso. Ausência de coleções ou imagens sugestivas de abscesso. Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial. Rim esquerdo sem alterações significativas. Bexiga moderadamente distendida, com paredes discretamente espessadas. Próstata aumentada de volume. Ausência de líquido livre ou linfonodomegalias abdominais."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": ". Ausência de coleções ou imagens sugestivas de abscesso . Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial .",
+      "error": null,
+      "id": 14,
+      "normalized": "",
+      "paragrafo": "Exames",
+      "raw": [
+        "Exames:",
+        "",
+        "Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286",
+        "",
+        "Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0",
+        "",
+        "EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++",
+        "",
+        "Urocultura 12/03: <PHI_0001> >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína. Resistente a ampicilina e sulfametoxazol-trimetoprima.",
+        "",
+        "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso. Ausência de coleções ou imagens sugestivas de abscesso. Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial. Rim esquerdo sem alterações significativas. Bexiga moderadamente distendida, com paredes discretamente espessadas. Próstata aumentada de volume. Ausência de líquido livre ou linfonodomegalias abdominais."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Rim esquerdo sem alterações significativas . Bexiga moderadamente distendida, com paredes discretamente espessadas . Próstata aumentada de volume .",
+      "error": null,
+      "id": 15,
+      "normalized": "",
+      "paragrafo": "Exames",
+      "raw": [
+        "Exames:",
+        "",
+        "Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286",
+        "",
+        "Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0",
+        "",
+        "EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++",
+        "",
+        "Urocultura 12/03: <PHI_0001> >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína. Resistente a ampicilina e sulfametoxazol-trimetoprima.",
+        "",
+        "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso. Ausência de coleções ou imagens sugestivas de abscesso. Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial. Rim esquerdo sem alterações significativas. Bexiga moderadamente distendida, com paredes discretamente espessadas. Próstata aumentada de volume. Ausência de líquido livre ou linfonodomegalias abdominais."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Ausência de líquido livre ou linfonodomegalias abdominais.",
+      "error": null,
+      "id": 16,
+      "normalized": "",
+      "paragrafo": "Exames",
+      "raw": [
+        "Exames:",
+        "",
+        "Labs 12/03: Hb 13,2 | Ht 39,1 | Leuco 17.800 | Bast 4% | Plaq 218.000 | PCR 186 | Ur 68 | Cr 1,8 | Na 132 | K 4,6 | Mg 1,9 | Glic 286",
+        "",
+        "Labs 14/03: Hb 12,5 | Ht 37,4 | Leuco 11.900 | Plaq 205.000 | PCR 112 | Ur 49 | Cr 1,3 | Na 136 | K 4,3 | Mg 2,0",
+        "",
+        "EQU: aspecto turvo, nitrito positivo, leucócitos incontáveis, hemácias 18/campo, bacteriúria +++",
+        "",
+        "Urocultura 12/03: <PHI_0001> >100.000 UFC/mL, sensível a ceftriaxona, ciprofloxacino, gentamicina e nitrofurantoína. Resistente a ampicilina e sulfametoxazol-trimetoprima.",
+        "",
+        "TC abdome e pelve c/c 13/03: Rim direito com dimensões preservadas, apresentando discreta heterogeneidade do nefrograma e densificação da gordura perirrenal, achados que podem estar relacionados a processo inflamatório/infeccioso. Ausência de coleções ou imagens sugestivas de abscesso. Não se observam cálculos ureterais ou dilatação significativa do sistema pielocalicial. Rim esquerdo sem alterações significativas. Bexiga moderadamente distendida, com paredes discretamente espessadas. Próstata aumentada de volume. Ausência de líquido livre ou linfonodomegalias abdominais."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV",
+      "error": null,
+      "id": 17,
+      "normalized": "",
+      "paragrafo": "IMPRESSÃO",
+      "raw": [
+        "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV. Urocultura com <PHI_0001> sensível ao esquema em uso. Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": ". Urocultura com Júlia Martins sensível ao esquema em uso .",
+      "error": null,
+      "id": 18,
+      "normalized": "",
+      "paragrafo": "IMPRESSÃO",
+      "raw": [
+        "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV. Urocultura com <PHI_0001> sensível ao esquema em uso. Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem.",
+      "error": null,
+      "id": 19,
+      "normalized": "",
+      "paragrafo": "IMPRESSÃO",
+      "raw": [
+        "I: Paciente interna devido quadro de pielonefrite complicada associada a LRA KDIGO 1, inicialmente com sinais de hipovolemia e possível disfunção orgânica infecciosa, com boa resposta à expansão volêmica e ATB EV. Urocultura com <PHI_0001> sensível ao esquema em uso. Apresenta melhora clínica, laboratorial e da função renal, mantendo estabilidade hemodinâmica, afebril e sem sinais de complicações à imagem."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "CD Mantenho ceftriaxona EV conforme antibiograma Mantenho controle de HGT e insulinoterapia conforme escala Mantenho metformina suspensa durante LRA Estimulo hidratação VO conforme tolerância Acompanho função renal, eletrólitos e marcadores inflamatórios Solicito controle de labs amanhã Mantenho balanço hídrico e vigilância de diurese Oriento Júlia Martins a avisar equipe de enfermagem em caso de febre, piora da dor, redução da diurese ou novos sintomas Programar seguimento com André Luiz para controle de DM2 e HAS após alta Programar retorno com Mariana Vasconcelos devido HPB e espessamento vesical Mantenho prescrição em vigência Se intercorrências, bipar plantão MEI",
+      "error": null,
+      "id": 20,
+      "normalized": "",
+      "paragrafo": "CONDUTA",
+      "raw": [
+        "CD",
+        "",
+        "Mantenho ceftriaxona EV conforme antibiograma",
+        "Mantenho controle de HGT e insulinoterapia conforme escala",
+        "Mantenho metformina suspensa durante LRA",
+        "Estimulo hidratação VO conforme tolerância",
+        "Acompanho função renal, eletrólitos e marcadores inflamatórios",
+        "Solicito controle de labs amanhã",
+        "Mantenho balanço hídrico e vigilância de diurese",
+        "Oriento <PHI_0001> a avisar equipe de enfermagem em caso de febre, piora da dor, redução da diurese ou novos sintomas",
+        "Programar seguimento com <PHI_0002> para controle de DM2 e HAS após alta",
+        "Programar retorno com <PHI_0003> devido HPB e espessamento vesical",
+        "Mantenho prescrição em vigência",
+        "Se intercorrências, bipar plantão <PHI_0004>"
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "R2 MFC Júlia Martins | R2 MEI André Luiz | Equipe Mariana Vasconcelos",
+      "error": null,
+      "id": 21,
+      "normalized": "",
+      "paragrafo": "EQUIPE",
+      "raw": [
+        "R2 MFC <PHI_0001> | R2 MEI <PHI_0002> | Equipe <PHI_0003>"
+      ],
+      "status": "segmented"
+    }
+  ],
+  "confidence": 0.9,
+  "correlation_id": "7bdde3e6-c7e2-5ef0-bd85-be5116c2dfcd",
+  "created_at": "2026-07-14T15:16:23.237295Z",
+  "document_id": "4f7d2b5d-247b-5b99-aa29-52a5dca9f1b8",
+  "prepared_document": {
+    "block_count": 10,
+    "source_text_sha256": "a09e468256d2fa233c62eb532a96bed53d60c25fec4a513c2884df84c937e380"
+  },
+  "run_id": "60ab1b9c-aa05-5e6b-a028-76f50ef9a795",
+  "schemaVersion": "1.0.0",
+  "service": "document_preparation",
+  "status": "completed"
+}

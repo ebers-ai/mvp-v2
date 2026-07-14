@@ -1,0 +1,676 @@
+{
+  "correlation_id": "7bdde3e6-c7e2-5ef0-bd85-be5116c2dfcd",
+  "created_at": "2026-07-14T15:17:44.396495Z",
+  "decisions": [
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-0-708605",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-0-665877",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-0-692615",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-0-204111",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-0-962353",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-0-225879",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-0-698709",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-0-127740",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-1-129089",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-1-996619",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-1-114900",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-1-91799",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-1-283181",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-1-150611",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-1-155836",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-1-590004",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-2-452093",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-2-116349",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-2-721124",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-2-561211",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-2-405065",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-2-6958",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-2-886517",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-2-874413",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-3-708638",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-3-827466",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-3-15598",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-3-968354",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-3-718121",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-3-854905",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-3-560935",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-3-929390",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-4-130161",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-4-174074",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-4-803389",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-5-288960",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-5-911705",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-5-71366",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-6-970022",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-6-219050",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-6-56121",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-6-959722",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-6-691640",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-6-759283",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-6-749005",
+      "reason": "low_context_confidence;missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-6-764215",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-7-542121",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-7-50630",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-7-361142",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-7-578549",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-7-646637",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-7-284867",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-7-727526",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-7-958825",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-8-272539",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-8-303399",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-8-325113",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-8-248747",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-8-513411",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-8-791797",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-8-62642",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-8-637543",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-9-736781",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-9-179382",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-9-182049",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-9-751995",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-9-774625",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-9-421134",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-9-377539",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-9-1131",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-10-882621",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-10-159522",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-10-267177",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-10-978054",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-10-607760",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-10-46276",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-10-156733",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-10-155847",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-11-690629",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-11-77995",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-11-782032",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-11-788391",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-11-777640",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-11-882798",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-11-517885",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-11-815871",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-12-803886",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-12-821319",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-12-723638",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-13-330940",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-13-918665",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-13-297422",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-13-511612",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-13-39285",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-13-580683",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-13-57516",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-14-774315",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-14-773748",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-14-715163",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-14-57524",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-14-565255",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-14-807124",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-14-544502",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-14-545358",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-15-576903",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-15-125988",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-15-425140",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-15-197191",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-16-505583",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-16-701511",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-16-858274",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-17-157371",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-17-318413",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-17-896155",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-17-309249",
+      "reason": "low_context_confidence;missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-17-286742",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-17-205083",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-17-163283",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-17-709004",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-18-404649",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-18-34050",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-18-162942",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-18-870677",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-18-738788",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-19-256164",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-19-562836",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-19-286183",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-19-766983",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-19-112785",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-19-144876",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-19-53979",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-20-740818",
+      "reason": "missing_snomed_candidate"
+    },
+    {
+      "decision": "revisaoHumana",
+      "entity_id": "ent-21-740818",
+      "reason": "missing_snomed_candidate"
+    }
+  ],
+  "document_id": "4f7d2b5d-247b-5b99-aa29-52a5dca9f1b8",
+  "run_id": "60ab1b9c-aa05-5e6b-a028-76f50ef9a795",
+  "schemaVersion": "1.0.0",
+  "service": "entity_reconciliation",
+  "status": "review_required"
+}

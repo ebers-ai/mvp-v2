@@ -1,0 +1,1455 @@
+{
+  "confidence": 0.72,
+  "correlation_id": "96c18276-7b98-5c0d-8bcb-fe678fc0f12f",
+  "created_at": "2026-07-14T00:44:44.939890Z",
+  "document_id": "5b24ad99-7754-5462-8824-7c47e1a9fb0b",
+  "run_id": "a0e49853-5697-5728-b09e-a9b6af2ee95d",
+  "schemaVersion": "1.0.0",
+  "service": "terminology_mapper",
+  "status": "review_required",
+  "terminology_mappings": [
+    {
+      "assertion_status": "present",
+      "chunk_id": 0,
+      "entity_id": "ent-0-854712",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "dor intensa",
+      "source_span": {
+        "end": 76,
+        "start": 65,
+        "text": "dor intensa"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 0,
+      "entity_id": "ent-0-241443",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "edema",
+      "source_span": {
+        "end": 94,
+        "start": 89,
+        "text": "edema"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 0,
+      "entity_id": "ent-0-458325",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "MIE",
+      "source_span": {
+        "end": 101,
+        "start": 98,
+        "text": "MIE"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 0,
+      "entity_id": "ent-0-571642",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "início",
+      "source_span": {
+        "end": 112,
+        "start": 106,
+        "text": "início"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 0,
+      "entity_id": "ent-0-177880",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "quadro progressivo",
+      "source_span": {
+        "end": 146,
+        "start": 128,
+        "text": "quadro progressivo"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 0,
+      "entity_id": "ent-0-400248",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "atendimento",
+      "source_span": {
+        "end": 60,
+        "start": 49,
+        "text": "atendimento"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 0,
+      "entity_id": "ent-0-899612",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "paciente",
+      "source_span": {
+        "end": 40,
+        "start": 32,
+        "text": "paciente"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 0,
+      "entity_id": "ent-0-765384",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "doença atual",
+      "source_span": {
+        "end": 24,
+        "start": 12,
+        "text": "Doença Atual"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 1,
+      "entity_id": "ent-1-94696",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "dispneia",
+      "source_span": {
+        "end": 13,
+        "start": 5,
+        "text": "dispneia"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 1,
+      "entity_id": "ent-1-63615",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "dor torácica",
+      "source_span": {
+        "end": 27,
+        "start": 15,
+        "text": "dor torácica"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 1,
+      "entity_id": "ent-1-828257",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "queixas",
+      "source_span": {
+        "end": 45,
+        "start": 31,
+        "text": "outras queixas"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 1,
+      "entity_id": "ent-1-26590",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "momento",
+      "source_span": {
+        "end": 56,
+        "start": 46,
+        "text": "no momento"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 2,
+      "entity_id": "ent-2-91894",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "constipação",
+      "source_span": {
+        "end": 103,
+        "start": 82,
+        "text": "quadro de constipação"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 2,
+      "entity_id": "ent-2-482282",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "internação",
+      "source_span": {
+        "end": 77,
+        "start": 59,
+        "text": "internação recente"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 2,
+      "entity_id": "ent-2-579849",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "ausência de evacuação",
+      "source_span": {
+        "end": 28,
+        "start": 7,
+        "text": "ausência de evacuação"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 2,
+      "entity_id": "ent-2-309990",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "3 dias",
+      "source_span": {
+        "end": 38,
+        "start": 32,
+        "text": "3 dias"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 3,
+      "entity_id": "ent-3-740818",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "",
+      "source_span": {}
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 4,
+      "entity_id": "ent-4-931012",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Trombose venosa profunda",
+      "source_span": {
+        "end": 132,
+        "start": 100,
+        "text": "extensa trombose venosa profunda"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 4,
+      "entity_id": "ent-4-114891",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Veia femoral comum",
+      "source_span": {
+        "end": 162,
+        "start": 144,
+        "text": "veia femoral comum"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 4,
+      "entity_id": "ent-4-734306",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Veia poplítea",
+      "source_span": {
+        "end": 210,
+        "start": 197,
+        "text": "veia poplítea"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 4,
+      "entity_id": "ent-4-643249",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Eco doppler",
+      "source_span": {
+        "end": 64,
+        "start": 49,
+        "text": "Eco doppler MIE"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 4,
+      "entity_id": "ent-4-224199",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Aspecto ecográfico",
+      "source_span": {
+        "end": 95,
+        "start": 66,
+        "text": "Aspecto ecográfico compatível"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 4,
+      "entity_id": "ent-4-267943",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "MIE",
+      "source_span": {
+        "end": 46,
+        "start": 43,
+        "text": "MIE"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 4,
+      "entity_id": "ent-4-800142",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "TVP",
+      "source_span": {
+        "end": 46,
+        "start": 36,
+        "text": "TVP em MIE"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 5,
+      "entity_id": "ent-5-497880",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "TEP bilateral",
+      "source_span": {
+        "end": 17,
+        "start": 4,
+        "text": "TEP bilateral"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 5,
+      "entity_id": "ent-5-500340",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "AngioTC pulmonar",
+      "source_span": {
+        "end": 36,
+        "start": 20,
+        "text": "AngioTC pulmonar"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 5,
+      "entity_id": "ent-5-819510",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Defeitos de enchimento",
+      "source_span": {
+        "end": 75,
+        "start": 53,
+        "text": "defeitos de enchimento"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 5,
+      "entity_id": "ent-5-304063",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Artéria pulmonar principal",
+      "source_span": {
+        "end": 105,
+        "start": 79,
+        "text": "artéria pulmonar principal"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 5,
+      "entity_id": "ent-5-209098",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Ramos lobares",
+      "source_span": {
+        "end": 124,
+        "start": 111,
+        "text": "ramos lobares"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 5,
+      "entity_id": "ent-5-136946",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Identificação",
+      "source_span": {
+        "end": 52,
+        "start": 38,
+        "text": "Identificam-se"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 5,
+      "entity_id": "ent-5-547419",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Pulmão",
+      "source_span": {
+        "end": 36,
+        "start": 28,
+        "text": "pulmonar"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 6,
+      "entity_id": "ent-6-651760",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "trombos segmentares",
+      "source_span": {
+        "end": 31,
+        "start": 12,
+        "text": "trombos segmentares"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 6,
+      "entity_id": "ent-6-80358",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "lobo inferior direito",
+      "source_span": {
+        "end": 60,
+        "start": 39,
+        "text": "lobo inferior direito"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 7,
+      "entity_id": "ent-7-778049",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "opacidade",
+      "source_span": {
+        "end": 53,
+        "start": 14,
+        "text": "opacidade com densidade de partes moles"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 7,
+      "entity_id": "ent-7-165517",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "densidade",
+      "source_span": {
+        "end": 53,
+        "start": 28,
+        "text": "densidade de partes moles"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 7,
+      "entity_id": "ent-7-391265",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "arredondada",
+      "source_span": {
+        "end": 79,
+        "start": 55,
+        "text": "grosseiramente arredonda"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 7,
+      "entity_id": "ent-7-807068",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "tamanho",
+      "source_span": {
+        "end": 91,
+        "start": 85,
+        "text": "2,3 cm"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 7,
+      "entity_id": "ent-7-924137",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "inespecífica",
+      "source_span": {
+        "end": 105,
+        "start": 93,
+        "text": "inespecífica"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 8,
+      "entity_id": "ent-8-789333",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Trombose",
+      "source_span": {
+        "end": 35,
+        "start": 2,
+        "text": "Trombose vasos ilíacos e femorais"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 8,
+      "entity_id": "ent-8-983048",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "AngioTC",
+      "source_span": {
+        "end": 55,
+        "start": 42,
+        "text": "AngioTC 01/11"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 8,
+      "entity_id": "ent-8-413348",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Trombose parcial subtotal",
+      "source_span": {
+        "end": 104,
+        "start": 57,
+        "text": "Trombose parcial subtotal da veia cava inferior"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 8,
+      "entity_id": "ent-8-558612",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Veia cava inferior",
+      "source_span": {
+        "end": 127,
+        "start": 86,
+        "text": "veia cava inferior (segmento infraRrenal)"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 8,
+      "entity_id": "ent-8-803687",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Trombose parcial",
+      "source_span": {
+        "end": 173,
+        "start": 128,
+        "text": "Trombose parcial da veia ilíaca comum direita"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 8,
+      "entity_id": "ent-8-121079",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Veia ilíaca comum",
+      "source_span": {
+        "end": 173,
+        "start": 148,
+        "text": "veia ilíaca comum direita"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 8,
+      "entity_id": "ent-8-670669",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Segmento infraRrenal",
+      "source_span": {
+        "end": 126,
+        "start": 106,
+        "text": "segmento infraRrenal"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 8,
+      "entity_id": "ent-8-218241",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Veia femoral",
+      "source_span": {
+        "end": 35,
+        "start": 2,
+        "text": "Trombose vasos ilíacos e femorais"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 9,
+      "entity_id": "ent-9-488169",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Trombose",
+      "source_span": {
+        "end": 67,
+        "start": 2,
+        "text": "Trombose completa dos vasos venosos ilíacos e femorais à esquerda"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 9,
+      "entity_id": "ent-9-431258",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Vasos venosos",
+      "source_span": {
+        "end": 56,
+        "start": 24,
+        "text": "vasos venosos ilíacos e femorais"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 9,
+      "entity_id": "ent-9-248732",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Ilíacos",
+      "source_span": {
+        "end": 45,
+        "start": 38,
+        "text": "ilíacos"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 9,
+      "entity_id": "ent-9-831209",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Femorais",
+      "source_span": {
+        "end": 56,
+        "start": 48,
+        "text": "femorais"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 9,
+      "entity_id": "ent-9-513875",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Completa",
+      "source_span": {
+        "end": 19,
+        "start": 11,
+        "text": "completa"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 9,
+      "entity_id": "ent-9-593200",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "À esquerda",
+      "source_span": {
+        "end": 67,
+        "start": 57,
+        "text": "à esquerda"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 9,
+      "entity_id": "ent-9-808929",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Vasos",
+      "source_span": {
+        "end": 29,
+        "start": 24,
+        "text": "vasos"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 9,
+      "entity_id": "ent-9-561227",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Venosos",
+      "source_span": {
+        "end": 37,
+        "start": 30,
+        "text": "venosos"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 10,
+      "entity_id": "ent-10-280557",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Paciente",
+      "source_span": {
+        "end": 17,
+        "start": 9,
+        "text": "paciente"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 10,
+      "entity_id": "ent-10-27267",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Leito de enfermaria",
+      "source_span": {
+        "end": 40,
+        "start": 21,
+        "text": "leito de enfermaria"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 10,
+      "entity_id": "ent-10-144684",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Desacompanhado",
+      "source_span": {
+        "end": 56,
+        "start": 42,
+        "text": "desacompanhado"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 10,
+      "entity_id": "ent-10-837901",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Lúcido",
+      "source_span": {
+        "end": 64,
+        "start": 58,
+        "text": "lúcido"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 10,
+      "entity_id": "ent-10-963076",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Orientado",
+      "source_span": {
+        "end": 76,
+        "start": 67,
+        "text": "orientado"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 10,
+      "entity_id": "ent-10-721402",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Eupneico",
+      "source_span": {
+        "end": 86,
+        "start": 78,
+        "text": "eupneico"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 10,
+      "entity_id": "ent-10-886079",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Ar ambiente",
+      "source_span": {
+        "end": 101,
+        "start": 90,
+        "text": "ar ambiente"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 11,
+      "entity_id": "ent-11-352639",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Edema",
+      "source_span": {
+        "end": 47,
+        "start": 38,
+        "text": "edema MIE"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 11,
+      "entity_id": "ent-11-393570",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Lesões eritematosas",
+      "source_span": {
+        "end": 76,
+        "start": 57,
+        "text": "lesões eritematosas"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 11,
+      "entity_id": "ent-11-56909",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Pé esquerdo",
+      "source_span": {
+        "end": 91,
+        "start": 80,
+        "text": "pé esquerdo"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 11,
+      "entity_id": "ent-11-611322",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Região plantar",
+      "source_span": {
+        "end": 111,
+        "start": 97,
+        "text": "região plantar"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 11,
+      "entity_id": "ent-11-287959",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Melhora importante",
+      "source_span": {
+        "end": 34,
+        "start": 16,
+        "text": "melhora importante"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 11,
+      "entity_id": "ent-11-934739",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Paciente",
+      "source_span": {
+        "end": 8,
+        "start": 0,
+        "text": "Paciente"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 11,
+      "entity_id": "ent-11-322996",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Direita",
+      "source_span": {
+        "end": 121,
+        "start": 114,
+        "text": "direita"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 11,
+      "entity_id": "ent-11-131765",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Relata",
+      "source_span": {
+        "end": 56,
+        "start": 50,
+        "text": "Relata"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 12,
+      "entity_id": "ent-12-740818",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "",
+      "source_span": {}
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 13,
+      "entity_id": "ent-13-556308",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "BEG",
+      "source_span": {
+        "end": 3,
+        "start": 0,
+        "text": "BEG"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 13,
+      "entity_id": "ent-13-710838",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "LOC",
+      "source_span": {
+        "end": 8,
+        "start": 5,
+        "text": "LOC"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 13,
+      "entity_id": "ent-13-573252",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "mucosas hipocoradas",
+      "source_span": {
+        "end": 29,
+        "start": 10,
+        "text": "mucosas hipocoradas"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 13,
+      "entity_id": "ent-13-657933",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "afebril",
+      "source_span": {
+        "end": 38,
+        "start": 31,
+        "text": "afebril"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 13,
+      "entity_id": "ent-13-911882",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "eupneico",
+      "source_span": {
+        "end": 97,
+        "start": 89,
+        "text": "eupneico"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 13,
+      "entity_id": "ent-13-744152",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "distendido",
+      "source_span": {
+        "end": 172,
+        "start": 154,
+        "text": "Abdome: distendido"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 13,
+      "entity_id": "ent-13-849984",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "edemaciado",
+      "source_span": {
+        "end": 255,
+        "start": 230,
+        "text": "MIE aqeucido e edemaciado"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 13,
+      "entity_id": "ent-13-657139",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "pulso pedioso palpável",
+      "source_span": {
+        "end": 345,
+        "start": 323,
+        "text": "pulso pedioso palpável"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 14,
+      "entity_id": "ent-14-790111",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Edema",
+      "source_span": {
+        "end": 41,
+        "start": 24,
+        "text": "edema assimétrico"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 14,
+      "entity_id": "ent-14-345948",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Assimétrico",
+      "source_span": {
+        "end": 41,
+        "start": 30,
+        "text": "assimétrico"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 14,
+      "entity_id": "ent-14-287791",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "MMII",
+      "source_span": {
+        "end": 49,
+        "start": 45,
+        "text": "MMII"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 14,
+      "entity_id": "ent-14-934739",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Paciente",
+      "source_span": {
+        "end": 8,
+        "start": 0,
+        "text": "Paciente"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 14,
+      "entity_id": "ent-14-952727",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Interna",
+      "source_span": {
+        "end": 16,
+        "start": 9,
+        "text": "interna"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 14,
+      "entity_id": "ent-14-120721",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Devido",
+      "source_span": {
+        "end": 23,
+        "start": 17,
+        "text": "devido"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 14,
+      "entity_id": "ent-14-490995",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Em",
+      "source_span": {
+        "end": 28,
+        "start": 26,
+        "text": "em"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 14,
+      "entity_id": "ent-14-612650",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Edema",
+      "source_span": {
+        "end": 29,
+        "start": 24,
+        "text": "edema"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 15,
+      "entity_id": "ent-15-660548",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "TVP",
+      "source_span": {
+        "end": 29,
+        "start": 11,
+        "text": "TVP extenso de MIE"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 15,
+      "entity_id": "ent-15-284075",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "TEP",
+      "source_span": {
+        "end": 60,
+        "start": 39,
+        "text": "TEP extenso bilateral"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 15,
+      "entity_id": "ent-15-979122",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "trombose",
+      "source_span": {
+        "end": 88,
+        "start": 63,
+        "text": "trombose de vasos ilíacos"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 15,
+      "entity_id": "ent-15-981780",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "MIE",
+      "source_span": {
+        "end": 29,
+        "start": 26,
+        "text": "MIE"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 15,
+      "entity_id": "ent-15-159874",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "ilíacos",
+      "source_span": {
+        "end": 88,
+        "start": 75,
+        "text": "vasos ilíacos"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 15,
+      "entity_id": "ent-15-322463",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "extenso",
+      "source_span": {
+        "end": 60,
+        "start": 43,
+        "text": "extenso bilateral"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 16,
+      "entity_id": "ent-16-638382",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Anticoagulação",
+      "source_span": {
+        "end": 35,
+        "start": 15,
+        "text": "anticoagulação plena"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 16,
+      "entity_id": "ent-16-851964",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Estável clínica",
+      "source_span": {
+        "end": 52,
+        "start": 37,
+        "text": "estável clínica"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 16,
+      "entity_id": "ent-16-581197",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Hemodinâmica",
+      "source_span": {
+        "end": 72,
+        "start": 55,
+        "text": "hemodinamicamente"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 16,
+      "entity_id": "ent-16-480370",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Investigação etiológica",
+      "source_span": {
+        "end": 100,
+        "start": 77,
+        "text": "investigação etiológica"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 17,
+      "entity_id": "ent-17-740818",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "",
+      "source_span": {}
+    }
+  ]
+}

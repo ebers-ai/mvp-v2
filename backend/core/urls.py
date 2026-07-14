@@ -8,5 +8,5 @@ from django.urls import include, path
 
 urlpatterns = [
     path("admin/", admin.site.urls),
-    path("control-review/", include("control_review.urls")),
+    path("workflow/", include("workflow.urls")),
 ]

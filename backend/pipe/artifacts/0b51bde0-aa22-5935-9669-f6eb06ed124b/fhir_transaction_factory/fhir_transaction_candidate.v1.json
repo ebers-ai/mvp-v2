@@ -1,0 +1,1184 @@
+{
+  "bundle_candidate": {
+    "blocked_entities": [
+      {
+        "entity_id": "ent-0-661034",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 12,
+          "start": 0,
+          "text": "Camila Souza"
+        }
+      },
+      {
+        "entity_id": "ent-0-665135",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 21,
+          "start": 14,
+          "text": "46 anos"
+        }
+      },
+      {
+        "entity_id": "ent-0-47415",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 34,
+          "start": 22,
+          "text": "Rafael Nunes"
+        }
+      },
+      {
+        "entity_id": "ent-0-239104",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 48,
+          "start": 43,
+          "text": "21/06"
+        }
+      },
+      {
+        "entity_id": "ent-0-208885",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 63,
+          "start": 58,
+          "text": "23/06"
+        }
+      },
+      {
+        "entity_id": "ent-0-917772",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 42,
+          "start": 35,
+          "text": "DI EMER"
+        }
+      },
+      {
+        "entity_id": "ent-0-341128",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 57,
+          "start": 51,
+          "text": "DI MEI"
+        }
+      },
+      {
+        "entity_id": "ent-0-326268",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 37,
+          "start": 35,
+          "text": "DI"
+        }
+      },
+      {
+        "entity_id": "ent-1-567377",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 13,
+          "start": 2,
+          "text": "Colelitíase"
+        }
+      },
+      {
+        "entity_id": "ent-1-456152",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 42,
+          "start": 33,
+          "text": "US abdome"
+        }
+      },
+      {
+        "entity_id": "ent-1-857675",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 108,
+          "start": 92,
+          "text": "Obesidade grau I"
+        }
+      },
+      {
+        "entity_id": "ent-1-825567",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 114,
+          "start": 111,
+          "text": "DLP"
+        }
+      },
+      {
+        "entity_id": "ent-1-933640",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 125,
+          "start": 122,
+          "text": "HAS"
+        }
+      },
+      {
+        "entity_id": "ent-1-682455",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 135,
+          "start": 133,
+          "text": "DM"
+        }
+      },
+      {
+        "entity_id": "ent-1-221366",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 183,
+          "start": 159,
+          "text": "Sinvastatina 20 mg/noite"
+        }
+      },
+      {
+        "entity_id": "ent-1-447517",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 265,
+          "start": 218,
+          "text": "Etilismo social, 1-2 doses aos finais de semana"
+        }
+      },
+      {
+        "entity_id": "ent-2-318073",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 18,
+          "start": 15,
+          "text": "DM2"
+        }
+      },
+      {
+        "entity_id": "ent-2-738379",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 24,
+          "start": 21,
+          "text": "HAS"
+        }
+      },
+      {
+        "entity_id": "ent-2-350961",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 51,
+          "start": 27,
+          "text": "Nega internações prévias"
+        }
+      },
+      {
+        "entity_id": "ent-3-833941",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 108,
+          "start": 83,
+          "text": "dor intensa em epigástrio"
+        }
+      },
+      {
+        "entity_id": "ent-3-958961",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 108,
+          "start": 98,
+          "text": "epigástrio"
+        }
+      },
+      {
+        "entity_id": "ent-3-985315",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 154,
+          "start": 124,
+          "text": "irradiação em faixa para dorso"
+        }
+      },
+      {
+        "entity_id": "ent-3-332508",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 175,
+          "start": 168,
+          "text": "náuseas"
+        }
+      },
+      {
+        "entity_id": "ent-3-305191",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 208,
+          "start": 178,
+          "text": "múltiplos episódios de vômitos"
+        }
+      },
+      {
+        "entity_id": "ent-3-673709",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 94,
+          "start": 66,
+          "text": "início súbito de dor intensa"
+        }
+      },
+      {
+        "entity_id": "ent-3-981298",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 154,
+          "start": 149,
+          "text": "dorso"
+        }
+      },
+      {
+        "entity_id": "ent-3-447969",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 44,
+          "start": 0,
+          "text": "História da Doença Atual conforme prontuário"
+        }
+      },
+      {
+        "entity_id": "ent-4-740818",
+        "reason": "missing_snomed_candidate",
+        "source_span": {}
+      },
+      {
+        "entity_id": "ent-5-740573",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 35,
+          "start": 12,
+          "text": "intolerância à dieta VO"
+        }
+      },
+      {
+        "entity_id": "ent-5-395732",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 35,
+          "start": 27,
+          "text": "dieta VO"
+        }
+      },
+      {
+        "entity_id": "ent-5-372274",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 57,
+          "start": 38,
+          "text": "procurou emergência"
+        }
+      },
+      {
+        "entity_id": "ent-6-740818",
+        "reason": "missing_snomed_candidate",
+        "source_span": {}
+      },
+      {
+        "entity_id": "ent-7-107776",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 125,
+          "start": 112,
+          "text": "dor abdominal"
+        }
+      },
+      {
+        "entity_id": "ent-7-695916",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 108,
+          "start": 90,
+          "text": "melhora importante"
+        }
+      },
+      {
+        "entity_id": "ent-7-833833",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 28,
+          "start": 20,
+          "text": "paciente"
+        }
+      },
+      {
+        "entity_id": "ent-7-784895",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 51,
+          "start": 32,
+          "text": "leito de enfermaria"
+        }
+      },
+      {
+        "entity_id": "ent-7-507422",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 80,
+          "start": 68,
+          "text": "Camila Souza"
+        }
+      },
+      {
+        "entity_id": "ent-7-964180",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 142,
+          "start": 138,
+          "text": "2/10"
+        }
+      },
+      {
+        "entity_id": "ent-7-414101",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 158,
+          "start": 144,
+          "text": "sem irradiação"
+        }
+      },
+      {
+        "entity_id": "ent-7-245040",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 9,
+          "start": 0,
+          "text": "Subjetivo"
+        }
+      },
+      {
+        "entity_id": "ent-8-109926",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 33,
+          "start": 7,
+          "text": "novos episódios de vômitos"
+        }
+      },
+      {
+        "entity_id": "ent-8-240630",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 66,
+          "start": 55,
+          "text": "náusea leve"
+        }
+      },
+      {
+        "entity_id": "ent-8-230550",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 85,
+          "start": 72,
+          "text": "dieta líquida"
+        }
+      },
+      {
+        "entity_id": "ent-8-445347",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 109,
+          "start": 97,
+          "text": "piora da dor"
+        }
+      },
+      {
+        "entity_id": "ent-8-143935",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 130,
+          "start": 112,
+          "text": "Diurese preservada"
+        }
+      },
+      {
+        "entity_id": "ent-8-19257",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 66,
+          "start": 55,
+          "text": "náusea leve"
+        }
+      },
+      {
+        "entity_id": "ent-8-987735",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 130,
+          "start": 112,
+          "text": "Diurese preservada"
+        }
+      },
+      {
+        "entity_id": "ent-8-382303",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 109,
+          "start": 97,
+          "text": "piora da dor"
+        }
+      },
+      {
+        "entity_id": "ent-9-741196",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 17,
+          "start": 11,
+          "text": "flatos"
+        }
+      },
+      {
+        "entity_id": "ent-9-826987",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 36,
+          "start": 29,
+          "text": "evacuou"
+        }
+      },
+      {
+        "entity_id": "ent-9-284313",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 53,
+          "start": 45,
+          "text": "admissão"
+        }
+      },
+      {
+        "entity_id": "ent-9-845807",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 64,
+          "start": 56,
+          "text": "Deambula"
+        }
+      },
+      {
+        "entity_id": "ent-9-858551",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 76,
+          "start": 69,
+          "text": "auxílio"
+        }
+      },
+      {
+        "entity_id": "ent-9-696992",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 36,
+          "start": 19,
+          "text": "ainda não evacuou"
+        }
+      },
+      {
+        "entity_id": "ent-9-72486",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 53,
+          "start": 37,
+          "text": "desde a admissão"
+        }
+      },
+      {
+        "entity_id": "ent-9-233839",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 76,
+          "start": 65,
+          "text": "sem auxílio"
+        }
+      },
+      {
+        "entity_id": "ent-10-195528",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 40,
+          "start": 29,
+          "text": "PAS 105-125"
+        }
+      },
+      {
+        "entity_id": "ent-10-375775",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 52,
+          "start": 43,
+          "text": "PAD 60-75"
+        }
+      },
+      {
+        "entity_id": "ent-10-479734",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 63,
+          "start": 55,
+          "text": "FC 68-88"
+        }
+      },
+      {
+        "entity_id": "ent-10-146726",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 74,
+          "start": 66,
+          "text": "FR 16-19"
+        }
+      },
+      {
+        "entity_id": "ent-10-237904",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 89,
+          "start": 77,
+          "text": "TAx máx 36,8"
+        }
+      },
+      {
+        "entity_id": "ent-10-195978",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 105,
+          "start": 92,
+          "text": "Sat O2 97-99%"
+        }
+      },
+      {
+        "entity_id": "ent-10-848211",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 266,
+          "start": 225,
+          "text": "Abdome: flácido, discretamente distendido"
+        }
+      },
+      {
+        "entity_id": "ent-10-753489",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 360,
+          "start": 335,
+          "text": "sem sinais de peritonismo"
+        }
+      },
+      {
+        "entity_id": "ent-11-400739",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 27,
+          "start": 20,
+          "text": "Hb 13,6"
+        }
+      },
+      {
+        "entity_id": "ent-11-252034",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 37,
+          "start": 30,
+          "text": "Ht 40,2"
+        }
+      },
+      {
+        "entity_id": "ent-11-317902",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 52,
+          "start": 40,
+          "text": "Leuco 14.900"
+        }
+      },
+      {
+        "entity_id": "ent-11-179308",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 67,
+          "start": 55,
+          "text": "Plaq 286.000"
+        }
+      },
+      {
+        "entity_id": "ent-11-879779",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 76,
+          "start": 70,
+          "text": "PCR 72"
+        }
+      },
+      {
+        "entity_id": "ent-11-452140",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 93,
+          "start": 87,
+          "text": "Cr 0,8"
+        }
+      },
+      {
+        "entity_id": "ent-11-386327",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 147,
+          "start": 140,
+          "text": "AST 186"
+        }
+      },
+      {
+        "entity_id": "ent-11-912770",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 191,
+          "start": 179,
+          "text": "Lipase 2.870"
+        }
+      },
+      {
+        "entity_id": "ent-12-378585",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 15,
+          "start": 2,
+          "text": "Paredes finas"
+        }
+      },
+      {
+        "entity_id": "ent-12-23889",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 42,
+          "start": 21,
+          "text": "líquido perivesicular"
+        }
+      },
+      {
+        "entity_id": "ent-12-792717",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 78,
+          "start": 45,
+          "text": "Murphy ultrassonográfico negativo"
+        }
+      },
+      {
+        "entity_id": "ent-12-183572",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 89,
+          "start": 81,
+          "text": "Colédoco"
+        }
+      },
+      {
+        "entity_id": "ent-12-280549",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 102,
+          "start": 90,
+          "text": "medindo 7 mm"
+        }
+      },
+      {
+        "entity_id": "ent-12-507416",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 129,
+          "start": 104,
+          "text": "sem cálculo identificável"
+        }
+      },
+      {
+        "entity_id": "ent-12-179331",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 139,
+          "start": 133,
+          "text": "método"
+        }
+      },
+      {
+        "entity_id": "ent-12-840604",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 28,
+          "start": 17,
+          "text": "sem líquido"
+        }
+      },
+      {
+        "entity_id": "ent-13-658546",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 6,
+          "start": 0,
+          "text": "Fígado"
+        }
+      },
+      {
+        "entity_id": "ent-13-277434",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 32,
+          "start": 11,
+          "text": "dimensões preservadas"
+        }
+      },
+      {
+        "entity_id": "ent-13-429833",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 58,
+          "start": 44,
+          "text": "aumento difuso"
+        }
+      },
+      {
+        "entity_id": "ent-13-201720",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 75,
+          "start": 62,
+          "text": "ecogenicidade"
+        }
+      },
+      {
+        "entity_id": "ent-14-711264",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 63,
+          "start": 21,
+          "text": "Pâncreas discretamente aumentado de volume"
+        }
+      },
+      {
+        "entity_id": "ent-14-730170",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 108,
+          "start": 65,
+          "text": "com densificação da gordura peripancreática"
+        }
+      },
+      {
+        "entity_id": "ent-14-123239",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 165,
+          "start": 110,
+          "text": "compatível com pancreatite aguda intersticial edematosa"
+        }
+      },
+      {
+        "entity_id": "ent-14-305993",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 165,
+          "start": 125,
+          "text": "pancreatite aguda intersticial edematosa"
+        }
+      },
+      {
+        "entity_id": "ent-14-17539",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 165,
+          "start": 125,
+          "text": "pancreatite aguda intersticial edematosa"
+        }
+      },
+      {
+        "entity_id": "ent-14-847902",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 19,
+          "start": 0,
+          "text": "TC abdome c/c 22/06"
+        }
+      },
+      {
+        "entity_id": "ent-14-113260",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 19,
+          "start": 0,
+          "text": "TC abdome c/c 22/06"
+        }
+      },
+      {
+        "entity_id": "ent-14-812620",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 108,
+          "start": 69,
+          "text": "densificação da gordura peripancreática"
+        }
+      },
+      {
+        "entity_id": "ent-15-153252",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 30,
+          "start": 2,
+          "text": "Ausência de áreas de necrose"
+        }
+      },
+      {
+        "entity_id": "ent-15-181056",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 40,
+          "start": 32,
+          "text": "coleções"
+        }
+      },
+      {
+        "entity_id": "ent-15-82518",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 61,
+          "start": 44,
+          "text": "trombose vascular"
+        }
+      },
+      {
+        "entity_id": "ent-15-773568",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 79,
+          "start": 64,
+          "text": "Vesícula biliar"
+        }
+      },
+      {
+        "entity_id": "ent-15-168640",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 108,
+          "start": 84,
+          "text": "cálculos em seu interior"
+        }
+      },
+      {
+        "entity_id": "ent-15-42616",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 133,
+          "start": 114,
+          "text": "sinais tomográficos"
+        }
+      },
+      {
+        "entity_id": "ent-15-647804",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 148,
+          "start": 137,
+          "text": "colecistite"
+        }
+      },
+      {
+        "entity_id": "ent-15-795995",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 30,
+          "start": 23,
+          "text": "necrose"
+        }
+      },
+      {
+        "entity_id": "ent-16-969307",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 53,
+          "start": 0,
+          "text": "Ausência de líquido livre em quantidade significativa"
+        }
+      },
+      {
+        "entity_id": "ent-16-610247",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 96,
+          "start": 68,
+          "text": "Discreta ectasia do colédoco"
+        }
+      },
+      {
+        "entity_id": "ent-16-586440",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 114,
+          "start": 98,
+          "text": "medindo até 7 mm"
+        }
+      },
+      {
+        "entity_id": "ent-16-191511",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 148,
+          "start": 116,
+          "text": "sem evidência de coledocolitíase"
+        }
+      },
+      {
+        "entity_id": "ent-16-492240",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 66,
+          "start": 56,
+          "text": "CPRM 23/06"
+        }
+      },
+      {
+        "entity_id": "ent-16-565327",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 53,
+          "start": 12,
+          "text": "líquido livre em quantidade significativa"
+        }
+      },
+      {
+        "entity_id": "ent-16-679981",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 96,
+          "start": 68,
+          "text": "Discreta ectasia do colédoco"
+        }
+      },
+      {
+        "entity_id": "ent-16-800257",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 114,
+          "start": 98,
+          "text": "medindo até 7 mm"
+        }
+      },
+      {
+        "entity_id": "ent-17-720237",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 43,
+          "start": 0,
+          "text": "Vias biliares intra-hepáticas não dilatadas"
+        }
+      },
+      {
+        "entity_id": "ent-17-571994",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 57,
+          "start": 46,
+          "text": "Colelitíase"
+        }
+      },
+      {
+        "entity_id": "ent-17-514880",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 101,
+          "start": 60,
+          "text": "Alterações inflamatórias peripancreáticas"
+        }
+      },
+      {
+        "entity_id": "ent-17-241791",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 127,
+          "start": 107,
+          "text": "coleções organizadas"
+        }
+      },
+      {
+        "entity_id": "ent-18-106265",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 36,
+          "start": 3,
+          "text": "Paciente interna por Camila Souza"
+        }
+      },
+      {
+        "entity_id": "ent-18-318440",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 65,
+          "start": 37,
+          "text": "de provável etiologia biliar"
+        }
+      },
+      {
+        "entity_id": "ent-18-634218",
+        "reason": "low_context_confidence;missing_snomed_candidate",
+        "source_span": {
+          "end": 93,
+          "start": 67,
+          "text": "sem critérios de gravidade"
+        }
+      },
+      {
+        "entity_id": "ent-18-212170",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 116,
+          "start": 94,
+          "text": "ou complicações locais"
+        }
+      },
+      {
+        "entity_id": "ent-19-541771",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 25,
+          "start": 10,
+          "text": "melhora clínica"
+        }
+      },
+      {
+        "entity_id": "ent-19-433747",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 56,
+          "start": 46,
+          "text": "hidratação"
+        }
+      },
+      {
+        "entity_id": "ent-19-548169",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 67,
+          "start": 58,
+          "text": "analgesia"
+        }
+      },
+      {
+        "entity_id": "ent-19-270954",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 99,
+          "start": 70,
+          "text": "progressão cautelosa da dieta"
+        }
+      },
+      {
+        "entity_id": "ent-20-226368",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 17,
+          "start": 0,
+          "text": "Enzimas hepáticas"
+        }
+      },
+      {
+        "entity_id": "ent-20-773342",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 32,
+          "start": 20,
+          "text": "bilirrubinas"
+        }
+      },
+      {
+        "entity_id": "ent-20-500586",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 47,
+          "start": 43,
+          "text": "CPRM"
+        }
+      },
+      {
+        "entity_id": "ent-20-290218",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 80,
+          "start": 65,
+          "text": "coledocolitíase"
+        }
+      },
+      {
+        "entity_id": "ent-20-610507",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 89,
+          "start": 81,
+          "text": "residual"
+        }
+      },
+      {
+        "entity_id": "ent-20-152633",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 118,
+          "start": 93,
+          "text": "necessidade atual de CPRE"
+        }
+      },
+      {
+        "entity_id": "ent-20-782731",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 61,
+          "start": 52,
+          "text": "evidência"
+        }
+      },
+      {
+        "entity_id": "ent-20-870163",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 41,
+          "start": 33,
+          "text": "em queda"
+        }
+      },
+      {
+        "entity_id": "ent-21-740818",
+        "reason": "missing_snomed_candidate",
+        "source_span": {}
+      },
+      {
+        "entity_id": "ent-22-740818",
+        "reason": "missing_snomed_candidate",
+        "source_span": {}
+      }
+    ],
+    "entry": [],
+    "resourceType": "Bundle",
+    "type": "transaction"
+  },
+  "correlation_id": "2a33b6ae-64a1-5924-ad46-f68df1f60250",
+  "created_at": "2026-07-14T16:13:35.100512Z",
+  "document_id": "1bd7eed7-1f75-5525-a0b7-f94b20fcee2f",
+  "provenance_draft": {
+    "entity": [
+      {
+        "role": "source",
+        "what": {
+          "identifier": {
+            "value": "1bd7eed7-1f75-5525-a0b7-f94b20fcee2f"
+          }
+        }
+      }
+    ],
+    "resourceType": "Provenance",
+    "target": []
+  },
+  "run_id": "0b51bde0-aa22-5935-9669-f6eb06ed124b",
+  "schemaVersion": "1.0.0",
+  "service": "fhir_transaction_factory",
+  "status": "review_required"
+}
