@@ -1,0 +1,38 @@
+{
+  "correlation_id": "9a35f7e4-408a-547e-9025-b36e1eda17b1",
+  "created_at": "2026-07-14T13:42:19.306351Z",
+  "document_id": "6dc29128-4abb-5ab2-afa6-de6001f9ada6",
+  "errors": [],
+  "input_artifacts": [
+    {
+      "correlation_id": "9a35f7e4-408a-547e-9025-b36e1eda17b1",
+      "created_at": "2026-07-14T13:42:19.298460Z",
+      "document_id": "6dc29128-4abb-5ab2-afa6-de6001f9ada6",
+      "run_id": "9cd65639-b4d0-587b-bcb7-5c5fa3797160",
+      "schema_name": "FhirTransactionCandidate",
+      "schema_version": "1.0.0",
+      "sha256": "3959b884607e448f0a8a3f8a1ea277768bd74366f43a3428ecab00777b98ee01",
+      "uri": "file:///Users/nemo/nautilus/startup_services/ebers/mvp-v2/backend/pipe/artifacts/9cd65639-b4d0-587b-bcb7-5c5fa3797160/fhir_transaction_factory/fhir_transaction_candidate.v1.json"
+    }
+  ],
+  "output_artifacts": [
+    {
+      "correlation_id": "9a35f7e4-408a-547e-9025-b36e1eda17b1",
+      "created_at": "2026-07-14T13:42:19.306332Z",
+      "document_id": "6dc29128-4abb-5ab2-afa6-de6001f9ada6",
+      "run_id": "9cd65639-b4d0-587b-bcb7-5c5fa3797160",
+      "schema_name": "ReconciliationResult",
+      "schema_version": "1.0.0",
+      "sha256": "ba18dcb46d09d8ba12e78841ada407bb9e706af09a159b7358fcb8dc1be531d8",
+      "uri": "file:///Users/nemo/nautilus/startup_services/ebers/mvp-v2/backend/pipe/artifacts/9cd65639-b4d0-587b-bcb7-5c5fa3797160/entity_reconciliation/reconciliation_result.v1.json"
+    }
+  ],
+  "run_id": "9cd65639-b4d0-587b-bcb7-5c5fa3797160",
+  "schemaVersion": "1.0.0",
+  "service": "entity_reconciliation",
+  "status": "review_required",
+  "summary": {
+    "decisions": 122,
+    "patient_context_owner": "entity_reconciliation"
+  }
+}

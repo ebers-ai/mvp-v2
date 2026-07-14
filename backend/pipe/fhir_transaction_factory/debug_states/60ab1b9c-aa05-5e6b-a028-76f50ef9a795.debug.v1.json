@@ -1,0 +1,38 @@
+{
+  "correlation_id": "7bdde3e6-c7e2-5ef0-bd85-be5116c2dfcd",
+  "created_at": "2026-07-14T15:17:44.390650Z",
+  "document_id": "4f7d2b5d-247b-5b99-aa29-52a5dca9f1b8",
+  "errors": [],
+  "input_artifacts": [
+    {
+      "correlation_id": "7bdde3e6-c7e2-5ef0-bd85-be5116c2dfcd",
+      "created_at": "2026-07-14T15:17:44.381958Z",
+      "document_id": "4f7d2b5d-247b-5b99-aa29-52a5dca9f1b8",
+      "run_id": "60ab1b9c-aa05-5e6b-a028-76f50ef9a795",
+      "schema_name": "TerminologyMappingResult",
+      "schema_version": "1.0.0",
+      "sha256": "8625ed93a8a1d2642afd9b15c105170a91072ae9828f4cb25626a41549a9c909",
+      "uri": "file:///Users/nemo/nautilus/startup_services/ebers/mvp-v2/backend/pipe/artifacts/60ab1b9c-aa05-5e6b-a028-76f50ef9a795/terminology_mapper/terminology_mapping_result.v1.json"
+    }
+  ],
+  "output_artifacts": [
+    {
+      "correlation_id": "7bdde3e6-c7e2-5ef0-bd85-be5116c2dfcd",
+      "created_at": "2026-07-14T15:17:44.390626Z",
+      "document_id": "4f7d2b5d-247b-5b99-aa29-52a5dca9f1b8",
+      "run_id": "60ab1b9c-aa05-5e6b-a028-76f50ef9a795",
+      "schema_name": "FhirTransactionCandidate",
+      "schema_version": "1.0.0",
+      "sha256": "85ef1f640d970f0e8c2b6730897143c6916f32b2b36dfc9f3f72bfe4a1bd0fea",
+      "uri": "file:///Users/nemo/nautilus/startup_services/ebers/mvp-v2/backend/pipe/artifacts/60ab1b9c-aa05-5e6b-a028-76f50ef9a795/fhir_transaction_factory/fhir_transaction_candidate.v1.json"
+    }
+  ],
+  "run_id": "60ab1b9c-aa05-5e6b-a028-76f50ef9a795",
+  "schemaVersion": "1.0.0",
+  "service": "fhir_transaction_factory",
+  "status": "review_required",
+  "summary": {
+    "blocked_entities": 133,
+    "entries": 0
+  }
+}

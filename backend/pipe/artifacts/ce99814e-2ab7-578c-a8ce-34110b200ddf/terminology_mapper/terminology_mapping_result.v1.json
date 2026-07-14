@@ -1,0 +1,927 @@
+{
+  "confidence": 0.72,
+  "correlation_id": "da88fd18-109e-5b5b-9bbe-4a80dd21e13a",
+  "created_at": "2026-07-14T17:09:05.112800Z",
+  "document_id": "5b24ad99-7754-5462-8824-7c47e1a9fb0b",
+  "run_id": "ce99814e-2ab7-578c-a8ce-34110b200ddf",
+  "schemaVersion": "1.0.0",
+  "service": "terminology_mapper",
+  "status": "review_required",
+  "terminology_mappings": [
+    {
+      "assertion_status": "present",
+      "chunk_id": 0,
+      "entity_id": "ent-0-814460",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Histopathology (procedure)",
+      "source_span": {
+        "end": 42,
+        "start": 19,
+        "text": "exame de histopatologia"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 0,
+      "entity_id": "ent-0-3029",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Medical imaging (procedure)",
+      "source_span": {
+        "end": 111,
+        "start": 89,
+        "text": "exame médico de imagem"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 1,
+      "entity_id": "ent-1-822878",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Hernia (disorder)",
+      "source_span": {
+        "end": 37,
+        "start": 12,
+        "text": "hérnia inguinal bilateral"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 1,
+      "entity_id": "ent-1-890117",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Surgery (procedure)",
+      "source_span": {
+        "end": 8,
+        "start": 0,
+        "text": "Cirurgia"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 1,
+      "entity_id": "ent-1-939289",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Comorbidity (finding)",
+      "source_span": {
+        "end": 69,
+        "start": 57,
+        "text": "comorbidades"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 1,
+      "entity_id": "ent-1-803175",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Allergy (finding)",
+      "source_span": {
+        "end": 84,
+        "start": 76,
+        "text": "alergias"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 2,
+      "entity_id": "ent-2-585940",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Pain (finding)",
+      "source_span": {
+        "end": 44,
+        "start": 33,
+        "text": "dor intensa"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 2,
+      "entity_id": "ent-2-492819",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Edema (finding)",
+      "source_span": {
+        "end": 90,
+        "start": 57,
+        "text": "edema em membro inferior esquerdo"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 2,
+      "entity_id": "ent-2-558571",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Lower limb (body structure)",
+      "source_span": {
+        "end": 90,
+        "start": 66,
+        "text": "membro inferior esquerdo"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 2,
+      "entity_id": "ent-2-888018",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Dyspnea (finding)",
+      "source_span": {
+        "end": 153,
+        "start": 145,
+        "text": "dispneia"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 2,
+      "entity_id": "ent-2-330232",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Chest pain (finding)",
+      "source_span": {
+        "end": 167,
+        "start": 155,
+        "text": "dor torácica"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 3,
+      "entity_id": "ent-3-435979",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Constipation (finding)",
+      "source_span": {
+        "end": 117,
+        "start": 96,
+        "text": "quadro de constipação"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 3,
+      "entity_id": "ent-3-285499",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Evacuation (finding)",
+      "source_span": {
+        "end": 39,
+        "start": 18,
+        "text": "ausência de evacuação"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 3,
+      "entity_id": "ent-3-600781",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Hospitalization (procedure)",
+      "source_span": {
+        "end": 91,
+        "start": 73,
+        "text": "internação recente"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 3,
+      "entity_id": "ent-3-429096",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Flight (observable)",
+      "source_span": {
+        "end": 153,
+        "start": 132,
+        "text": "viagem de voo recente"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 4,
+      "entity_id": "ent-4-588161",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Deep vein thrombosis (disorder)",
+      "source_span": {
+        "end": 53,
+        "start": 29,
+        "text": "trombose venosa profunda"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 4,
+      "entity_id": "ent-4-65018",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Left lower limb (body structure)",
+      "source_span": {
+        "end": 81,
+        "start": 57,
+        "text": "membro inferior esquerdo"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 4,
+      "entity_id": "ent-4-328513",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Doppler echocardiography (procedure)",
+      "source_span": {
+        "end": 105,
+        "start": 83,
+        "text": "Ecocardiograma Doppler"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 4,
+      "entity_id": "ent-4-195256",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Common femoral vein (body structure)",
+      "source_span": {
+        "end": 233,
+        "start": 215,
+        "text": "veia femoral comum"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 4,
+      "entity_id": "ent-4-578294",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Superficial femoral vein (body structure)",
+      "source_span": {
+        "end": 261,
+        "start": 237,
+        "text": "veia femoral superficial"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 4,
+      "entity_id": "ent-4-465251",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Popliteal vein (body structure)",
+      "source_span": {
+        "end": 291,
+        "start": 278,
+        "text": "veia poplítea"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 4,
+      "entity_id": "ent-4-938711",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Pulmonary embolism (disorder)",
+      "source_span": {
+        "end": 327,
+        "start": 293,
+        "text": "Tromboembolismo pulmonar bilateral"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 4,
+      "entity_id": "ent-4-872879",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Pulmonary computed tomography angiography (procedure)",
+      "source_span": {
+        "end": 370,
+        "start": 330,
+        "text": "Angiotomografia computadorizada pulmonar"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 4,
+      "entity_id": "ent-4-911046",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Pulmonary artery (body structure)",
+      "source_span": {
+        "end": 429,
+        "start": 413,
+        "text": "artéria pulmonar"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 4,
+      "entity_id": "ent-4-357041",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Filling defects (finding)",
+      "source_span": {
+        "end": 409,
+        "start": 387,
+        "text": "defeitos de enchimento"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 5,
+      "entity_id": "ent-5-782164",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Thrombus (finding)",
+      "source_span": {
+        "end": 17,
+        "start": 10,
+        "text": "trombos"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 5,
+      "entity_id": "ent-5-444825",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Opacity (finding)",
+      "source_span": {
+        "end": 83,
+        "start": 74,
+        "text": "opacidade"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 5,
+      "entity_id": "ent-5-52850",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Density (finding)",
+      "source_span": {
+        "end": 97,
+        "start": 88,
+        "text": "densidade"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 5,
+      "entity_id": "ent-5-135071",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Thrombosis (finding)",
+      "source_span": {
+        "end": 186,
+        "start": 178,
+        "text": "Trombose"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 5,
+      "entity_id": "ent-5-427403",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Iliac vein (body structure)",
+      "source_span": {
+        "end": 375,
+        "start": 364,
+        "text": "veia ilíaca"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 5,
+      "entity_id": "ent-5-765053",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Inferior vena cava (body structure)",
+      "source_span": {
+        "end": 319,
+        "start": 301,
+        "text": "veia cava inferior"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 5,
+      "entity_id": "ent-5-513887",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Computed tomography angiography (procedure)",
+      "source_span": {
+        "end": 258,
+        "start": 227,
+        "text": "Angiotomografia computadorizada"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 6,
+      "entity_id": "ent-6-329187",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Patient (observable)",
+      "source_span": {
+        "end": 17,
+        "start": 9,
+        "text": "paciente"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 6,
+      "entity_id": "ent-6-894538",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Ward (observable)",
+      "source_span": {
+        "end": 40,
+        "start": 30,
+        "text": "enfermaria"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 6,
+      "entity_id": "ent-6-965940",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Edema (finding)",
+      "source_span": {
+        "end": 183,
+        "start": 156,
+        "text": "edema em membros inferiores"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 6,
+      "entity_id": "ent-6-376778",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Lower limbs (body structure)",
+      "source_span": {
+        "end": 183,
+        "start": 165,
+        "text": "membros inferiores"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 6,
+      "entity_id": "ent-6-671876",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Respiration (finding)",
+      "source_span": {
+        "end": 99,
+        "start": 82,
+        "text": "respiração normal"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 6,
+      "entity_id": "ent-6-47414",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Air (observable)",
+      "source_span": {
+        "end": 114,
+        "start": 103,
+        "text": "ar ambiente"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 6,
+      "entity_id": "ent-6-805406",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Consciousness (finding)",
+      "source_span": {
+        "end": 76,
+        "start": 58,
+        "text": "lúcido e orientado"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 6,
+      "entity_id": "ent-6-151000",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Improvement (finding)",
+      "source_span": {
+        "end": 152,
+        "start": 134,
+        "text": "melhora importante"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 7,
+      "entity_id": "ent-7-12382",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Erythema (finding)",
+      "source_span": {
+        "end": 37,
+        "start": 18,
+        "text": "lesões eritematosas"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 7,
+      "entity_id": "ent-7-328544",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Foot (body structure)",
+      "source_span": {
+        "end": 52,
+        "start": 41,
+        "text": "pé esquerdo"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 7,
+      "entity_id": "ent-7-530346",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Foot (body structure)",
+      "source_span": {
+        "end": 80,
+        "start": 58,
+        "text": "região plantar direita"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 7,
+      "entity_id": "ent-7-60378",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Pruritus (finding)",
+      "source_span": {
+        "end": 94,
+        "start": 87,
+        "text": "prurido"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 7,
+      "entity_id": "ent-7-963959",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Trauma (finding)",
+      "source_span": {
+        "end": 158,
+        "start": 151,
+        "text": "traumas"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 8,
+      "entity_id": "ent-8-405971",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Mucous membranes (finding)",
+      "source_span": {
+        "end": 28,
+        "start": 21,
+        "text": "mucosas"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 8,
+      "entity_id": "ent-8-274483",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Hypocorism (finding)",
+      "source_span": {
+        "end": 40,
+        "start": 29,
+        "text": "hipocoradas"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 8,
+      "entity_id": "ent-8-374788",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Systolic blood pressure (finding)",
+      "source_span": {
+        "end": 113,
+        "start": 87,
+        "text": "pressão arterial sistólica"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 8,
+      "entity_id": "ent-8-14327",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Diastolic blood pressure (finding)",
+      "source_span": {
+        "end": 157,
+        "start": 130,
+        "text": "pressão arterial diastólica"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 8,
+      "entity_id": "ent-8-485669",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Heart rate (finding)",
+      "source_span": {
+        "end": 192,
+        "start": 173,
+        "text": "frequência cardíaca"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 8,
+      "entity_id": "ent-8-742413",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Eupnea (finding)",
+      "source_span": {
+        "end": 233,
+        "start": 225,
+        "text": "eupneico"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 8,
+      "entity_id": "ent-8-991796",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Oxygen saturation (finding)",
+      "source_span": {
+        "end": 267,
+        "start": 246,
+        "text": "saturação de oxigênio"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 8,
+      "entity_id": "ent-8-538933",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Abdomen distension (finding)",
+      "source_span": {
+        "end": 408,
+        "start": 389,
+        "text": "Abdômen: distendido"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 9,
+      "entity_id": "ent-9-137999",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Edema (finding)",
+      "source_span": {
+        "end": 67,
+        "start": 28,
+        "text": "edema assimétrico em membros inferiores"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 9,
+      "entity_id": "ent-9-588161",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Trombose venosa profunda (disorder)",
+      "source_span": {
+        "end": 112,
+        "start": 80,
+        "text": "trombose venosa profunda extensa"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 9,
+      "entity_id": "ent-9-934099",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Tromboembolismo pulmonar (disorder)",
+      "source_span": {
+        "end": 176,
+        "start": 134,
+        "text": "tromboembolismo pulmonar extenso bilateral"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 9,
+      "entity_id": "ent-9-867230",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Trombose (disorder)",
+      "source_span": {
+        "end": 215,
+        "start": 179,
+        "text": "trombose de vasos ilíacos e femorais"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 10,
+      "entity_id": "ent-10-243649",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Anticoagulation (procedure)",
+      "source_span": {
+        "end": 29,
+        "start": 15,
+        "text": "anticoagulação"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 10,
+      "entity_id": "ent-10-844893",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Stable (finding)",
+      "source_span": {
+        "end": 44,
+        "start": 37,
+        "text": "estável"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 10,
+      "entity_id": "ent-10-100660",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Hemodynamically stable (finding)",
+      "source_span": {
+        "end": 77,
+        "start": 60,
+        "text": "hemodinamicamente"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 10,
+      "entity_id": "ent-10-745684",
+      "requires_human_review": true,
+      "review_reason": "missing_snomed_candidate",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Etiological investigation (procedure)",
+      "source_span": {
+        "end": 105,
+        "start": 82,
+        "text": "investigação etiológica"
+      }
+    }
+  ]
+}

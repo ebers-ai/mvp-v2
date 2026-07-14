@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ebers.local/contracts/common/error_result.v1.schema.json",
+  "title": "ErrorResultV1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "service", "status", "error_code", "message", "created_at"],
+  "properties": {
+    "schemaVersion": { "type": "string", "const": "1.0.0" },
+    "service": { "type": "string" },
+    "status": { "type": "string", "const": "failed" },
+    "error_code": { "type": "string" },
+    "message": { "type": "string" },
+    "created_at": { "type": "string", "format": "date-time" }
+  }
+}
+

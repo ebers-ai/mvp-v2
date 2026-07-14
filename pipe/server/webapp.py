@@ -10,7 +10,6 @@ from fastapi.responses import JSONResponse, StreamingResponse
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 
-from pipe.agent.graph import agent, normalize_session_id
 from pipe.agent.persistence import load_latest_pipeline_state
 from pipe.agent.runtime_status import (
     delete_thread_by_user,
@@ -25,6 +24,7 @@ from pipe.agent.runtime_status import (
     mark_error,
     set_thread_favorite,
 )
+from pipe.server.services_runner import run_services_pipeline
 from langchain_core.messages import HumanMessage, AIMessage  # <-- IMPORTANTE
 
 app = FastAPI(title="Clinical Chat (LangGraph puro)")
@@ -190,6 +190,22 @@ def _ensure_users_table_and_seed(cur) -> None:
 
 def cfg(session_id: str):
     return {"configurable": {"thread_id": session_id}}
+
+
+def normalize_session_id(s: str | None) -> str:
+    s = (s or "web:anon").strip()
+    return s.replace(" ", "_")[:64]
+
+
+def _pipeline_execution_mode() -> str:
+    mode = (os.getenv("PIPELINE_EXECUTION_MODE", "legacy") or "legacy").strip().lower()
+    return "services" if mode == "services" else "legacy"
+
+
+def _legacy_agent():
+    from pipe.agent.graph import agent
+
+    return agent
 
 
 def _is_rate_limit_error(err: Exception) -> bool:
@@ -371,7 +387,15 @@ async def _run_pipeline_background(sid: str, text: str, max_attempts: int, user_
 
     for attempt in range(max_attempts):
         try:
-            await agent.ainvoke(state_in, config=cfg(sid))
+            if _pipeline_execution_mode() == "services":
+                await asyncio.to_thread(
+                    run_services_pipeline,
+                    text=text,
+                    session_id=sid,
+                    user_id=user_id,
+                )
+            else:
+                await _legacy_agent().ainvoke(state_in, config=cfg(sid))
             mark_completed(sid, "Pipeline concluída")
             last_error = None
             break
@@ -569,7 +593,7 @@ async def stream(session_id: str, input: str):
             "session_id": sid,
             "clinical_text_raw": input,
         }
-        async for chunk in agent.astream(state_in, config=cfg(sid)):
+        async for chunk in _legacy_agent().astream(state_in, config=cfg(sid)):
             yield f"data: {chunk}\n\n"
         yield "event: done\ndata: {}\n\n"
 

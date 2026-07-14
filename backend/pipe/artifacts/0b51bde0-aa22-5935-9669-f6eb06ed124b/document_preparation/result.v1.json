@@ -1,0 +1,564 @@
+{
+  "anonymized_document": {
+    "phi_map": {
+      "PHI_0001": "Camila Souza",
+      "PHI_0002": "Rafael Nunes",
+      "PHI_0003": "Daniela Fagundes"
+    },
+    "text": "<PHI_0001>, 46 anos\n<PHI_0002>\nDI EMER 21/06 | DI MEI 23/06\n# Colelitíase\n\n> Diagnosticada em US abdome em 2023\n> Sem acompanhamento cirúrgico regular\n\n# Obesidade grau I\n\n# DLP\n\n# Nega HAS\n\n# Nega DM\n\n# Nega alergias\n\n# MUC: Sinvastatina 20 mg/noite, uso irregular\n\n# Nega tabagismo\n\n# Etilismo social, 1-2 doses aos finais de semana\n\n# HMF: <PHI_0001> COLELITÍASE. <PHI_0002> DM2 E HAS\n\n# Nega internações prévias.\nHDA conforme prontuário: <PHI_0001> refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos. Relata piora após alimentação gordurosa. Nega diarreia, hematêmese, melena ou uso abusivo de álcool. Evoluiu com intolerância à dieta VO e procurou emergência.\n# Pancreatite aguda biliar\n\n> Lipase > 3x LSN\n> Colelitíase ao US\n> Sem necrose ou coleções à TC\n> BISAP 1\n\n# Elevação de enzimas canaliculares\n\n> Provável migração de cálculo\n> Sem sinais clínicos de colangite\n\n# Hipocalemia leve, corrigida\n\n> Associada a vômitos\nS: Encontro paciente em leito de enfermaria, acompanhada do <PHI_0001>. Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação. Nega novos episódios de vômitos desde ontem. Refere náusea leve após dieta líquida, porém sem piora da dor. Diurese preservada. Eliminando flatos, ainda não evacuou desde a admissão. Deambula sem auxílio.\nO\n\nBEG LOC MUC\nSV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA\n\nAR: MV+, SEM RA\nACV: RR 2T SS\nABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo\nEXT: bem perfundidas, sem edema, sem sinais de empastamento\nPELE: anictérica, sem equimoses em flancos ou região periumbilical\nExames:\n\nLabs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870\n\nLabs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742\n\nUS abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm. Paredes finas, sem líquido perivesicular. Murphy ultrassonográfico negativo. Colédoco medindo 7 mm, sem cálculo identificável ao método. Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade.\n\nTC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa. Ausência de áreas de necrose, coleções ou trombose vascular. Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite. Ausência de líquido livre em quantidade significativa.\n\nCPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase. Vias biliares intra-hepáticas não dilatadas. Colelitíase. Alterações inflamatórias peripancreáticas, sem coleções organizadas.\nI: Paciente interna por <PHI_0001> de provável etiologia biliar, sem critérios de gravidade ou complicações locais. Apresenta melhora clínica e laboratorial após hidratação, analgesia e progressão cautelosa da dieta. Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.\nCD\n\nProgredir dieta para pastosa hipolipídica conforme tolerância\nMantenho hidratação EV, com redução progressiva conforme ingesta VO\nMantenho analgesia e antiemético se necessário\nAcompanho dor abdominal, tolerância alimentar e função intestinal\nSolicito controle de hemograma, eletrólitos, função renal e perfil hepático amanhã\nAguardo avaliação da <PHI_0001> para colecistectomia videolaparoscópica na mesma internação\nSem indicação de ATB no momento\nSem indicação de CPRE na ausência de colangite ou obstrução persistente\nEstimulo deambulação\nOriento <PHI_0002> a avisar equipe de enfermagem em caso de piora da dor, vômitos, febre ou icterícia\nMantenho prescrição em vigência\nSe intercorrências, bipar plantão <PHI_0003>\nR2 MFC <PHI_0001> | R2 MEI <PHI_0002> | Equipe <PHI_0003>"
+  },
+  "chunks": [
+    {
+      "anon": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "error": null,
+      "id": 0,
+      "normalized": "",
+      "paragrafo": "MEDICINA INTERNA",
+      "raw": [
+        "<PHI_0001>, 46 anos",
+        "<PHI_0002>",
+        "DI EMER 21/06 | DI MEI 23/06"
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "error": null,
+      "id": 1,
+      "normalized": "",
+      "paragrafo": "PRÉVIO",
+      "raw": [
+        "# Colelitíase",
+        "",
+        "> Diagnosticada em US abdome em 2023",
+        "> Sem acompanhamento cirúrgico regular",
+        "",
+        "# Obesidade grau I",
+        "",
+        "# DLP",
+        "",
+        "# Nega HAS",
+        "",
+        "# Nega DM",
+        "",
+        "# Nega alergias",
+        "",
+        "# MUC: Sinvastatina 20 mg/noite, uso irregular",
+        "",
+        "# Nega tabagismo",
+        "",
+        "# Etilismo social, 1-2 doses aos finais de semana",
+        "",
+        "# HMF: <PHI_0001> COLELITÍASE. <PHI_0002> DM2 E HAS",
+        "",
+        "# Nega internações prévias."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": ". Rafael Nunes DM2 E HAS # Nega internações prévias.",
+      "error": null,
+      "id": 2,
+      "normalized": "",
+      "paragrafo": "PRÉVIO",
+      "raw": [
+        "# Colelitíase",
+        "",
+        "> Diagnosticada em US abdome em 2023",
+        "> Sem acompanhamento cirúrgico regular",
+        "",
+        "# Obesidade grau I",
+        "",
+        "# DLP",
+        "",
+        "# Nega HAS",
+        "",
+        "# Nega DM",
+        "",
+        "# Nega alergias",
+        "",
+        "# MUC: Sinvastatina 20 mg/noite, uso irregular",
+        "",
+        "# Nega tabagismo",
+        "",
+        "# Etilismo social, 1-2 doses aos finais de semana",
+        "",
+        "# HMF: <PHI_0001> COLELITÍASE. <PHI_0002> DM2 E HAS",
+        "",
+        "# Nega internações prévias."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "HDA conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "error": null,
+      "id": 3,
+      "normalized": "",
+      "paragrafo": "HDA",
+      "raw": [
+        "HDA conforme prontuário: <PHI_0001> refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos. Relata piora após alimentação gordurosa. Nega diarreia, hematêmese, melena ou uso abusivo de álcool. Evoluiu com intolerância à dieta VO e procurou emergência."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": ". Relata piora após alimentação gordurosa . Nega diarreia, hematêmese, melena ou uso abusivo de álcool .",
+      "error": null,
+      "id": 4,
+      "normalized": "",
+      "paragrafo": "HDA",
+      "raw": [
+        "HDA conforme prontuário: <PHI_0001> refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos. Relata piora após alimentação gordurosa. Nega diarreia, hematêmese, melena ou uso abusivo de álcool. Evoluiu com intolerância à dieta VO e procurou emergência."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Evoluiu com intolerância à dieta VO e procurou emergência.",
+      "error": null,
+      "id": 5,
+      "normalized": "",
+      "paragrafo": "HDA",
+      "raw": [
+        "HDA conforme prontuário: <PHI_0001> refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos. Relata piora após alimentação gordurosa. Nega diarreia, hematêmese, melena ou uso abusivo de álcool. Evoluiu com intolerância à dieta VO e procurou emergência."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "# Pancreatite aguda biliar > Lipase > 3x LSN > Colelitíase ao US > Sem necrose ou coleções à TC > BISAP 1 # Elevação de enzimas canaliculares > Provável migração de cálculo > Sem sinais clínicos de colangite # Hipocalemia leve, corrigida > Associada a vômitos",
+      "error": null,
+      "id": 6,
+      "normalized": "",
+      "paragrafo": "ATUAL",
+      "raw": [
+        "# Pancreatite aguda biliar",
+        "",
+        "> Lipase > 3x LSN",
+        "> Colelitíase ao US",
+        "> Sem necrose ou coleções à TC",
+        "> BISAP 1",
+        "",
+        "# Elevação de enzimas canaliculares",
+        "",
+        "> Provável migração de cálculo",
+        "> Sem sinais clínicos de colangite",
+        "",
+        "# Hipocalemia leve, corrigida",
+        "",
+        "> Associada a vômitos"
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "S: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "error": null,
+      "id": 7,
+      "normalized": "",
+      "paragrafo": "SUBJETIVO",
+      "raw": [
+        "S: Encontro paciente em leito de enfermaria, acompanhada do <PHI_0001>. Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação. Nega novos episódios de vômitos desde ontem. Refere náusea leve após dieta líquida, porém sem piora da dor. Diurese preservada. Eliminando flatos, ainda não evacuou desde a admissão. Deambula sem auxílio."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "error": null,
+      "id": 8,
+      "normalized": "",
+      "paragrafo": "SUBJETIVO",
+      "raw": [
+        "S: Encontro paciente em leito de enfermaria, acompanhada do <PHI_0001>. Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação. Nega novos episódios de vômitos desde ontem. Refere náusea leve após dieta líquida, porém sem piora da dor. Diurese preservada. Eliminando flatos, ainda não evacuou desde a admissão. Deambula sem auxílio."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "error": null,
+      "id": 9,
+      "normalized": "",
+      "paragrafo": "SUBJETIVO",
+      "raw": [
+        "S: Encontro paciente em leito de enfermaria, acompanhada do <PHI_0001>. Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação. Nega novos episódios de vômitos desde ontem. Refere náusea leve após dieta líquida, porém sem piora da dor. Diurese preservada. Eliminando flatos, ainda não evacuou desde a admissão. Deambula sem auxílio."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "O BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA AR: MV+, SEM RA ACV: RR 2T SS ABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "error": null,
+      "id": 10,
+      "normalized": "",
+      "paragrafo": "OBJETIVO",
+      "raw": [
+        "O",
+        "",
+        "BEG LOC MUC",
+        "SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA",
+        "",
+        "AR: MV+, SEM RA",
+        "ACV: RR 2T SS",
+        "ABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo",
+        "EXT: bem perfundidas, sem edema, sem sinais de empastamento",
+        "PELE: anictérica, sem equimoses em flancos ou região periumbilical"
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "error": null,
+      "id": 11,
+      "normalized": "",
+      "paragrafo": "EXAMES",
+      "raw": [
+        "Exames:",
+        "",
+        "Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870",
+        "",
+        "Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742",
+        "",
+        "US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm. Paredes finas, sem líquido perivesicular. Murphy ultrassonográfico negativo. Colédoco medindo 7 mm, sem cálculo identificável ao método. Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade.",
+        "",
+        "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa. Ausência de áreas de necrose, coleções ou trombose vascular. Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite. Ausência de líquido livre em quantidade significativa.",
+        "",
+        "CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase. Vias biliares intra-hepáticas não dilatadas. Colelitíase. Alterações inflamatórias peripancreáticas, sem coleções organizadas."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "error": null,
+      "id": 12,
+      "normalized": "",
+      "paragrafo": "EXAMES",
+      "raw": [
+        "Exames:",
+        "",
+        "Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870",
+        "",
+        "Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742",
+        "",
+        "US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm. Paredes finas, sem líquido perivesicular. Murphy ultrassonográfico negativo. Colédoco medindo 7 mm, sem cálculo identificável ao método. Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade.",
+        "",
+        "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa. Ausência de áreas de necrose, coleções ou trombose vascular. Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite. Ausência de líquido livre em quantidade significativa.",
+        "",
+        "CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase. Vias biliares intra-hepáticas não dilatadas. Colelitíase. Alterações inflamatórias peripancreáticas, sem coleções organizadas."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade .",
+      "error": null,
+      "id": 13,
+      "normalized": "",
+      "paragrafo": "EXAMES",
+      "raw": [
+        "Exames:",
+        "",
+        "Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870",
+        "",
+        "Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742",
+        "",
+        "US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm. Paredes finas, sem líquido perivesicular. Murphy ultrassonográfico negativo. Colédoco medindo 7 mm, sem cálculo identificável ao método. Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade.",
+        "",
+        "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa. Ausência de áreas de necrose, coleções ou trombose vascular. Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite. Ausência de líquido livre em quantidade significativa.",
+        "",
+        "CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase. Vias biliares intra-hepáticas não dilatadas. Colelitíase. Alterações inflamatórias peripancreáticas, sem coleções organizadas."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "error": null,
+      "id": 14,
+      "normalized": "",
+      "paragrafo": "EXAMES",
+      "raw": [
+        "Exames:",
+        "",
+        "Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870",
+        "",
+        "Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742",
+        "",
+        "US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm. Paredes finas, sem líquido perivesicular. Murphy ultrassonográfico negativo. Colédoco medindo 7 mm, sem cálculo identificável ao método. Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade.",
+        "",
+        "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa. Ausência de áreas de necrose, coleções ou trombose vascular. Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite. Ausência de líquido livre em quantidade significativa.",
+        "",
+        "CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase. Vias biliares intra-hepáticas não dilatadas. Colelitíase. Alterações inflamatórias peripancreáticas, sem coleções organizadas."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "error": null,
+      "id": 15,
+      "normalized": "",
+      "paragrafo": "EXAMES",
+      "raw": [
+        "Exames:",
+        "",
+        "Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870",
+        "",
+        "Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742",
+        "",
+        "US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm. Paredes finas, sem líquido perivesicular. Murphy ultrassonográfico negativo. Colédoco medindo 7 mm, sem cálculo identificável ao método. Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade.",
+        "",
+        "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa. Ausência de áreas de necrose, coleções ou trombose vascular. Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite. Ausência de líquido livre em quantidade significativa.",
+        "",
+        "CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase. Vias biliares intra-hepáticas não dilatadas. Colelitíase. Alterações inflamatórias peripancreáticas, sem coleções organizadas."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "error": null,
+      "id": 16,
+      "normalized": "",
+      "paragrafo": "EXAMES",
+      "raw": [
+        "Exames:",
+        "",
+        "Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870",
+        "",
+        "Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742",
+        "",
+        "US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm. Paredes finas, sem líquido perivesicular. Murphy ultrassonográfico negativo. Colédoco medindo 7 mm, sem cálculo identificável ao método. Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade.",
+        "",
+        "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa. Ausência de áreas de necrose, coleções ou trombose vascular. Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite. Ausência de líquido livre em quantidade significativa.",
+        "",
+        "CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase. Vias biliares intra-hepáticas não dilatadas. Colelitíase. Alterações inflamatórias peripancreáticas, sem coleções organizadas."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Vias biliares intra-hepáticas não dilatadas . Colelitíase . Alterações inflamatórias peripancreáticas, sem coleções organizadas.",
+      "error": null,
+      "id": 17,
+      "normalized": "",
+      "paragrafo": "EXAMES",
+      "raw": [
+        "Exames:",
+        "",
+        "Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870",
+        "",
+        "Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742",
+        "",
+        "US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm. Paredes finas, sem líquido perivesicular. Murphy ultrassonográfico negativo. Colédoco medindo 7 mm, sem cálculo identificável ao método. Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade.",
+        "",
+        "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa. Ausência de áreas de necrose, coleções ou trombose vascular. Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite. Ausência de líquido livre em quantidade significativa.",
+        "",
+        "CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase. Vias biliares intra-hepáticas não dilatadas. Colelitíase. Alterações inflamatórias peripancreáticas, sem coleções organizadas."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "I: Paciente interna por Camila Souza de provável etiologia biliar, sem critérios de gravidade ou complicações locais .",
+      "error": null,
+      "id": 18,
+      "normalized": "",
+      "paragrafo": "IMPRESSÃO",
+      "raw": [
+        "I: Paciente interna por <PHI_0001> de provável etiologia biliar, sem critérios de gravidade ou complicações locais. Apresenta melhora clínica e laboratorial após hidratação, analgesia e progressão cautelosa da dieta. Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Apresenta melhora clínica e laboratorial após hidratação, analgesia e progressão cautelosa da dieta .",
+      "error": null,
+      "id": 19,
+      "normalized": "",
+      "paragrafo": "IMPRESSÃO",
+      "raw": [
+        "I: Paciente interna por <PHI_0001> de provável etiologia biliar, sem critérios de gravidade ou complicações locais. Apresenta melhora clínica e laboratorial após hidratação, analgesia e progressão cautelosa da dieta. Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "error": null,
+      "id": 20,
+      "normalized": "",
+      "paragrafo": "IMPRESSÃO",
+      "raw": [
+        "I: Paciente interna por <PHI_0001> de provável etiologia biliar, sem critérios de gravidade ou complicações locais. Apresenta melhora clínica e laboratorial após hidratação, analgesia e progressão cautelosa da dieta. Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE."
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "CD Progredir dieta para pastosa hipolipídica conforme tolerância Mantenho hidratação EV, com redução progressiva conforme ingesta VO Mantenho analgesia e antiemético se necessário Acompanho dor abdominal, tolerância alimentar e função intestinal Solicito controle de hemograma, eletrólitos, função renal e perfil hepático amanhã Aguardo avaliação da Camila Souza para colecistectomia videolaparoscópica na mesma internação Sem indicação de ATB no momento Sem indicação de CPRE na ausência de colangite ou obstrução persistente Estimulo deambulação Oriento Rafael Nunes a avisar equipe de enfermagem em caso de piora da dor, vômitos, febre ou icterícia Mantenho prescrição em vigência Se intercorrências, bipar plantão Daniela Fagundes",
+      "error": null,
+      "id": 21,
+      "normalized": "",
+      "paragrafo": "CONDUTA",
+      "raw": [
+        "CD",
+        "",
+        "Progredir dieta para pastosa hipolipídica conforme tolerância",
+        "Mantenho hidratação EV, com redução progressiva conforme ingesta VO",
+        "Mantenho analgesia e antiemético se necessário",
+        "Acompanho dor abdominal, tolerância alimentar e função intestinal",
+        "Solicito controle de hemograma, eletrólitos, função renal e perfil hepático amanhã",
+        "Aguardo avaliação da <PHI_0001> para colecistectomia videolaparoscópica na mesma internação",
+        "Sem indicação de ATB no momento",
+        "Sem indicação de CPRE na ausência de colangite ou obstrução persistente",
+        "Estimulo deambulação",
+        "Oriento <PHI_0002> a avisar equipe de enfermagem em caso de piora da dor, vômitos, febre ou icterícia",
+        "Mantenho prescrição em vigência",
+        "Se intercorrências, bipar plantão <PHI_0003>"
+      ],
+      "status": "segmented"
+    },
+    {
+      "anon": "R2 MFC Camila Souza | R2 MEI Rafael Nunes | Equipe Daniela Fagundes",
+      "error": null,
+      "id": 22,
+      "normalized": "",
+      "paragrafo": "EQUIPE",
+      "raw": [
+        "R2 MFC <PHI_0001> | R2 MEI <PHI_0002> | Equipe <PHI_0003>"
+      ],
+      "status": "segmented"
+    }
+  ],
+  "confidence": 0.9,
+  "correlation_id": "2a33b6ae-64a1-5924-ad46-f68df1f60250",
+  "created_at": "2026-07-14T16:12:44.814708Z",
+  "document_id": "1bd7eed7-1f75-5525-a0b7-f94b20fcee2f",
+  "prepared_document": {
+    "block_count": 10,
+    "blocos": [
+      {
+        "linhas": [
+          "<PHI_0001>, 46 anos",
+          "<PHI_0002>",
+          "DI EMER 21/06 | DI MEI 23/06"
+        ],
+        "titulo_detectado": "MEDICINA INTERNA"
+      },
+      {
+        "linhas": [
+          "# Colelitíase",
+          "",
+          "> Diagnosticada em US abdome em 2023",
+          "> Sem acompanhamento cirúrgico regular",
+          "",
+          "# Obesidade grau I",
+          "",
+          "# DLP",
+          "",
+          "# Nega HAS",
+          "",
+          "# Nega DM",
+          "",
+          "# Nega alergias",
+          "",
+          "# MUC: Sinvastatina 20 mg/noite, uso irregular",
+          "",
+          "# Nega tabagismo",
+          "",
+          "# Etilismo social, 1-2 doses aos finais de semana",
+          "",
+          "# HMF: <PHI_0001> COLELITÍASE. <PHI_0002> DM2 E HAS",
+          "",
+          "# Nega internações prévias."
+        ],
+        "titulo_detectado": "PRÉVIO"
+      },
+      {
+        "linhas": [
+          "HDA conforme prontuário: <PHI_0001> refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos. Relata piora após alimentação gordurosa. Nega diarreia, hematêmese, melena ou uso abusivo de álcool. Evoluiu com intolerância à dieta VO e procurou emergência."
+        ],
+        "titulo_detectado": "HDA"
+      },
+      {
+        "linhas": [
+          "# Pancreatite aguda biliar",
+          "",
+          "> Lipase > 3x LSN",
+          "> Colelitíase ao US",
+          "> Sem necrose ou coleções à TC",
+          "> BISAP 1",
+          "",
+          "# Elevação de enzimas canaliculares",
+          "",
+          "> Provável migração de cálculo",
+          "> Sem sinais clínicos de colangite",
+          "",
+          "# Hipocalemia leve, corrigida",
+          "",
+          "> Associada a vômitos"
+        ],
+        "titulo_detectado": "ATUAL"
+      },
+      {
+        "linhas": [
+          "S: Encontro paciente em leito de enfermaria, acompanhada do <PHI_0001>. Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação. Nega novos episódios de vômitos desde ontem. Refere náusea leve após dieta líquida, porém sem piora da dor. Diurese preservada. Eliminando flatos, ainda não evacuou desde a admissão. Deambula sem auxílio."
+        ],
+        "titulo_detectado": "SUBJETIVO"
+      },
+      {
+        "linhas": [
+          "O",
+          "",
+          "BEG LOC MUC",
+          "SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA",
+          "",
+          "AR: MV+, SEM RA",
+          "ACV: RR 2T SS",
+          "ABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo",
+          "EXT: bem perfundidas, sem edema, sem sinais de empastamento",
+          "PELE: anictérica, sem equimoses em flancos ou região periumbilical"
+        ],
+        "titulo_detectado": "OBJETIVO"
+      },
+      {
+        "linhas": [
+          "Exames:",
+          "",
+          "Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870",
+          "",
+          "Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742",
+          "",
+          "US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm. Paredes finas, sem líquido perivesicular. Murphy ultrassonográfico negativo. Colédoco medindo 7 mm, sem cálculo identificável ao método. Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade.",
+          "",
+          "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa. Ausência de áreas de necrose, coleções ou trombose vascular. Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite. Ausência de líquido livre em quantidade significativa.",
+          "",
+          "CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase. Vias biliares intra-hepáticas não dilatadas. Colelitíase. Alterações inflamatórias peripancreáticas, sem coleções organizadas."
+        ],
+        "titulo_detectado": "EXAMES"
+      },
+      {
+        "linhas": [
+          "I: Paciente interna por <PHI_0001> de provável etiologia biliar, sem critérios de gravidade ou complicações locais. Apresenta melhora clínica e laboratorial após hidratação, analgesia e progressão cautelosa da dieta. Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE."
+        ],
+        "titulo_detectado": "IMPRESSÃO"
+      },
+      {
+        "linhas": [
+          "CD",
+          "",
+          "Progredir dieta para pastosa hipolipídica conforme tolerância",
+          "Mantenho hidratação EV, com redução progressiva conforme ingesta VO",
+          "Mantenho analgesia e antiemético se necessário",
+          "Acompanho dor abdominal, tolerância alimentar e função intestinal",
+          "Solicito controle de hemograma, eletrólitos, função renal e perfil hepático amanhã",
+          "Aguardo avaliação da <PHI_0001> para colecistectomia videolaparoscópica na mesma internação",
+          "Sem indicação de ATB no momento",
+          "Sem indicação de CPRE na ausência de colangite ou obstrução persistente",
+          "Estimulo deambulação",
+          "Oriento <PHI_0002> a avisar equipe de enfermagem em caso de piora da dor, vômitos, febre ou icterícia",
+          "Mantenho prescrição em vigência",
+          "Se intercorrências, bipar plantão <PHI_0003>"
+        ],
+        "titulo_detectado": "CONDUTA"
+      },
+      {
+        "linhas": [
+          "R2 MFC <PHI_0001> | R2 MEI <PHI_0002> | Equipe <PHI_0003>"
+        ],
+        "titulo_detectado": "EQUIPE"
+      }
+    ],
+    "source_text_sha256": "efd517e390cdf1da77f62320e2e53dd725dc1e6ed6068f61c7994780591224c2"
+  },
+  "run_id": "0b51bde0-aa22-5935-9669-f6eb06ed124b",
+  "schemaVersion": "1.0.0",
+  "service": "document_preparation",
+  "status": "completed"
+}

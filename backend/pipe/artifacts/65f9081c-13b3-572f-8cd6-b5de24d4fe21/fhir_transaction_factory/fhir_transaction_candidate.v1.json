@@ -1,0 +1,1161 @@
+{
+  "bundle_candidate": {
+    "blocked_entities": [
+      {
+        "entity_id": "ent-0-740818",
+        "reason": "missing_snomed_candidate",
+        "source_span": {}
+      },
+      {
+        "entity_id": "ent-1-897412",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 13,
+          "start": 2,
+          "text": "DPOC GOLD 3"
+        }
+      },
+      {
+        "entity_id": "ent-1-858162",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 33,
+          "start": 16,
+          "text": "Espirometria 2024"
+        }
+      },
+      {
+        "entity_id": "ent-1-101875",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 43,
+          "start": 35,
+          "text": "VEF1 42%"
+        }
+      },
+      {
+        "entity_id": "ent-1-605204",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 77,
+          "start": 46,
+          "text": "Duas exacerbações no último ano"
+        }
+      },
+      {
+        "entity_id": "ent-1-33009",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 115,
+          "start": 100,
+          "text": "Tabagismo ativo"
+        }
+      },
+      {
+        "entity_id": "ent-1-200841",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 157,
+          "start": 118,
+          "text": "Carga tabágica estimada em 60 maços-ano"
+        }
+      },
+      {
+        "entity_id": "ent-1-688444",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 163,
+          "start": 160,
+          "text": "HAS"
+        }
+      },
+      {
+        "entity_id": "ent-1-313908",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 319,
+          "start": 302,
+          "text": "Etilismo eventual"
+        }
+      },
+      {
+        "entity_id": "ent-2-505501",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 28,
+          "start": 16,
+          "text": "CA DE PULMÃO"
+        }
+      },
+      {
+        "entity_id": "ent-2-696150",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 52,
+          "start": 31,
+          "text": "Internação em 08/2025"
+        }
+      },
+      {
+        "entity_id": "ent-2-552754",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 76,
+          "start": 57,
+          "text": "exacerbação de DPOC"
+        }
+      },
+      {
+        "entity_id": "ent-2-936589",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 76,
+          "start": 72,
+          "text": "DPOC"
+        }
+      },
+      {
+        "entity_id": "ent-2-472564",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 110,
+          "start": 89,
+          "text": "pneumonia comunitária"
+        }
+      },
+      {
+        "entity_id": "ent-2-175982",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 52,
+          "start": 45,
+          "text": "08/2025"
+        }
+      },
+      {
+        "entity_id": "ent-2-593616",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 86,
+          "start": 77,
+          "text": "associada"
+        }
+      },
+      {
+        "entity_id": "ent-2-605639",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 15,
+          "start": 2,
+          "text": "Henrique Lima"
+        }
+      },
+      {
+        "entity_id": "ent-3-959761",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 93,
+          "start": 67,
+          "text": "piora da dispneia habitual"
+        }
+      },
+      {
+        "entity_id": "ent-3-895707",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 184,
+          "start": 153,
+          "text": "mudança da coloração do escarro"
+        }
+      },
+      {
+        "entity_id": "ent-3-159351",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 231,
+          "start": 216,
+          "text": "tosse produtiva"
+        }
+      },
+      {
+        "entity_id": "ent-3-318728",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 251,
+          "start": 234,
+          "text": "febre não aferida"
+        }
+      },
+      {
+        "entity_id": "ent-3-970955",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 184,
+          "start": 133,
+          "text": "aumento do volume e mudança da coloração do escarro"
+        }
+      },
+      {
+        "entity_id": "ent-3-797463",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 24,
+          "start": 0,
+          "text": "História da Doença Atual"
+        }
+      },
+      {
+        "entity_id": "ent-3-497054",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 44,
+          "start": 25,
+          "text": "conforme prontuário"
+        }
+      },
+      {
+        "entity_id": "ent-3-976946",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 59,
+          "start": 46,
+          "text": "Bruna Moreira"
+        }
+      },
+      {
+        "entity_id": "ent-4-605805",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 49,
+          "start": 30,
+          "text": "dispneia em repouso"
+        }
+      },
+      {
+        "entity_id": "ent-4-886980",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 85,
+          "start": 52,
+          "text": "dificuldade para completar frases"
+        }
+      },
+      {
+        "entity_id": "ent-4-635029",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 112,
+          "start": 93,
+          "text": "dor torácica típica"
+        }
+      },
+      {
+        "entity_id": "ent-4-139898",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 123,
+          "start": 114,
+          "text": "hemoptise"
+        }
+      },
+      {
+        "entity_id": "ent-4-920550",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 132,
+          "start": 125,
+          "text": "síncope"
+        }
+      },
+      {
+        "entity_id": "ent-4-955239",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 149,
+          "start": 136,
+          "text": "edema de MMII"
+        }
+      },
+      {
+        "entity_id": "ent-4-947803",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 149,
+          "start": 145,
+          "text": "MMII"
+        }
+      },
+      {
+        "entity_id": "ent-4-671968",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 25,
+          "start": 2,
+          "text": "Evoluiu nas últimas 24h"
+        }
+      },
+      {
+        "entity_id": "ent-5-313202",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 32,
+          "start": 2,
+          "text": "Exacerbação infecciosa de DPOC"
+        }
+      },
+      {
+        "entity_id": "ent-5-247431",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 54,
+          "start": 35,
+          "text": "Aumento de dispneia"
+        }
+      },
+      {
+        "entity_id": "ent-5-378887",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 86,
+          "start": 56,
+          "text": "volume e purulência do escarro"
+        }
+      },
+      {
+        "entity_id": "ent-5-120288",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 95,
+          "start": 89,
+          "text": "Em ATB"
+        }
+      },
+      {
+        "entity_id": "ent-5-674320",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 122,
+          "start": 98,
+          "text": "corticoterapia sistêmica"
+        }
+      },
+      {
+        "entity_id": "ent-5-355436",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 176,
+          "start": 166,
+          "text": "CURB-65: 1"
+        }
+      },
+      {
+        "entity_id": "ent-5-610670",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 247,
+          "start": 204,
+          "text": "Insuficiência respiratória aguda hipoxêmica"
+        }
+      },
+      {
+        "entity_id": "ent-5-237018",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 299,
+          "start": 282,
+          "text": "Em O2 suplementar"
+        }
+      },
+      {
+        "entity_id": "ent-6-654196",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 109,
+          "start": 101,
+          "text": "dispneia"
+        }
+      },
+      {
+        "entity_id": "ent-6-882951",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 128,
+          "start": 123,
+          "text": "tosse"
+        }
+      },
+      {
+        "entity_id": "ent-6-926417",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 154,
+          "start": 144,
+          "text": "tratamento"
+        }
+      },
+      {
+        "entity_id": "ent-6-442911",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 56,
+          "start": 46,
+          "text": "enfermaria"
+        }
+      },
+      {
+        "entity_id": "ent-6-304727",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 89,
+          "start": 82,
+          "text": "melhora"
+        }
+      },
+      {
+        "entity_id": "ent-6-973148",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 72,
+          "start": 58,
+          "text": "desacompanhado"
+        }
+      },
+      {
+        "entity_id": "ent-6-945500",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 97,
+          "start": 90,
+          "text": "parcial"
+        }
+      },
+      {
+        "entity_id": "ent-6-354639",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 140,
+          "start": 134,
+          "text": "início"
+        }
+      },
+      {
+        "entity_id": "ent-7-594424",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 29,
+          "start": 7,
+          "text": "expectoração amarelada"
+        }
+      },
+      {
+        "entity_id": "ent-7-745943",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 62,
+          "start": 57,
+          "text": "febre"
+        }
+      },
+      {
+        "entity_id": "ent-7-992164",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 76,
+          "start": 64,
+          "text": "dor torácica"
+        }
+      },
+      {
+        "entity_id": "ent-7-490647",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 87,
+          "start": 78,
+          "text": "hemoptise"
+        }
+      },
+      {
+        "entity_id": "ent-7-198772",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 115,
+          "start": 108,
+          "text": "Diurese"
+        }
+      },
+      {
+        "entity_id": "ent-7-434296",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 140,
+          "start": 118,
+          "text": "evacuações preservadas"
+        }
+      },
+      {
+        "entity_id": "ent-7-136920",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 105,
+          "start": 91,
+          "text": "outras queixas"
+        }
+      },
+      {
+        "entity_id": "ent-7-718701",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 49,
+          "start": 33,
+          "text": "menor quantidade"
+        }
+      },
+      {
+        "entity_id": "ent-8-102257",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 18,
+          "start": 10,
+          "text": "dieta VO"
+        }
+      },
+      {
+        "entity_id": "ent-8-357198",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 29,
+          "start": 21,
+          "text": "Deambula"
+        }
+      },
+      {
+        "entity_id": "ent-8-203409",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 44,
+          "start": 36,
+          "text": "banheiro"
+        }
+      },
+      {
+        "entity_id": "ent-8-760474",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 62,
+          "start": 49,
+          "text": "dispneia leve"
+        }
+      },
+      {
+        "entity_id": "ent-9-863803",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 40,
+          "start": 29,
+          "text": "PAS 115-140"
+        }
+      },
+      {
+        "entity_id": "ent-9-622399",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 52,
+          "start": 43,
+          "text": "PAD 65-85"
+        }
+      },
+      {
+        "entity_id": "ent-9-424132",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 64,
+          "start": 55,
+          "text": "FC 82-104"
+        }
+      },
+      {
+        "entity_id": "ent-9-986569",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 75,
+          "start": 67,
+          "text": "FR 20-26"
+        }
+      },
+      {
+        "entity_id": "ent-9-785853",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 90,
+          "start": 78,
+          "text": "TAx máx 37,4"
+        }
+      },
+      {
+        "entity_id": "ent-9-106598",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 106,
+          "start": 93,
+          "text": "Sat O2 90-94%"
+        }
+      },
+      {
+        "entity_id": "ent-9-984092",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 167,
+          "start": 143,
+          "text": "MV globalmente diminuído"
+        }
+      },
+      {
+        "entity_id": "ent-9-522499",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 494,
+          "start": 484,
+          "text": "Glasgow 15"
+        }
+      },
+      {
+        "entity_id": "ent-10-961223",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 27,
+          "start": 20,
+          "text": "Hb 14,8"
+        }
+      },
+      {
+        "entity_id": "ent-10-566149",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 37,
+          "start": 30,
+          "text": "Ht 44,2"
+        }
+      },
+      {
+        "entity_id": "ent-10-681319",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 52,
+          "start": 40,
+          "text": "Leuco 15.600"
+        }
+      },
+      {
+        "entity_id": "ent-10-144248",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 77,
+          "start": 65,
+          "text": "Plaq 279.000"
+        }
+      },
+      {
+        "entity_id": "ent-10-402123",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 86,
+          "start": 80,
+          "text": "PCR 98"
+        }
+      },
+      {
+        "entity_id": "ent-10-475958",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 94,
+          "start": 89,
+          "text": "Ur 39"
+        }
+      },
+      {
+        "entity_id": "ent-10-190167",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 103,
+          "start": 97,
+          "text": "Cr 0,9"
+        }
+      },
+      {
+        "entity_id": "ent-10-105454",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 276,
+          "start": 269,
+          "text": "pH 7,40"
+        }
+      },
+      {
+        "entity_id": "ent-11-215830",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 42,
+          "start": 18,
+          "text": "Hiperinsuflação pulmonar"
+        }
+      },
+      {
+        "entity_id": "ent-11-881798",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 82,
+          "start": 44,
+          "text": "retificação das cúpulas diafragmáticas"
+        }
+      },
+      {
+        "entity_id": "ent-11-588600",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 117,
+          "start": 85,
+          "text": "aumento dos espaços intercostais"
+        }
+      },
+      {
+        "entity_id": "ent-11-729848",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 10,
+          "start": 2,
+          "text": "RX tórax"
+        }
+      },
+      {
+        "entity_id": "ent-11-650108",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 16,
+          "start": 11,
+          "text": "16/05"
+        }
+      },
+      {
+        "entity_id": "ent-11-352464",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 82,
+          "start": 68,
+          "text": "diafragmáticas"
+        }
+      },
+      {
+        "entity_id": "ent-11-469202",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 117,
+          "start": 105,
+          "text": "intercostais"
+        }
+      },
+      {
+        "entity_id": "ent-12-17374",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 43,
+          "start": 0,
+          "text": "Opacidade alveolar em base pulmonar direita"
+        }
+      },
+      {
+        "entity_id": "ent-12-542934",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 43,
+          "start": 19,
+          "text": "em base pulmonar direita"
+        }
+      },
+      {
+        "entity_id": "ent-12-307859",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 83,
+          "start": 45,
+          "text": "podendo corresponder a foco infeccioso"
+        }
+      },
+      {
+        "entity_id": "ent-12-149477",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 127,
+          "start": 86,
+          "text": "Ausência de derrame pleural significativo"
+        }
+      },
+      {
+        "entity_id": "ent-12-632687",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 127,
+          "start": 86,
+          "text": "Ausência de derrame pleural significativo"
+        }
+      },
+      {
+        "entity_id": "ent-12-261925",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 127,
+          "start": 98,
+          "text": "derrame pleural significativo"
+        }
+      },
+      {
+        "entity_id": "ent-12-20814",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 43,
+          "start": 22,
+          "text": "base pulmonar direita"
+        }
+      },
+      {
+        "entity_id": "ent-12-593782",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 83,
+          "start": 68,
+          "text": "foco infeccioso"
+        }
+      },
+      {
+        "entity_id": "ent-13-267296",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 52,
+          "start": 30,
+          "text": "enfisema centrolobular"
+        }
+      },
+      {
+        "entity_id": "ent-13-521161",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 100,
+          "start": 84,
+          "text": "lobos superiores"
+        }
+      },
+      {
+        "entity_id": "ent-13-295382",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 8,
+          "start": 0,
+          "text": "TC tórax"
+        }
+      },
+      {
+        "entity_id": "ent-13-692734",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 38,
+          "start": 20,
+          "text": "Sinais de enfisema"
+        }
+      },
+      {
+        "entity_id": "ent-13-983267",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 18,
+          "start": 13,
+          "text": "17/05"
+        }
+      },
+      {
+        "entity_id": "ent-13-117905",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 12,
+          "start": 9,
+          "text": "s/c"
+        }
+      },
+      {
+        "entity_id": "ent-13-135902",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 80,
+          "start": 68,
+          "text": "predominando"
+        }
+      },
+      {
+        "entity_id": "ent-14-1705",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 25,
+          "start": 0,
+          "text": "Opacidades em vidro fosco"
+        }
+      },
+      {
+        "entity_id": "ent-14-118744",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 50,
+          "start": 28,
+          "text": "consolidação segmentar"
+        }
+      },
+      {
+        "entity_id": "ent-14-696441",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 75,
+          "start": 54,
+          "text": "lobo inferior direito"
+        }
+      },
+      {
+        "entity_id": "ent-14-308251",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 112,
+          "start": 93,
+          "text": "processo infeccioso"
+        }
+      },
+      {
+        "entity_id": "ent-15-904007",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 22,
+          "start": 0,
+          "text": "Ausência de cavitações"
+        }
+      },
+      {
+        "entity_id": "ent-15-440350",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 41,
+          "start": 26,
+          "text": "derrame pleural"
+        }
+      },
+      {
+        "entity_id": "ent-15-968297",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 67,
+          "start": 44,
+          "text": "Linfonodos mediastinais"
+        }
+      },
+      {
+        "entity_id": "ent-15-739359",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 84,
+          "start": 68,
+          "text": "subcentimétricos"
+        }
+      },
+      {
+        "entity_id": "ent-15-477177",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 106,
+          "start": 89,
+          "text": "aspecto reacional"
+        }
+      },
+      {
+        "entity_id": "ent-16-734055",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 59,
+          "start": 55,
+          "text": "DPOC"
+        }
+      },
+      {
+        "entity_id": "ent-16-555980",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 51,
+          "start": 29,
+          "text": "exacerbação infecciosa"
+        }
+      },
+      {
+        "entity_id": "ent-16-994628",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 75,
+          "start": 72,
+          "text": "PAC"
+        }
+      },
+      {
+        "entity_id": "ent-16-798730",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 100,
+          "start": 79,
+          "text": "lobo inferior direito"
+        }
+      },
+      {
+        "entity_id": "ent-16-104604",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 132,
+          "start": 106,
+          "text": "insuficiência respiratória"
+        }
+      },
+      {
+        "entity_id": "ent-16-927512",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 143,
+          "start": 133,
+          "text": "hipoxêmica"
+        }
+      },
+      {
+        "entity_id": "ent-16-984435",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 148,
+          "start": 144,
+          "text": "leve"
+        }
+      },
+      {
+        "entity_id": "ent-16-82126",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 24,
+          "start": 17,
+          "text": "interna"
+        }
+      },
+      {
+        "entity_id": "ent-17-328217",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 25,
+          "start": 10,
+          "text": "melhora clínica"
+        }
+      },
+      {
+        "entity_id": "ent-17-977079",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 73,
+          "start": 56,
+          "text": "broncodilatadores"
+        }
+      },
+      {
+        "entity_id": "ent-17-648728",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 89,
+          "start": 75,
+          "text": "corticoterapia"
+        }
+      },
+      {
+        "entity_id": "ent-17-156442",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 95,
+          "start": 92,
+          "text": "ATB"
+        }
+      },
+      {
+        "entity_id": "ent-17-986263",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 138,
+          "start": 106,
+          "text": "necessidade de baixo fluxo de O2"
+        }
+      },
+      {
+        "entity_id": "ent-18-270648",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 40,
+          "start": 21,
+          "text": "fadiga respiratória"
+        }
+      },
+      {
+        "entity_id": "ent-18-61785",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 73,
+          "start": 44,
+          "text": "retenção significativa de CO2"
+        }
+      },
+      {
+        "entity_id": "ent-18-75968",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 17,
+          "start": 4,
+          "text": "sinais atuais"
+        }
+      },
+      {
+        "entity_id": "ent-18-265426",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 66,
+          "start": 53,
+          "text": "significativa"
+        }
+      },
+      {
+        "entity_id": "ent-19-740818",
+        "reason": "missing_snomed_candidate",
+        "source_span": {}
+      },
+      {
+        "entity_id": "ent-20-740818",
+        "reason": "missing_snomed_candidate",
+        "source_span": {}
+      }
+    ],
+    "entry": [],
+    "resourceType": "Bundle",
+    "type": "transaction"
+  },
+  "correlation_id": "f58db79e-3aa4-5624-a3b4-9805c635ac11",
+  "created_at": "2026-07-14T16:29:32.550284Z",
+  "document_id": "0fcdf28c-2be1-509f-b4e0-0b60a7253f16",
+  "provenance_draft": {
+    "entity": [
+      {
+        "role": "source",
+        "what": {
+          "identifier": {
+            "value": "0fcdf28c-2be1-509f-b4e0-0b60a7253f16"
+          }
+        }
+      }
+    ],
+    "resourceType": "Provenance",
+    "target": []
+  },
+  "run_id": "65f9081c-13b3-572f-8cd6-b5de24d4fe21",
+  "schemaVersion": "1.0.0",
+  "service": "fhir_transaction_factory",
+  "status": "review_required"
+}

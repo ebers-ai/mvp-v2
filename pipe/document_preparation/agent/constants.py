@@ -1,0 +1,18 @@
+MEDICAL_DICT = {
+    "S": "Subjetivo",
+    "O": "Objetivo",
+    "A": "Avaliação",
+    "P": "Plano",
+    "I": "Impressão/Intervenção",
+    "HDA": "Hemorragia Digestiva Alta",
+    "HDP": "História Patológica Pregressa",
+    "HDB": "Hemorragia Digestiva Baixa",
+    "BEG": "Bom Estado Geral",
+    "LOC": "Lúcido e Orientado no Tempo e Espaço",
+    "MUC": "Mucosas Úmidas e Coradas",
+    "PAS": "Pressão Arterial Sistólica",
+    "PAD": "Pressão Arterial Diastólica",
+    "FC": "Frequência Cardíaca",
+    "FR": "Frequência Respiratória",
+    "Sat O2": "Saturação de Oxigênio",
+}

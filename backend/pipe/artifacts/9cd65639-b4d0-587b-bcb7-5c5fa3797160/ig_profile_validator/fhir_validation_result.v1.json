@@ -1,0 +1,17 @@
+{
+  "correlation_id": "9a35f7e4-408a-547e-9025-b36e1eda17b1",
+  "created_at": "2026-07-14T13:42:19.317047Z",
+  "document_id": "6dc29128-4abb-5ab2-afa6-de6001f9ada6",
+  "issues": [
+    {
+      "code": "review",
+      "message": "Há revisão humana pendente",
+      "severity": "error"
+    }
+  ],
+  "run_id": "9cd65639-b4d0-587b-bcb7-5c5fa3797160",
+  "schemaVersion": "1.0.0",
+  "service": "ig_profile_validator",
+  "status": "blocked",
+  "valid": false
+}

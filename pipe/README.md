@@ -1,8 +1,9 @@
 # Ebers Cloud Run Pipeline
 
-This directory now contains the initial deployable split of the clinical
-pipeline. The legacy pipeline under `pipe/agent` and `pipe/server` remains in
-place while the new services are validated.
+This directory contains the clinical pipeline split into independently
+deployable Cloud Run packages. The legacy pipeline under `pipe/agent` and the
+existing backend under `pipe/server` remain in place while the split services
+are validated.
 
 ## Services
 
@@ -16,11 +17,9 @@ pipe/entity_reconciliation
 pipe/grounding_validator
 pipe/ig_profile_validator
 pipe/fhir_upsert_service
-pipe/human_review_portal
-pipe/ops/dlq_manager
 ```
 
-Each service has:
+Agent/model services have:
 
 ```text
 agent/graph.py
@@ -31,13 +30,14 @@ debug_states/.gitkeep
 Dockerfile
 ```
 
+Deterministic HTTP services use `service.py` instead of `agent/`.
+
 ## Local Flow
 
 ```text
 Ingestion API
 -> Document Preparation
--> AI Extraction /categorize
--> Terminology Mapper /concepts
+-> AI Extraction /concepts
 -> AI Extraction /assertions
 -> Terminology Mapper /snomed
 -> FHIR Transaction Factory
@@ -47,19 +47,14 @@ Ingestion API
 -> FHIR Upsert Service
 ```
 
-Run locally:
+The existing backend coordinates local execution. Select the execution mode
+explicitly:
 
 ```bash
-python pipe/scripts/run_pipeline_local.py --text "Paciente refere dor abdominal. Nega febre."
+PIPELINE_EXECUTION_MODE=legacy
+PIPELINE_EXECUTION_MODE=services
 ```
 
-By default, the new services execute their graphs and artifact/debug behavior
-without invoking the legacy clinical nodes. To call the existing node functions
-from `pipe/agent/workflow.py`, set:
-
-```bash
-PIPE_ENABLE_LEGACY_ADAPTERS=true
-```
-
-The legacy pipeline is intentionally preserved until the split services have
-comparative tests and production-ready integrations.
+`legacy` keeps `/chat` on the monolithic LangGraph. `services` makes `/chat`
+call the split services through ArtifactReference checkpoints under
+`pipe/artifacts/{run_id}/`.

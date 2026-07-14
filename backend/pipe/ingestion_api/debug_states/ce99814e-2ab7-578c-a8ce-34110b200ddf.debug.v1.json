@@ -1,0 +1,27 @@
+{
+  "correlation_id": "da88fd18-109e-5b5b-9bbe-4a80dd21e13a",
+  "created_at": "2026-07-14T17:07:18.256613Z",
+  "document_id": "5b24ad99-7754-5462-8824-7c47e1a9fb0b",
+  "errors": [],
+  "input_artifacts": [],
+  "output_artifacts": [
+    {
+      "correlation_id": "da88fd18-109e-5b5b-9bbe-4a80dd21e13a",
+      "created_at": "2026-07-14T17:07:18.256581Z",
+      "document_id": "5b24ad99-7754-5462-8824-7c47e1a9fb0b",
+      "run_id": "ce99814e-2ab7-578c-a8ce-34110b200ddf",
+      "schema_name": "IngestionResult",
+      "schema_version": "1.0.0",
+      "sha256": "bc60051e4ee309790d6739b5d92e1d6f9e0dd5125f097d3397f2cc9fb697cfa6",
+      "uri": "file:///Users/nemo/nautilus/startup_services/ebers/mvp-v2/backend/pipe/artifacts/ce99814e-2ab7-578c-a8ce-34110b200ddf/ingestion_api/raw_document.v1.json"
+    }
+  ],
+  "run_id": "ce99814e-2ab7-578c-a8ce-34110b200ddf",
+  "schemaVersion": "1.0.0",
+  "service": "ingestion_api",
+  "status": "completed",
+  "summary": {
+    "chars": 2464,
+    "lines": 42
+  }
+}

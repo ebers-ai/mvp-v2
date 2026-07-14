@@ -1,0 +1,523 @@
+{
+  "anonymized_document": {
+    "phi_map": {
+      "PHI_0001": "Bruna Moreira",
+      "PHI_0002": "Henrique Lima",
+      "PHI_0003": "Roberto Menezes"
+    },
+    "text": "<PHI_0001>, 58 anos\n<PHI_0002>\nDI EMER 16/05 | DI MEI 17/05\n# DPOC GOLD 3\n> Espirometria 2024: VEF1 42%\n> Duas exacerbações no último ano\n> Sem O2 domiciliar\n\n# Tabagismo ativo\n> Carga tabágica estimada em 60 maços-ano\n\n# HAS\n# Nega DM\n# Nega alergias\n# MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia\n\n# Etilismo eventual\n\n# HMF: <PHI_0001> HAS. <PHI_0002> CA DE PULMÃO\n\n# Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.\nHDA conforme prontuário: <PHI_0001> refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida. Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases. Nega dor torácica típica, hemoptise, síncope ou edema de MMII.\n# Exacerbação infecciosa de DPOC\n> Aumento de dispneia, volume e purulência do escarro\n> Em ATB e corticoterapia sistêmica\n\n# <PHI_0001> em base pulmonar direita\n> CURB-65: 1\n> Sem critérios de sepse\n\n# Insuficiência respiratória aguda hipoxêmica\n> Sem hipercapnia significativa\n> Em O2 suplementar\nS: Encontro <PHI_0001> em leito de enfermaria, desacompanhado. Refere melhora parcial da dispneia e redução da tosse após início do tratamento. Mantém expectoração amarelada em menor quantidade. Nega febre, dor torácica, hemoptise ou outras queixas. Diurese e evacuações preservadas. Aceitando dieta VO. Deambula até o banheiro com dispneia leve.\nO\nREG LOC MUC\nSV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min\n\nAR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento\nACV: RR 2T SS\nABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa\nEXT: bem perfundidas, sem edema, sem sinais de empastamento\nNEURO: Glasgow 15, sem déficits focais evidentes\nExames:\n\nLabs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8\n\nLabs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9\n\nGaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4\n\nPainel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados.\n\nRX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais. Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso. Ausência de derrame pleural significativo.\n\nTC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores. Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso. Ausência de cavitações ou derrame pleural. Linfonodos mediastinais subcentimétricos, de aspecto reacional.\nI: <PHI_0001> interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve. Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2. Sem sinais atuais de fadiga respiratória ou retenção significativa de CO2.\nCD\n\nMantenho amoxicilina-clavulanato associado a azitromicina\nMantenho prednisona 40 mg/dia por 5 dias\nMantenho salbutamol e ipratrópio inalatório de horário\nMantenho budesonida/formoterol\nTitular O2 para Sat alvo entre 88-92%\nFisioterapia respiratória e motora\nEstimulo higiene brônquica e hidratação VO\nSolicito controle de labs amanhã\nAvaliar retirada progressiva de O2 conforme tolerância\nOrientação intensiva para cessação do tabagismo\nAvaliar encaminhamento para pneumologia e reabilitação pulmonar na alta\nOriento <PHI_0001> a avisar equipe de enfermagem em caso de piora da dispneia, sonolência ou dor torácica\nMantenho prescrição em vigência\nSe intercorrências, bipar plantão MEI\nR2 MFC <PHI_0001> | R2 MEI <PHI_0002> | Equipe <PHI_0003>"
+  },
+  "chunks": [
+    {
+      "anon": "Bruna Moreira, 58 anos Henrique Lima DI EMER 16/05 | DI MEI 17/05",
+      "error": null,
+      "id": 0,
+      "normalized": "Bruna Moreira, 58 anos, Henrique Lima, Data de Internação Emergencial 16 de maio, Data de Internação Médica 17 de maio.",
+      "paragrafo": "Medicina Interna",
+      "raw": [
+        "<PHI_0001>, 58 anos",
+        "<PHI_0002>",
+        "DI EMER 16/05 | DI MEI 17/05"
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": "# DPOC GOLD 3 > Espirometria 2024: VEF1 42% > Duas exacerbações no último ano > Sem O2 domiciliar # Tabagismo ativo > Carga tabágica estimada em 60 maços-ano # HAS # Nega DM # Nega alergias # MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia # Etilismo eventual # HMF: Bruna Moreira HAS",
+      "error": null,
+      "id": 1,
+      "normalized": "Doença Pulmonar Obstrutiva Crônica, classificação GOLD 3. Espirometria 2024: Volume Expiratório Forçado no Primeiro Segundo (VEF1) 42%. Duas exacerbações no último ano. Sem oxigenoterapia domiciliar. Tabagismo ativo, carga tabágica estimada em 60 maços-ano. Hipertensão Arterial Sistêmica (HAS). Nega Diabetes Mellitus (DM). Nega alergias. Medicações em uso: Tiotrópio 2 jatos por dia; Formoterol/budesonida 12/400 microgramas a cada 12 horas; Salbutamol sob demanda; Amlodipino 5 miligramas por dia. Etilismo eventual. Histórico familiar: Bruna Moreira com hipertensão arterial sistêmica.",
+      "paragrafo": "Prévio",
+      "raw": [
+        "# DPOC GOLD 3",
+        "> Espirometria 2024: VEF1 42%",
+        "> Duas exacerbações no último ano",
+        "> Sem O2 domiciliar",
+        "",
+        "# Tabagismo ativo",
+        "> Carga tabágica estimada em 60 maços-ano",
+        "",
+        "# HAS",
+        "# Nega DM",
+        "# Nega alergias",
+        "# MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia",
+        "",
+        "# Etilismo eventual",
+        "",
+        "# HMF: <PHI_0001> HAS. <PHI_0002> CA DE PULMÃO",
+        "",
+        "# Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária."
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": ". Henrique Lima CA DE PULMÃO # Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária.",
+      "error": null,
+      "id": 2,
+      "normalized": "Henrique Lima, câncer de pulmão. Internação em agosto de 2025 por exacerbação de Doença Pulmonar Obstrutiva Crônica associada a pneumonia comunitária.",
+      "paragrafo": "Prévio",
+      "raw": [
+        "# DPOC GOLD 3",
+        "> Espirometria 2024: VEF1 42%",
+        "> Duas exacerbações no último ano",
+        "> Sem O2 domiciliar",
+        "",
+        "# Tabagismo ativo",
+        "> Carga tabágica estimada em 60 maços-ano",
+        "",
+        "# HAS",
+        "# Nega DM",
+        "# Nega alergias",
+        "# MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia",
+        "",
+        "# Etilismo eventual",
+        "",
+        "# HMF: <PHI_0001> HAS. <PHI_0002> CA DE PULMÃO",
+        "",
+        "# Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária."
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": "HDA conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida",
+      "error": null,
+      "id": 3,
+      "normalized": "História da Doença Atual conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente quatro dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida.",
+      "paragrafo": "Hemorragia Digestiva Alta",
+      "raw": [
+        "HDA conforme prontuário: <PHI_0001> refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida. Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases. Nega dor torácica típica, hemoptise, síncope ou edema de MMII."
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": ". Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases . Nega dor torácica típica, hemoptise, síncope ou edema de MMII.",
+      "error": null,
+      "id": 4,
+      "normalized": "Evoluiu nas últimas 24 horas com dispneia em repouso e dificuldade para completar frases. Nega dor torácica típica, hemoptise, síncope ou edema de membros inferiores.",
+      "paragrafo": "Hemorragia Digestiva Alta",
+      "raw": [
+        "HDA conforme prontuário: <PHI_0001> refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida. Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases. Nega dor torácica típica, hemoptise, síncope ou edema de MMII."
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": "# Exacerbação infecciosa de DPOC > Aumento de dispneia, volume e purulência do escarro > Em ATB e corticoterapia sistêmica # Bruna Moreira em base pulmonar direita > CURB-65: 1 > Sem critérios de sepse # Insuficiência respiratória aguda hipoxêmica > Sem hipercapnia significativa > Em O2 suplementar",
+      "error": null,
+      "id": 5,
+      "normalized": "Exacerbação infecciosa de Doença Pulmonar Obstrutiva Crônica, com aumento de dispneia, volume e purulência do escarro. Paciente em antibioticoterapia e corticoterapia sistêmica. Bruna Moreira apresenta comprometimento pulmonar à direita. Avaliação CURB-65: 1. Sem critérios de sepse. Insuficiência respiratória aguda hipoxêmica, sem hipercapnia significativa. Paciente em oxigenoterapia suplementar.",
+      "paragrafo": "Atual",
+      "raw": [
+        "# Exacerbação infecciosa de DPOC",
+        "> Aumento de dispneia, volume e purulência do escarro",
+        "> Em ATB e corticoterapia sistêmica",
+        "",
+        "# <PHI_0001> em base pulmonar direita",
+        "> CURB-65: 1",
+        "> Sem critérios de sepse",
+        "",
+        "# Insuficiência respiratória aguda hipoxêmica",
+        "> Sem hipercapnia significativa",
+        "> Em O2 suplementar"
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": "S: Encontro Bruna Moreira em leito de enfermaria, desacompanhado . Refere melhora parcial da dispneia e redução da tosse após início do tratamento .",
+      "error": null,
+      "id": 6,
+      "normalized": "Encontro Bruna Moreira em leito de enfermaria, desacompanhada. Refere melhora parcial da dispneia e redução da tosse após o início do tratamento.",
+      "paragrafo": "SUBJETIVO",
+      "raw": [
+        "S: Encontro <PHI_0001> em leito de enfermaria, desacompanhado. Refere melhora parcial da dispneia e redução da tosse após início do tratamento. Mantém expectoração amarelada em menor quantidade. Nega febre, dor torácica, hemoptise ou outras queixas. Diurese e evacuações preservadas. Aceitando dieta VO. Deambula até o banheiro com dispneia leve."
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": "Mantém expectoração amarelada em menor quantidade . Nega febre, dor torácica, hemoptise ou outras queixas . Diurese e evacuações preservadas .",
+      "error": null,
+      "id": 7,
+      "normalized": "Mantém expectoração amarelada em menor quantidade. Nega febre, dor torácica, hemoptise ou outras queixas. Diurese e evacuações preservadas.",
+      "paragrafo": "SUBJETIVO",
+      "raw": [
+        "S: Encontro <PHI_0001> em leito de enfermaria, desacompanhado. Refere melhora parcial da dispneia e redução da tosse após início do tratamento. Mantém expectoração amarelada em menor quantidade. Nega febre, dor torácica, hemoptise ou outras queixas. Diurese e evacuações preservadas. Aceitando dieta VO. Deambula até o banheiro com dispneia leve."
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": "Aceitando dieta VO . Deambula até o banheiro com dispneia leve.",
+      "error": null,
+      "id": 8,
+      "normalized": "Aceitando dieta via oral. Deambula até o banheiro com dispneia leve.",
+      "paragrafo": "SUBJETIVO",
+      "raw": [
+        "S: Encontro <PHI_0001> em leito de enfermaria, desacompanhado. Refere melhora parcial da dispneia e redução da tosse após início do tratamento. Mantém expectoração amarelada em menor quantidade. Nega febre, dor torácica, hemoptise ou outras queixas. Diurese e evacuações preservadas. Aceitando dieta VO. Deambula até o banheiro com dispneia leve."
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": "O REG LOC MUC SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min AR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento ACV: RR 2T SS ABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa EXT: bem perfundidas, sem edema, sem sinais de empastamento NEURO: Glasgow 15, sem déficits focais evidentes",
+      "error": null,
+      "id": 9,
+      "normalized": "O registro de locomoção mucosa em 24 horas: Pressão Arterial Sistólica 115-140 mmHg | Pressão Arterial Diastólica 65-85 mmHg | Frequência Cardíaca 82-104 batimentos por minuto | Frequência Respiratória 20-26 respirações por minuto | Temperatura Axilar máxima 37,4 graus Celsius | Saturação de Oxigênio 90-94% em Cateter Nasal a 2 Litros por minuto. Ao exame físico: Movimento Ventilatório globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes na base direita, sem uso de musculatura acessória no momento. Avaliação Cardiovascular: Ritmo Regular, 2 Tons. Abdômen: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa. Extremidades: bem perfundidas, sem edema, sem sinais de empastamento. Neurológico: Escala de Coma de Glasgow 15, sem déficits focais evidentes.",
+      "paragrafo": "Objetivo",
+      "raw": [
+        "O",
+        "REG LOC MUC",
+        "SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min",
+        "",
+        "AR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento",
+        "ACV: RR 2T SS",
+        "ABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa",
+        "EXT: bem perfundidas, sem edema, sem sinais de empastamento",
+        "NEURO: Glasgow 15, sem déficits focais evidentes"
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": "Exames: Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8 Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9 Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4 Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados",
+      "error": null,
+      "id": 10,
+      "normalized": "Exames: Laboratório 16 de maio: Hemoglobina 14,8 g/dL | Hematócrito 44,2% | Leucócitos 15.600 células/mm³ | Bastonetes 5% | Plaquetas 279.000 células/mm³ | Proteína C reativa 98 mg/L | Ureia 39 mg/dL | Creatinina 0,9 mg/dL | Sódio 137 mEq/L | Potássio 4,2 mEq/L | Magnésio 1,8 mEq/L. Laboratório 18 de maio: Hemoglobina 14,2 g/dL | Hematócrito 42,6% | Leucócitos 12.300 células/mm³ | Plaquetas 268.000 células/mm³ | Proteína C reativa 54 mg/L | Ureia 34 mg/dL | Creatinina 0,8 mg/dL | Sódio 138 mEq/L | Potássio 4,1 mEq/L | Magnésio 1,9 mEq/L. Gás arterial em ar ambiente 16 de maio: pH 7,40 | pCO2 46 mmHg | pO2 58 mmHg | HCO3 28 mEq/L | Saturação 89% | Lactato 1,4 mmol/L. Painel viral: Influenza A/B, SARS-CoV-2 e Vírus Sincicial Respiratório não detectados.",
+      "paragrafo": "Exames",
+      "raw": [
+        "Exames:",
+        "",
+        "Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8",
+        "",
+        "Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9",
+        "",
+        "Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4",
+        "",
+        "Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados.",
+        "",
+        "RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais. Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso. Ausência de derrame pleural significativo.",
+        "",
+        "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores. Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso. Ausência de cavitações ou derrame pleural. Linfonodos mediastinais subcentimétricos, de aspecto reacional."
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": ". RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais .",
+      "error": null,
+      "id": 11,
+      "normalized": "Radiografia de tórax em 16 de maio: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais.",
+      "paragrafo": "Exames",
+      "raw": [
+        "Exames:",
+        "",
+        "Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8",
+        "",
+        "Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9",
+        "",
+        "Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4",
+        "",
+        "Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados.",
+        "",
+        "RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais. Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso. Ausência de derrame pleural significativo.",
+        "",
+        "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores. Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso. Ausência de cavitações ou derrame pleural. Linfonodos mediastinais subcentimétricos, de aspecto reacional."
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": "Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso . Ausência de derrame pleural significativo .",
+      "error": null,
+      "id": 12,
+      "normalized": "Opacidade alveolar na base do pulmão direito, podendo corresponder a foco infeccioso. Ausência de derrame pleural significativo.",
+      "paragrafo": "Exames",
+      "raw": [
+        "Exames:",
+        "",
+        "Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8",
+        "",
+        "Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9",
+        "",
+        "Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4",
+        "",
+        "Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados.",
+        "",
+        "RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais. Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso. Ausência de derrame pleural significativo.",
+        "",
+        "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores. Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso. Ausência de cavitações ou derrame pleural. Linfonodos mediastinais subcentimétricos, de aspecto reacional."
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores .",
+      "error": null,
+      "id": 13,
+      "normalized": "Tomografia Computadorizada do tórax sem contraste em 17 de maio: Sinais de enfisema centrolobular e parasseptal, predominando nos lobos superiores.",
+      "paragrafo": "Exames",
+      "raw": [
+        "Exames:",
+        "",
+        "Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8",
+        "",
+        "Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9",
+        "",
+        "Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4",
+        "",
+        "Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados.",
+        "",
+        "RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais. Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso. Ausência de derrame pleural significativo.",
+        "",
+        "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores. Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso. Ausência de cavitações ou derrame pleural. Linfonodos mediastinais subcentimétricos, de aspecto reacional."
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": "Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso .",
+      "error": null,
+      "id": 14,
+      "normalized": "Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso.",
+      "paragrafo": "Exames",
+      "raw": [
+        "Exames:",
+        "",
+        "Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8",
+        "",
+        "Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9",
+        "",
+        "Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4",
+        "",
+        "Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados.",
+        "",
+        "RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais. Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso. Ausência de derrame pleural significativo.",
+        "",
+        "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores. Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso. Ausência de cavitações ou derrame pleural. Linfonodos mediastinais subcentimétricos, de aspecto reacional."
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": "Ausência de cavitações ou derrame pleural . Linfonodos mediastinais subcentimétricos, de aspecto reacional.",
+      "error": null,
+      "id": 15,
+      "normalized": "Ausência de cavitações ou derrame pleural. Linfonodos mediastinais subcentimétricos, de aspecto reacional.",
+      "paragrafo": "Exames",
+      "raw": [
+        "Exames:",
+        "",
+        "Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8",
+        "",
+        "Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9",
+        "",
+        "Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4",
+        "",
+        "Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados.",
+        "",
+        "RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais. Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso. Ausência de derrame pleural significativo.",
+        "",
+        "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores. Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso. Ausência de cavitações ou derrame pleural. Linfonodos mediastinais subcentimétricos, de aspecto reacional."
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": "I: Bruna Moreira interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve .",
+      "error": null,
+      "id": 16,
+      "normalized": "Bruna Moreira é internada por exacerbação infecciosa de Doença Pulmonar Obstrutiva Crônica associada a Pneumonia Adquirida na Comunidade em lobo inferior direito, com insuficiência respiratória hipoxêmica leve.",
+      "paragrafo": "Avaliação",
+      "raw": [
+        "I: <PHI_0001> interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve. Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2. Sem sinais atuais de fadiga respiratória ou retenção significativa de CO2."
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": "Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2 .",
+      "error": null,
+      "id": 17,
+      "normalized": "Apresenta melhora clínica e laboratorial após o início de broncodilatadores, corticoterapia e antibióticos, mantendo a necessidade de baixo fluxo de oxigênio.",
+      "paragrafo": "Avaliação",
+      "raw": [
+        "I: <PHI_0001> interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve. Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2. Sem sinais atuais de fadiga respiratória ou retenção significativa de CO2."
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": "Sem sinais atuais de fadiga respiratória ou retenção significativa de CO2.",
+      "error": null,
+      "id": 18,
+      "normalized": "Sem sinais atuais de fadiga respiratória ou retenção significativa de dióxido de carbono.",
+      "paragrafo": "Avaliação",
+      "raw": [
+        "I: <PHI_0001> interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve. Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2. Sem sinais atuais de fadiga respiratória ou retenção significativa de CO2."
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": "CD Mantenho amoxicilina-clavulanato associado a azitromicina Mantenho prednisona 40 mg/dia por 5 dias Mantenho salbutamol e ipratrópio inalatório de horário Mantenho budesonida/formoterol Titular O2 para Sat alvo entre 88-92% Fisioterapia respiratória e motora Estimulo higiene brônquica e hidratação VO Solicito controle de labs amanhã Avaliar retirada progressiva de O2 conforme tolerância Orientação intensiva para cessação do tabagismo Avaliar encaminhamento para pneumologia e reabilitação pulmonar na alta Oriento Bruna Moreira a avisar equipe de enfermagem em caso de piora da dispneia, sonolência ou dor torácica Mantenho prescrição em vigência Se intercorrências, bipar plantão MEI",
+      "error": null,
+      "id": 19,
+      "normalized": "Continuo com amoxicilina-clavulanato associado a azitromicina. Continuo com prednisona 40 miligramas por dia durante 5 dias. Continuo com salbutamol e ipratrópio inalatório conforme necessidade. Continuo com budesonida/formoterol. Titular oxigênio para saturação alvo entre 88-92%. Fisioterapia respiratória e motora. Estímulo à higiene brônquica e hidratação por via oral. Solicito controle de exames laboratoriais amanhã. Avaliar retirada progressiva de oxigênio conforme tolerância. Orientação intensiva para cessação do tabagismo. Avaliar encaminhamento para pneumologia e reabilitação pulmonar na alta. Orientei Bruna Moreira a avisar a equipe de enfermagem em caso de piora da dispneia, sonolência ou dor torácica. Continuo com a prescrição em vigência. Se houver intercorrências, bipar plantão médico de emergência.",
+      "paragrafo": "CONDUTA",
+      "raw": [
+        "CD",
+        "",
+        "Mantenho amoxicilina-clavulanato associado a azitromicina",
+        "Mantenho prednisona 40 mg/dia por 5 dias",
+        "Mantenho salbutamol e ipratrópio inalatório de horário",
+        "Mantenho budesonida/formoterol",
+        "Titular O2 para Sat alvo entre 88-92%",
+        "Fisioterapia respiratória e motora",
+        "Estimulo higiene brônquica e hidratação VO",
+        "Solicito controle de labs amanhã",
+        "Avaliar retirada progressiva de O2 conforme tolerância",
+        "Orientação intensiva para cessação do tabagismo",
+        "Avaliar encaminhamento para pneumologia e reabilitação pulmonar na alta",
+        "Oriento <PHI_0001> a avisar equipe de enfermagem em caso de piora da dispneia, sonolência ou dor torácica",
+        "Mantenho prescrição em vigência",
+        "Se intercorrências, bipar plantão MEI"
+      ],
+      "status": "normalized"
+    },
+    {
+      "anon": "R2 MFC Bruna Moreira | R2 MEI Henrique Lima | Equipe Roberto Menezes",
+      "error": null,
+      "id": 20,
+      "normalized": "Relação 2 Médico de Família Bruna Moreira | Relação 2 Médico Especialista Henrique Lima | Equipe Roberto Menezes",
+      "paragrafo": "Equipe",
+      "raw": [
+        "R2 MFC <PHI_0001> | R2 MEI <PHI_0002> | Equipe <PHI_0003>"
+      ],
+      "status": "normalized"
+    }
+  ],
+  "confidence": 0.9,
+  "correlation_id": "f58db79e-3aa4-5624-a3b4-9805c635ac11",
+  "created_at": "2026-07-14T16:28:38.324183Z",
+  "document_id": "0fcdf28c-2be1-509f-b4e0-0b60a7253f16",
+  "prepared_document": {
+    "block_count": 10,
+    "blocos": [
+      {
+        "linhas": [
+          "<PHI_0001>, 58 anos",
+          "<PHI_0002>",
+          "DI EMER 16/05 | DI MEI 17/05"
+        ],
+        "titulo_detectado": "MEDICINA INTERNA"
+      },
+      {
+        "linhas": [
+          "# DPOC GOLD 3",
+          "> Espirometria 2024: VEF1 42%",
+          "> Duas exacerbações no último ano",
+          "> Sem O2 domiciliar",
+          "",
+          "# Tabagismo ativo",
+          "> Carga tabágica estimada em 60 maços-ano",
+          "",
+          "# HAS",
+          "# Nega DM",
+          "# Nega alergias",
+          "# MUC: Tiotrópio 2 jatos/dia | Formoterol/budesonida 12/400 mcg 12/12h | Salbutamol SOS | Amlodipino 5 mg/dia",
+          "",
+          "# Etilismo eventual",
+          "",
+          "# HMF: <PHI_0001> HAS. <PHI_0002> CA DE PULMÃO",
+          "",
+          "# Internação em 08/2025 por exacerbação de DPOC associada a pneumonia comunitária."
+        ],
+        "titulo_detectado": "PRÉVIO"
+      },
+      {
+        "linhas": [
+          "HDA conforme prontuário: <PHI_0001> refere piora da dispneia habitual há aproximadamente 4 dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida. Evoluiu nas últimas 24h com dispneia em repouso e dificuldade para completar frases. Nega dor torácica típica, hemoptise, síncope ou edema de MMII."
+        ],
+        "titulo_detectado": "HDA"
+      },
+      {
+        "linhas": [
+          "# Exacerbação infecciosa de DPOC",
+          "> Aumento de dispneia, volume e purulência do escarro",
+          "> Em ATB e corticoterapia sistêmica",
+          "",
+          "# <PHI_0001> em base pulmonar direita",
+          "> CURB-65: 1",
+          "> Sem critérios de sepse",
+          "",
+          "# Insuficiência respiratória aguda hipoxêmica",
+          "> Sem hipercapnia significativa",
+          "> Em O2 suplementar"
+        ],
+        "titulo_detectado": "ATUAL"
+      },
+      {
+        "linhas": [
+          "S: Encontro <PHI_0001> em leito de enfermaria, desacompanhado. Refere melhora parcial da dispneia e redução da tosse após início do tratamento. Mantém expectoração amarelada em menor quantidade. Nega febre, dor torácica, hemoptise ou outras queixas. Diurese e evacuações preservadas. Aceitando dieta VO. Deambula até o banheiro com dispneia leve."
+        ],
+        "titulo_detectado": "SUBJETIVO"
+      },
+      {
+        "linhas": [
+          "O",
+          "REG LOC MUC",
+          "SV 24h: PAS 115-140 | PAD 65-85 | FC 82-104 | FR 20-26 | TAx máx 37,4 | Sat O2 90-94% em CN 2L/min",
+          "",
+          "AR: MV globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes em base direita, sem uso de musculatura acessória no momento",
+          "ACV: RR 2T SS",
+          "ABD: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa",
+          "EXT: bem perfundidas, sem edema, sem sinais de empastamento",
+          "NEURO: Glasgow 15, sem déficits focais evidentes"
+        ],
+        "titulo_detectado": "OBJETIVO"
+      },
+      {
+        "linhas": [
+          "Exames:",
+          "",
+          "Labs 16/05: Hb 14,8 | Ht 44,2 | Leuco 15.600 | Bast 5% | Plaq 279.000 | PCR 98 | Ur 39 | Cr 0,9 | Na 137 | K 4,2 | Mg 1,8",
+          "",
+          "Labs 18/05: Hb 14,2 | Ht 42,6 | Leuco 12.300 | Plaq 268.000 | PCR 54 | Ur 34 | Cr 0,8 | Na 138 | K 4,1 | Mg 1,9",
+          "",
+          "Gaso arterial em AA 16/05: pH 7,40 | pCO2 46 | pO2 58 | HCO3 28 | Sat 89% | Lact 1,4",
+          "",
+          "Painel viral: Influenza A/B, SARS-CoV-2 e VSR não detectados.",
+          "",
+          "RX tórax 16/05: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais. Opacidade alveolar em base pulmonar direita, podendo corresponder a foco infeccioso. Ausência de derrame pleural significativo.",
+          "",
+          "TC tórax s/c 17/05: Sinais de enfisema centrolobular e parasseptal, predominando em lobos superiores. Opacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso. Ausência de cavitações ou derrame pleural. Linfonodos mediastinais subcentimétricos, de aspecto reacional."
+        ],
+        "titulo_detectado": "EXAMES"
+      },
+      {
+        "linhas": [
+          "I: <PHI_0001> interna por exacerbação infecciosa de DPOC associada a PAC em lobo inferior direito, com insuficiência respiratória hipoxêmica leve. Apresenta melhora clínica e laboratorial após início de broncodilatadores, corticoterapia e ATB, mantendo necessidade de baixo fluxo de O2. Sem sinais atuais de fadiga respiratória ou retenção significativa de CO2."
+        ],
+        "titulo_detectado": "AVALIAÇÃO"
+      },
+      {
+        "linhas": [
+          "CD",
+          "",
+          "Mantenho amoxicilina-clavulanato associado a azitromicina",
+          "Mantenho prednisona 40 mg/dia por 5 dias",
+          "Mantenho salbutamol e ipratrópio inalatório de horário",
+          "Mantenho budesonida/formoterol",
+          "Titular O2 para Sat alvo entre 88-92%",
+          "Fisioterapia respiratória e motora",
+          "Estimulo higiene brônquica e hidratação VO",
+          "Solicito controle de labs amanhã",
+          "Avaliar retirada progressiva de O2 conforme tolerância",
+          "Orientação intensiva para cessação do tabagismo",
+          "Avaliar encaminhamento para pneumologia e reabilitação pulmonar na alta",
+          "Oriento <PHI_0001> a avisar equipe de enfermagem em caso de piora da dispneia, sonolência ou dor torácica",
+          "Mantenho prescrição em vigência",
+          "Se intercorrências, bipar plantão MEI"
+        ],
+        "titulo_detectado": "CONDUTA"
+      },
+      {
+        "linhas": [
+          "R2 MFC <PHI_0001> | R2 MEI <PHI_0002> | Equipe <PHI_0003>"
+        ],
+        "titulo_detectado": "EQUIPE"
+      }
+    ],
+    "source_text_sha256": "2c0ae75f3d63adfcc05cf78c3f0776ccfdb825e3da6c9a5a21f1d134657831bd",
+    "text": "Bruna Moreira, 58 anos, Henrique Lima, Data de Internação Emergencial 16 de maio, Data de Internação Médica 17 de maio.\n\nDoença Pulmonar Obstrutiva Crônica, classificação GOLD 3. Espirometria 2024: Volume Expiratório Forçado no Primeiro Segundo (VEF1) 42%. Duas exacerbações no último ano. Sem oxigenoterapia domiciliar. Tabagismo ativo, carga tabágica estimada em 60 maços-ano. Hipertensão Arterial Sistêmica (HAS). Nega Diabetes Mellitus (DM). Nega alergias. Medicações em uso: Tiotrópio 2 jatos por dia; Formoterol/budesonida 12/400 microgramas a cada 12 horas; Salbutamol sob demanda; Amlodipino 5 miligramas por dia. Etilismo eventual. Histórico familiar: Bruna Moreira com hipertensão arterial sistêmica.\n\nHenrique Lima, câncer de pulmão. Internação em agosto de 2025 por exacerbação de Doença Pulmonar Obstrutiva Crônica associada a pneumonia comunitária.\n\nHistória da Doença Atual conforme prontuário: Bruna Moreira refere piora da dispneia habitual há aproximadamente quatro dias, associada a aumento do volume e mudança da coloração do escarro, atualmente amarelado, além de tosse produtiva e febre não aferida.\n\nEvoluiu nas últimas 24 horas com dispneia em repouso e dificuldade para completar frases. Nega dor torácica típica, hemoptise, síncope ou edema de membros inferiores.\n\nExacerbação infecciosa de Doença Pulmonar Obstrutiva Crônica, com aumento de dispneia, volume e purulência do escarro. Paciente em antibioticoterapia e corticoterapia sistêmica. Bruna Moreira apresenta comprometimento pulmonar à direita. Avaliação CURB-65: 1. Sem critérios de sepse. Insuficiência respiratória aguda hipoxêmica, sem hipercapnia significativa. Paciente em oxigenoterapia suplementar.\n\nEncontro Bruna Moreira em leito de enfermaria, desacompanhada. Refere melhora parcial da dispneia e redução da tosse após o início do tratamento.\n\nMantém expectoração amarelada em menor quantidade. Nega febre, dor torácica, hemoptise ou outras queixas. Diurese e evacuações preservadas.\n\nAceitando dieta via oral. Deambula até o banheiro com dispneia leve.\n\nO registro de locomoção mucosa em 24 horas: Pressão Arterial Sistólica 115-140 mmHg | Pressão Arterial Diastólica 65-85 mmHg | Frequência Cardíaca 82-104 batimentos por minuto | Frequência Respiratória 20-26 respirações por minuto | Temperatura Axilar máxima 37,4 graus Celsius | Saturação de Oxigênio 90-94% em Cateter Nasal a 2 Litros por minuto. Ao exame físico: Movimento Ventilatório globalmente diminuído, com sibilos expiratórios difusos e estertores crepitantes na base direita, sem uso de musculatura acessória no momento. Avaliação Cardiovascular: Ritmo Regular, 2 Tons. Abdômen: flácido, normodistendido, indolor à palpação superficial e profunda, sem defesa. Extremidades: bem perfundidas, sem edema, sem sinais de empastamento. Neurológico: Escala de Coma de Glasgow 15, sem déficits focais evidentes.\n\nExames: Laboratório 16 de maio: Hemoglobina 14,8 g/dL | Hematócrito 44,2% | Leucócitos 15.600 células/mm³ | Bastonetes 5% | Plaquetas 279.000 células/mm³ | Proteína C reativa 98 mg/L | Ureia 39 mg/dL | Creatinina 0,9 mg/dL | Sódio 137 mEq/L | Potássio 4,2 mEq/L | Magnésio 1,8 mEq/L. Laboratório 18 de maio: Hemoglobina 14,2 g/dL | Hematócrito 42,6% | Leucócitos 12.300 células/mm³ | Plaquetas 268.000 células/mm³ | Proteína C reativa 54 mg/L | Ureia 34 mg/dL | Creatinina 0,8 mg/dL | Sódio 138 mEq/L | Potássio 4,1 mEq/L | Magnésio 1,9 mEq/L. Gás arterial em ar ambiente 16 de maio: pH 7,40 | pCO2 46 mmHg | pO2 58 mmHg | HCO3 28 mEq/L | Saturação 89% | Lactato 1,4 mmol/L. Painel viral: Influenza A/B, SARS-CoV-2 e Vírus Sincicial Respiratório não detectados.\n\nRadiografia de tórax em 16 de maio: Hiperinsuflação pulmonar, retificação das cúpulas diafragmáticas e aumento dos espaços intercostais.\n\nOpacidade alveolar na base do pulmão direito, podendo corresponder a foco infeccioso. Ausência de derrame pleural significativo.\n\nTomografia Computadorizada do tórax sem contraste em 17 de maio: Sinais de enfisema centrolobular e parasseptal, predominando nos lobos superiores.\n\nOpacidades em vidro fosco e consolidação segmentar no lobo inferior direito, compatíveis com processo infeccioso.\n\nAusência de cavitações ou derrame pleural. Linfonodos mediastinais subcentimétricos, de aspecto reacional.\n\nBruna Moreira é internada por exacerbação infecciosa de Doença Pulmonar Obstrutiva Crônica associada a Pneumonia Adquirida na Comunidade em lobo inferior direito, com insuficiência respiratória hipoxêmica leve.\n\nApresenta melhora clínica e laboratorial após o início de broncodilatadores, corticoterapia e antibióticos, mantendo a necessidade de baixo fluxo de oxigênio.\n\nSem sinais atuais de fadiga respiratória ou retenção significativa de dióxido de carbono.\n\nContinuo com amoxicilina-clavulanato associado a azitromicina. Continuo com prednisona 40 miligramas por dia durante 5 dias. Continuo com salbutamol e ipratrópio inalatório conforme necessidade. Continuo com budesonida/formoterol. Titular oxigênio para saturação alvo entre 88-92%. Fisioterapia respiratória e motora. Estímulo à higiene brônquica e hidratação por via oral. Solicito controle de exames laboratoriais amanhã. Avaliar retirada progressiva de oxigênio conforme tolerância. Orientação intensiva para cessação do tabagismo. Avaliar encaminhamento para pneumologia e reabilitação pulmonar na alta. Orientei Bruna Moreira a avisar a equipe de enfermagem em caso de piora da dispneia, sonolência ou dor torácica. Continuo com a prescrição em vigência. Se houver intercorrências, bipar plantão médico de emergência.\n\nRelação 2 Médico de Família Bruna Moreira | Relação 2 Médico Especialista Henrique Lima | Equipe Roberto Menezes"
+  },
+  "run_id": "65f9081c-13b3-572f-8cd6-b5de24d4fe21",
+  "schemaVersion": "1.0.0",
+  "service": "document_preparation",
+  "status": "completed"
+}

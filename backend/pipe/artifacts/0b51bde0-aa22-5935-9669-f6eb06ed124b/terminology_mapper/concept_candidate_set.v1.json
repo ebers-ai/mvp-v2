@@ -1,0 +1,2428 @@
+{
+  "concept_candidates": [
+    {
+      "alternatives": [],
+      "anon": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "Paciente",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "original_text": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "paragrafo": "MEDICINA INTERNA",
+      "raw_line": "1. Paciente | Camila Souza",
+      "source_span": {
+        "end": 12,
+        "start": 0,
+        "text": "Camila Souza"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "Idade",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "original_text": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "paragrafo": "MEDICINA INTERNA",
+      "raw_line": "2. Idade | 46 anos",
+      "source_span": {
+        "end": 21,
+        "start": 14,
+        "text": "46 anos"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "Médico",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "original_text": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "paragrafo": "MEDICINA INTERNA",
+      "raw_line": "3. Médico | Rafael Nunes",
+      "source_span": {
+        "end": 34,
+        "start": 22,
+        "text": "Rafael Nunes"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "Data de emergência",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "original_text": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "paragrafo": "MEDICINA INTERNA",
+      "raw_line": "4. Data de emergência | 21/06",
+      "source_span": {
+        "end": 48,
+        "start": 43,
+        "text": "21/06"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "Data de internação",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "original_text": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "paragrafo": "MEDICINA INTERNA",
+      "raw_line": "5. Data de internação | 23/06",
+      "source_span": {
+        "end": 63,
+        "start": 58,
+        "text": "23/06"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "Diagnóstico",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "original_text": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "paragrafo": "MEDICINA INTERNA",
+      "raw_line": "6. Diagnóstico | DI EMER",
+      "source_span": {
+        "end": 42,
+        "start": 35,
+        "text": "DI EMER"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "Diagnóstico",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "original_text": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "paragrafo": "MEDICINA INTERNA",
+      "raw_line": "7. Diagnóstico | DI MEI",
+      "source_span": {
+        "end": 57,
+        "start": 51,
+        "text": "DI MEI"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "concept": "Tipo de atendimento",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "original_text": "Camila Souza, 46 anos Rafael Nunes DI EMER 21/06 | DI MEI 23/06",
+      "paragrafo": "MEDICINA INTERNA",
+      "raw_line": "8. Tipo de atendimento | DI",
+      "source_span": {
+        "end": 37,
+        "start": 35,
+        "text": "DI"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "Colelitíase",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "original_text": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "1. Colelitíase | Colelitíase",
+      "source_span": {
+        "end": 13,
+        "start": 2,
+        "text": "Colelitíase"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "US abdome",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "original_text": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "2. US abdome | US abdome",
+      "source_span": {
+        "end": 42,
+        "start": 33,
+        "text": "US abdome"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "Obesidade grau I",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "original_text": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "3. Obesidade grau I | Obesidade grau I",
+      "source_span": {
+        "end": 108,
+        "start": 92,
+        "text": "Obesidade grau I"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "DLP",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "original_text": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "4. DLP | DLP",
+      "source_span": {
+        "end": 114,
+        "start": 111,
+        "text": "DLP"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "HAS",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "original_text": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "5. HAS | HAS",
+      "source_span": {
+        "end": 125,
+        "start": 122,
+        "text": "HAS"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "DM",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "original_text": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "6. DM | DM",
+      "source_span": {
+        "end": 135,
+        "start": 133,
+        "text": "DM"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "Sinvastatina",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "original_text": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "7. Sinvastatina | Sinvastatina 20 mg/noite",
+      "source_span": {
+        "end": 183,
+        "start": 159,
+        "text": "Sinvastatina 20 mg/noite"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "concept": "Etilismo social",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "original_text": "# Colelitíase > Diagnosticada em US abdome em 2023 > Sem acompanhamento cirúrgico regular # Obesidade grau I # DLP # Nega HAS # Nega DM # Nega alergias # MUC: Sinvastatina 20 mg/noite, uso irregular # Nega tabagismo # Etilismo social, 1-2 doses aos finais de semana # HMF: Camila Souza COLELITÍASE",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "8. Etilismo social | Etilismo social, 1-2 doses aos finais de semana",
+      "source_span": {
+        "end": 265,
+        "start": 218,
+        "text": "Etilismo social, 1-2 doses aos finais de semana"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Rafael Nunes DM2 E HAS # Nega internações prévias.",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "Diabetes Mellitus Tipo 2",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Rafael Nunes DM2 E HAS # Nega internações prévias.",
+      "original_text": ". Rafael Nunes DM2 E HAS # Nega internações prévias.",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "1. Diabetes Mellitus Tipo 2 | DM2  ",
+      "source_span": {
+        "end": 18,
+        "start": 15,
+        "text": "DM2"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Rafael Nunes DM2 E HAS # Nega internações prévias.",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "Hipertensão Arterial Sistêmica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Rafael Nunes DM2 E HAS # Nega internações prévias.",
+      "original_text": ". Rafael Nunes DM2 E HAS # Nega internações prévias.",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "2. Hipertensão Arterial Sistêmica | HAS  ",
+      "source_span": {
+        "end": 24,
+        "start": 21,
+        "text": "HAS"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Rafael Nunes DM2 E HAS # Nega internações prévias.",
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "concept": "Nega internações prévias",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Rafael Nunes DM2 E HAS # Nega internações prévias.",
+      "original_text": ". Rafael Nunes DM2 E HAS # Nega internações prévias.",
+      "paragrafo": "PRÉVIO",
+      "raw_line": "3. Nega internações prévias | Nega internações prévias",
+      "source_span": {
+        "end": 51,
+        "start": 27,
+        "text": "Nega internações prévias"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "dor intensa",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "original_text": "HDA conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "paragrafo": "HDA",
+      "raw_line": "1. dor intensa | dor intensa em epigástrio  ",
+      "source_span": {
+        "end": 108,
+        "start": 83,
+        "text": "dor intensa em epigástrio"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "epigástrio",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "original_text": "HDA conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "paragrafo": "HDA",
+      "raw_line": "2. epigástrio | epigástrio  ",
+      "source_span": {
+        "end": 108,
+        "start": 98,
+        "text": "epigástrio"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "irradiação",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "original_text": "HDA conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "paragrafo": "HDA",
+      "raw_line": "3. irradiação | irradiação em faixa para dorso  ",
+      "source_span": {
+        "end": 154,
+        "start": 124,
+        "text": "irradiação em faixa para dorso"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "náuseas",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "original_text": "HDA conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "paragrafo": "HDA",
+      "raw_line": "4. náuseas | náuseas  ",
+      "source_span": {
+        "end": 175,
+        "start": 168,
+        "text": "náuseas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "vômitos",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "original_text": "HDA conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "paragrafo": "HDA",
+      "raw_line": "5. vômitos | múltiplos episódios de vômitos  ",
+      "source_span": {
+        "end": 208,
+        "start": 178,
+        "text": "múltiplos episódios de vômitos"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "início súbito",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "original_text": "HDA conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "paragrafo": "HDA",
+      "raw_line": "6. início súbito | início súbito de dor intensa  ",
+      "source_span": {
+        "end": 94,
+        "start": 66,
+        "text": "início súbito de dor intensa"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "dorso",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "original_text": "HDA conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "paragrafo": "HDA",
+      "raw_line": "7. dorso | dorso  ",
+      "source_span": {
+        "end": 154,
+        "start": 149,
+        "text": "dorso"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "HDA conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "concept": "história da doença atual",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "História da Doença Atual"
+      ],
+      "normalized_text": "História da Doença Atual conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "original_text": "HDA conforme prontuário: Camila Souza refere início súbito de dor intensa em epigástrio há 3 dias, com irradiação em faixa para dorso, associada a náuseas e múltiplos episódios de vômitos",
+      "paragrafo": "HDA",
+      "raw_line": "8. história da doença atual | História da Doença Atual conforme prontuário",
+      "source_span": {
+        "end": 44,
+        "start": 0,
+        "text": "História da Doença Atual conforme prontuário"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Relata piora após alimentação gordurosa . Nega diarreia, hematêmese, melena ou uso abusivo de álcool .",
+      "chunk_id": 4,
+      "clinical_category": "Clinical Reasoning",
+      "concepts": [],
+      "concepts_audit": [],
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Relata piora após alimentação gordurosa . Nega diarreia, hematêmese, melena ou uso abusivo de álcool .",
+      "original_text": ". Relata piora após alimentação gordurosa . Nega diarreia, hematêmese, melena ou uso abusivo de álcool .",
+      "paragrafo": "HDA"
+    },
+    {
+      "alternatives": [],
+      "anon": "Evoluiu com intolerância à dieta VO e procurou emergência.",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "Intolerância",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Evoluiu com intolerância à dieta VO e procurou emergência.",
+      "original_text": "Evoluiu com intolerância à dieta VO e procurou emergência.",
+      "paragrafo": "HDA",
+      "raw_line": "1. Intolerância | intolerância à dieta VO  ",
+      "source_span": {
+        "end": 35,
+        "start": 12,
+        "text": "intolerância à dieta VO"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Evoluiu com intolerância à dieta VO e procurou emergência.",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "Dieta",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Evoluiu com intolerância à dieta VO e procurou emergência.",
+      "original_text": "Evoluiu com intolerância à dieta VO e procurou emergência.",
+      "paragrafo": "HDA",
+      "raw_line": "2. Dieta | dieta VO  ",
+      "source_span": {
+        "end": 35,
+        "start": 27,
+        "text": "dieta VO"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Evoluiu com intolerância à dieta VO e procurou emergência.",
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "concept": "Emergência",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Evoluiu com intolerância à dieta VO e procurou emergência.",
+      "original_text": "Evoluiu com intolerância à dieta VO e procurou emergência.",
+      "paragrafo": "HDA",
+      "raw_line": "3. Emergência | procurou emergência",
+      "source_span": {
+        "end": 57,
+        "start": 38,
+        "text": "procurou emergência"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "# Pancreatite aguda biliar > Lipase > 3x LSN > Colelitíase ao US > Sem necrose ou coleções à TC > BISAP 1 # Elevação de enzimas canaliculares > Provável migração de cálculo > Sem sinais clínicos de colangite # Hipocalemia leve, corrigida > Associada a vômitos",
+      "chunk_id": 6,
+      "clinical_category": "Clinical Reasoning",
+      "concepts": [],
+      "concepts_audit": [],
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "# Pancreatite aguda biliar > Lipase > 3x LSN > Colelitíase ao US > Sem necrose ou coleções à TC > BISAP 1 # Elevação de enzimas canaliculares > Provável migração de cálculo > Sem sinais clínicos de colangite # Hipocalemia leve, corrigida > Associada a vômitos",
+      "original_text": "# Pancreatite aguda biliar > Lipase > 3x LSN > Colelitíase ao US > Sem necrose ou coleções à TC > BISAP 1 # Elevação de enzimas canaliculares > Provável migração de cálculo > Sem sinais clínicos de colangite # Hipocalemia leve, corrigida > Associada a vômitos",
+      "paragrafo": "ATUAL"
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "dor abdominal",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "original_text": "S: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "1. dor abdominal | dor abdominal  ",
+      "source_span": {
+        "end": 125,
+        "start": 112,
+        "text": "dor abdominal"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "melhora importante",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "original_text": "S: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "2. melhora importante | melhora importante  ",
+      "source_span": {
+        "end": 108,
+        "start": 90,
+        "text": "melhora importante"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "paciente",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "original_text": "S: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "3. paciente | paciente  ",
+      "source_span": {
+        "end": 28,
+        "start": 20,
+        "text": "paciente"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "leito de enfermaria",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "original_text": "S: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "4. leito de enfermaria | leito de enfermaria  ",
+      "source_span": {
+        "end": 51,
+        "start": 32,
+        "text": "leito de enfermaria"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "Camila Souza",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "original_text": "S: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "5. Camila Souza | Camila Souza  ",
+      "source_span": {
+        "end": 80,
+        "start": 68,
+        "text": "Camila Souza"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "2/10",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "original_text": "S: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "6. 2/10 | 2/10  ",
+      "source_span": {
+        "end": 142,
+        "start": 138,
+        "text": "2/10"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "sem irradiação",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "original_text": "S: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "7. sem irradiação | sem irradiação  ",
+      "source_span": {
+        "end": 158,
+        "start": 144,
+        "text": "sem irradiação"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "S: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "concept": "subjetivo",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Subjetivo"
+      ],
+      "normalized_text": "Subjetivo: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "original_text": "S: Encontro paciente em leito de enfermaria, acompanhada do Camila Souza . Refere melhora importante da dor abdominal, atualmente 2/10, sem irradiação",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "8. subjetivo | Subjetivo",
+      "source_span": {
+        "end": 9,
+        "start": 0,
+        "text": "Subjetivo"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Vômitos",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "original_text": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "1. Vômitos | \"novos episódios de vômitos\"",
+      "source_span": {
+        "end": 33,
+        "start": 7,
+        "text": "novos episódios de vômitos"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Náusea",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "original_text": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "2. Náusea | \"náusea leve\"",
+      "source_span": {
+        "end": 66,
+        "start": 55,
+        "text": "náusea leve"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Dieta líquida",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "original_text": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "3. Dieta líquida | \"dieta líquida\"",
+      "source_span": {
+        "end": 85,
+        "start": 72,
+        "text": "dieta líquida"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Dor",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "original_text": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "4. Dor | \"piora da dor\"",
+      "source_span": {
+        "end": 109,
+        "start": 97,
+        "text": "piora da dor"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Diurese",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "original_text": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "5. Diurese | \"Diurese preservada\"",
+      "source_span": {
+        "end": 130,
+        "start": 112,
+        "text": "Diurese preservada"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Leve",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "original_text": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "6. Leve | \"náusea leve\"",
+      "source_span": {
+        "end": 66,
+        "start": 55,
+        "text": "náusea leve"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Preservada",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "original_text": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "7. Preservada | \"Diurese preservada\"",
+      "source_span": {
+        "end": 130,
+        "start": 112,
+        "text": "Diurese preservada"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "concept": "Piora",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "original_text": ". Nega novos episódios de vômitos desde ontem . Refere náusea leve após dieta líquida, porém sem piora da dor . Diurese preservada .",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "8. Piora | \"piora da dor\"",
+      "source_span": {
+        "end": 109,
+        "start": 97,
+        "text": "piora da dor"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "flatos",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "original_text": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "1. flatos | flatos  ",
+      "source_span": {
+        "end": 17,
+        "start": 11,
+        "text": "flatos"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "evacuação",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "original_text": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "2. evacuação | evacuou  ",
+      "source_span": {
+        "end": 36,
+        "start": 29,
+        "text": "evacuou"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "admissão",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "original_text": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "3. admissão | admissão  ",
+      "source_span": {
+        "end": 53,
+        "start": 45,
+        "text": "admissão"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "deambulação",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "original_text": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "4. deambulação | Deambula  ",
+      "source_span": {
+        "end": 64,
+        "start": 56,
+        "text": "Deambula"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "auxílio",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "original_text": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "5. auxílio | auxílio  ",
+      "source_span": {
+        "end": 76,
+        "start": 69,
+        "text": "auxílio"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "estado clínico",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "original_text": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "6. estado clínico | ainda não evacuou  ",
+      "source_span": {
+        "end": 36,
+        "start": 19,
+        "text": "ainda não evacuou"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "frequência de evacuação",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "original_text": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "7. frequência de evacuação | desde a admissão  ",
+      "source_span": {
+        "end": 53,
+        "start": 37,
+        "text": "desde a admissão"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "concept": "mobilidade",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "original_text": "Eliminando flatos, ainda não evacuou desde a admissão . Deambula sem auxílio.",
+      "paragrafo": "SUBJETIVO",
+      "raw_line": "8. mobilidade | sem auxílio",
+      "source_span": {
+        "end": 76,
+        "start": 65,
+        "text": "sem auxílio"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA AR: MV+, SEM RA ACV: RR 2T SS ABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Pressão Arterial Sistólica",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Murmúrio Vesicular presente",
+        "Aparelho Respiratório",
+        "Ruídos Adventícios",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA Aparelho Respiratório: Murmúrio Vesicular presente, SEM Ruídos Adventícios Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "original_text": "O BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA AR: MV+, SEM RA ACV: RR 2T SS ABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "paragrafo": "OBJETIVO",
+      "raw_line": "1. Pressão Arterial Sistólica | PAS 105-125  ",
+      "source_span": {
+        "end": 40,
+        "start": 29,
+        "text": "PAS 105-125"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA AR: MV+, SEM RA ACV: RR 2T SS ABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Pressão Arterial Diastólica",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Murmúrio Vesicular presente",
+        "Aparelho Respiratório",
+        "Ruídos Adventícios",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA Aparelho Respiratório: Murmúrio Vesicular presente, SEM Ruídos Adventícios Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "original_text": "O BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA AR: MV+, SEM RA ACV: RR 2T SS ABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "paragrafo": "OBJETIVO",
+      "raw_line": "2. Pressão Arterial Diastólica | PAD 60-75  ",
+      "source_span": {
+        "end": 52,
+        "start": 43,
+        "text": "PAD 60-75"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA AR: MV+, SEM RA ACV: RR 2T SS ABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Frequência Cardíaca",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Murmúrio Vesicular presente",
+        "Aparelho Respiratório",
+        "Ruídos Adventícios",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA Aparelho Respiratório: Murmúrio Vesicular presente, SEM Ruídos Adventícios Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "original_text": "O BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA AR: MV+, SEM RA ACV: RR 2T SS ABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "paragrafo": "OBJETIVO",
+      "raw_line": "3. Frequência Cardíaca | FC 68-88  ",
+      "source_span": {
+        "end": 63,
+        "start": 55,
+        "text": "FC 68-88"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA AR: MV+, SEM RA ACV: RR 2T SS ABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Frequência Respiratória",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Murmúrio Vesicular presente",
+        "Aparelho Respiratório",
+        "Ruídos Adventícios",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA Aparelho Respiratório: Murmúrio Vesicular presente, SEM Ruídos Adventícios Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "original_text": "O BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA AR: MV+, SEM RA ACV: RR 2T SS ABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "paragrafo": "OBJETIVO",
+      "raw_line": "4. Frequência Respiratória | FR 16-19  ",
+      "source_span": {
+        "end": 74,
+        "start": 66,
+        "text": "FR 16-19"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA AR: MV+, SEM RA ACV: RR 2T SS ABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Temperatura Axilar",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Murmúrio Vesicular presente",
+        "Aparelho Respiratório",
+        "Ruídos Adventícios",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA Aparelho Respiratório: Murmúrio Vesicular presente, SEM Ruídos Adventícios Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "original_text": "O BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA AR: MV+, SEM RA ACV: RR 2T SS ABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "paragrafo": "OBJETIVO",
+      "raw_line": "5. Temperatura Axilar | TAx máx 36,8  ",
+      "source_span": {
+        "end": 89,
+        "start": 77,
+        "text": "TAx máx 36,8"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA AR: MV+, SEM RA ACV: RR 2T SS ABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Saturação de Oxigênio",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Murmúrio Vesicular presente",
+        "Aparelho Respiratório",
+        "Ruídos Adventícios",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA Aparelho Respiratório: Murmúrio Vesicular presente, SEM Ruídos Adventícios Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "original_text": "O BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA AR: MV+, SEM RA ACV: RR 2T SS ABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "paragrafo": "OBJETIVO",
+      "raw_line": "6. Saturação de Oxigênio | Sat O2 97-99%  ",
+      "source_span": {
+        "end": 105,
+        "start": 92,
+        "text": "Sat O2 97-99%"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA AR: MV+, SEM RA ACV: RR 2T SS ABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Abdome Flácido",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Murmúrio Vesicular presente",
+        "Aparelho Respiratório",
+        "Ruídos Adventícios",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA Aparelho Respiratório: Murmúrio Vesicular presente, SEM Ruídos Adventícios Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "original_text": "O BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA AR: MV+, SEM RA ACV: RR 2T SS ABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "paragrafo": "OBJETIVO",
+      "raw_line": "7. Abdome Flácido | Abdome: flácido, discretamente distendido  ",
+      "source_span": {
+        "end": 266,
+        "start": 225,
+        "text": "Abdome: flácido, discretamente distendido"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "O BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA AR: MV+, SEM RA ACV: RR 2T SS ABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "concept": "Sinais de Peritonismo",
+      "confidence": 0.9,
+      "expanded_abbreviations": [
+        "Aparelho Cardiovascular",
+        "Abdome",
+        "Murmúrio Vesicular presente",
+        "Aparelho Respiratório",
+        "Ruídos Adventícios",
+        "Sem Sopro",
+        "Objetivo"
+      ],
+      "normalized_text": "Objetivo BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA Aparelho Respiratório: Murmúrio Vesicular presente, SEM Ruídos Adventícios Aparelho Cardiovascular: RR 2T Sem Sopro Abdome: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "original_text": "O BEG LOC MUC SV 24h: PAS 105-125 | PAD 60-75 | FC 68-88 | FR 16-19 | TAx máx 36,8 | Sat O2 97-99% AA AR: MV+, SEM RA ACV: RR 2T SS ABD: flácido, discretamente distendido, RHA+, doloroso à palpação profunda em epigástrio e HD, sem defesa, sem sinais de peritonismo, Murphy negativo EXT: bem perfundidas, sem edema, sem sinais de empastamento PELE: anictérica, sem equimoses em flancos ou região periumbilical",
+      "paragrafo": "OBJETIVO",
+      "raw_line": "8. Sinais de Peritonismo | sem sinais de peritonismo",
+      "source_span": {
+        "end": 360,
+        "start": 335,
+        "text": "sem sinais de peritonismo"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Hemoglobina",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "original_text": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "paragrafo": "EXAMES",
+      "raw_line": "1. Hemoglobina | Hb 13,6",
+      "source_span": {
+        "end": 27,
+        "start": 20,
+        "text": "Hb 13,6"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Hematócrito",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "original_text": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "paragrafo": "EXAMES",
+      "raw_line": "2. Hematócrito | Ht 40,2",
+      "source_span": {
+        "end": 37,
+        "start": 30,
+        "text": "Ht 40,2"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Leucócitos",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "original_text": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "paragrafo": "EXAMES",
+      "raw_line": "3. Leucócitos | Leuco 14.900",
+      "source_span": {
+        "end": 52,
+        "start": 40,
+        "text": "Leuco 14.900"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Plaquetas",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "original_text": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "paragrafo": "EXAMES",
+      "raw_line": "4. Plaquetas | Plaq 286.000",
+      "source_span": {
+        "end": 67,
+        "start": 55,
+        "text": "Plaq 286.000"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Proteína C-reativa",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "original_text": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "paragrafo": "EXAMES",
+      "raw_line": "5. Proteína C-reativa | PCR 72",
+      "source_span": {
+        "end": 76,
+        "start": 70,
+        "text": "PCR 72"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Creatinina",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "original_text": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "paragrafo": "EXAMES",
+      "raw_line": "6. Creatinina | Cr 0,8",
+      "source_span": {
+        "end": 93,
+        "start": 87,
+        "text": "Cr 0,8"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Aspartato aminotransferase",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "original_text": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "paragrafo": "EXAMES",
+      "raw_line": "7. Aspartato aminotransferase | AST 186",
+      "source_span": {
+        "end": 147,
+        "start": 140,
+        "text": "AST 186"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "concept": "Lipase",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "original_text": "Exames: Labs 21/06: Hb 13,6 | Ht 40,2 | Leuco 14.900 | Plaq 286.000 | PCR 72 | Ur 42 | Cr 0,8 | Na 136 | K 3,2 | Ca 8,4 | BT 2,1 | BD 1,4 | AST 186 | ALT 242 | FA 218 | GGT 394 | Lipase 2.870 Labs 23/06: Hb 12,8 | Ht 38,1 | Leuco 10.700 | Plaq 254.000 | PCR 64 | Ur 29 | Cr 0,7 | Na 138 | K 4,0 | Ca 8,6 | BT 1,0 | BD 0,5 | AST 72 | ALT 138 | FA 172 | GGT 281 | Lipase 742 US abdome total 21/06: Vesícula biliar distendida, com múltiplos cálculos móveis em seu interior, o maior medindo 1,1 cm",
+      "paragrafo": "EXAMES",
+      "raw_line": "8. Lipase | Lipase 2.870",
+      "source_span": {
+        "end": 191,
+        "start": 179,
+        "text": "Lipase 2.870"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "concept": "Paredes finas",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "original_text": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "paragrafo": "EXAMES",
+      "raw_line": "1. Paredes finas | Paredes finas  ",
+      "source_span": {
+        "end": 15,
+        "start": 2,
+        "text": "Paredes finas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "concept": "Líquido perivesicular",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "original_text": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "paragrafo": "EXAMES",
+      "raw_line": "2. Líquido perivesicular | líquido perivesicular  ",
+      "source_span": {
+        "end": 42,
+        "start": 21,
+        "text": "líquido perivesicular"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "concept": "Murphy ultrassonográfico negativo",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "original_text": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "paragrafo": "EXAMES",
+      "raw_line": "3. Murphy ultrassonográfico negativo | Murphy ultrassonográfico negativo  ",
+      "source_span": {
+        "end": 78,
+        "start": 45,
+        "text": "Murphy ultrassonográfico negativo"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "concept": "Colédoco",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "original_text": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "paragrafo": "EXAMES",
+      "raw_line": "4. Colédoco | Colédoco  ",
+      "source_span": {
+        "end": 89,
+        "start": 81,
+        "text": "Colédoco"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "concept": "Medindo 7 mm",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "original_text": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "paragrafo": "EXAMES",
+      "raw_line": "5. Medindo 7 mm | medindo 7 mm  ",
+      "source_span": {
+        "end": 102,
+        "start": 90,
+        "text": "medindo 7 mm"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "concept": "Sem cálculo identificável",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "original_text": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "paragrafo": "EXAMES",
+      "raw_line": "6. Sem cálculo identificável | sem cálculo identificável  ",
+      "source_span": {
+        "end": 129,
+        "start": 104,
+        "text": "sem cálculo identificável"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "concept": "Método",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "original_text": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "paragrafo": "EXAMES",
+      "raw_line": "7. Método | método  ",
+      "source_span": {
+        "end": 139,
+        "start": 133,
+        "text": "método"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "concept": "Sem líquido",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "original_text": ". Paredes finas, sem líquido perivesicular . Murphy ultrassonográfico negativo . Colédoco medindo 7 mm, sem cálculo identificável ao método .",
+      "paragrafo": "EXAMES",
+      "raw_line": "8. Sem líquido | sem líquido",
+      "source_span": {
+        "end": 28,
+        "start": 17,
+        "text": "sem líquido"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade .",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "Fígado",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade .",
+      "original_text": "Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade .",
+      "paragrafo": "EXAMES",
+      "raw_line": "1. Fígado | Fígado  ",
+      "source_span": {
+        "end": 6,
+        "start": 0,
+        "text": "Fígado"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade .",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "Dimensões preservadas",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade .",
+      "original_text": "Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade .",
+      "paragrafo": "EXAMES",
+      "raw_line": "2. Dimensões preservadas | dimensões preservadas  ",
+      "source_span": {
+        "end": 32,
+        "start": 11,
+        "text": "dimensões preservadas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade .",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "Aumento difuso",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade .",
+      "original_text": "Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade .",
+      "paragrafo": "EXAMES",
+      "raw_line": "3. Aumento difuso | aumento difuso  ",
+      "source_span": {
+        "end": 58,
+        "start": 44,
+        "text": "aumento difuso"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade .",
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "concept": "Ecogenicidade",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade .",
+      "original_text": "Fígado com dimensões preservadas e discreto aumento difuso da ecogenicidade .",
+      "paragrafo": "EXAMES",
+      "raw_line": "4. Ecogenicidade | ecogenicidade",
+      "source_span": {
+        "end": 75,
+        "start": 62,
+        "text": "ecogenicidade"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Pâncreas aumentado de volume",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "original_text": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "paragrafo": "EXAMES",
+      "raw_line": "1. Pâncreas aumentado de volume | Pâncreas discretamente aumentado de volume  ",
+      "source_span": {
+        "end": 63,
+        "start": 21,
+        "text": "Pâncreas discretamente aumentado de volume"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Densificação da gordura peripancreática",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "original_text": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "paragrafo": "EXAMES",
+      "raw_line": "2. Densificação da gordura peripancreática | com densificação da gordura peripancreática  ",
+      "source_span": {
+        "end": 108,
+        "start": 65,
+        "text": "com densificação da gordura peripancreática"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Pancreatite aguda",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "original_text": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "paragrafo": "EXAMES",
+      "raw_line": "3. Pancreatite aguda | compatível com pancreatite aguda intersticial edematosa  ",
+      "source_span": {
+        "end": 165,
+        "start": 110,
+        "text": "compatível com pancreatite aguda intersticial edematosa"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Intersticial",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "original_text": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "paragrafo": "EXAMES",
+      "raw_line": "4. Intersticial | pancreatite aguda intersticial edematosa  ",
+      "source_span": {
+        "end": 165,
+        "start": 125,
+        "text": "pancreatite aguda intersticial edematosa"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Edematosa",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "original_text": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "paragrafo": "EXAMES",
+      "raw_line": "5. Edematosa | pancreatite aguda intersticial edematosa  ",
+      "source_span": {
+        "end": 165,
+        "start": 125,
+        "text": "pancreatite aguda intersticial edematosa"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "TC abdome",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "original_text": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "paragrafo": "EXAMES",
+      "raw_line": "6. TC abdome | TC abdome c/c 22/06  ",
+      "source_span": {
+        "end": 19,
+        "start": 0,
+        "text": "TC abdome c/c 22/06"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Abdome",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "original_text": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "paragrafo": "EXAMES",
+      "raw_line": "7. Abdome | TC abdome c/c 22/06  ",
+      "source_span": {
+        "end": 19,
+        "start": 0,
+        "text": "TC abdome c/c 22/06"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "concept": "Gordura peripancreática",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "original_text": "TC abdome c/c 22/06: Pâncreas discretamente aumentado de volume, com densificação da gordura peripancreática, compatível com pancreatite aguda intersticial edematosa",
+      "paragrafo": "EXAMES",
+      "raw_line": "8. Gordura peripancreática | densificação da gordura peripancreática",
+      "source_span": {
+        "end": 108,
+        "start": 69,
+        "text": "densificação da gordura peripancreática"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "Ausência de áreas de necrose",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "original_text": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "paragrafo": "EXAMES",
+      "raw_line": "1. Ausência de áreas de necrose | Ausência de áreas de necrose  ",
+      "source_span": {
+        "end": 30,
+        "start": 2,
+        "text": "Ausência de áreas de necrose"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "Coleções",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "original_text": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "paragrafo": "EXAMES",
+      "raw_line": "2. Coleções | coleções  ",
+      "source_span": {
+        "end": 40,
+        "start": 32,
+        "text": "coleções"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "Trombo",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "original_text": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "paragrafo": "EXAMES",
+      "raw_line": "3. Trombo | trombose vascular  ",
+      "source_span": {
+        "end": 61,
+        "start": 44,
+        "text": "trombose vascular"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "Vesícula biliar",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "original_text": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "paragrafo": "EXAMES",
+      "raw_line": "4. Vesícula biliar | Vesícula biliar  ",
+      "source_span": {
+        "end": 79,
+        "start": 64,
+        "text": "Vesícula biliar"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "Cálculos",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "original_text": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "paragrafo": "EXAMES",
+      "raw_line": "5. Cálculos | cálculos em seu interior  ",
+      "source_span": {
+        "end": 108,
+        "start": 84,
+        "text": "cálculos em seu interior"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "Sinais tomográficos",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "original_text": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "paragrafo": "EXAMES",
+      "raw_line": "6. Sinais tomográficos | sinais tomográficos  ",
+      "source_span": {
+        "end": 133,
+        "start": 114,
+        "text": "sinais tomográficos"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "Colecistite",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "original_text": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "paragrafo": "EXAMES",
+      "raw_line": "7. Colecistite | colecistite  ",
+      "source_span": {
+        "end": 148,
+        "start": 137,
+        "text": "colecistite"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "concept": "Necrose",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "original_text": ". Ausência de áreas de necrose, coleções ou trombose vascular . Vesícula biliar com cálculos em seu interior, sem sinais tomográficos de colecistite .",
+      "paragrafo": "EXAMES",
+      "raw_line": "8. Necrose | necrose",
+      "source_span": {
+        "end": 30,
+        "start": 23,
+        "text": "necrose"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "Ausência de líquido livre",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "original_text": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "paragrafo": "EXAMES",
+      "raw_line": "1. Ausência de líquido livre | Ausência de líquido livre em quantidade significativa",
+      "source_span": {
+        "end": 53,
+        "start": 0,
+        "text": "Ausência de líquido livre em quantidade significativa"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "Ectasia do colédoco",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "original_text": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "paragrafo": "EXAMES",
+      "raw_line": "2. Ectasia do colédoco | Discreta ectasia do colédoco",
+      "source_span": {
+        "end": 96,
+        "start": 68,
+        "text": "Discreta ectasia do colédoco"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "Medindo",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "original_text": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "paragrafo": "EXAMES",
+      "raw_line": "3. Medindo | medindo até 7 mm",
+      "source_span": {
+        "end": 114,
+        "start": 98,
+        "text": "medindo até 7 mm"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "Coledocolitíase",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "original_text": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "paragrafo": "EXAMES",
+      "raw_line": "4. Coledocolitíase | sem evidência de coledocolitíase",
+      "source_span": {
+        "end": 148,
+        "start": 116,
+        "text": "sem evidência de coledocolitíase"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "CPRM",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "original_text": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "paragrafo": "EXAMES",
+      "raw_line": "5. CPRM | CPRM 23/06",
+      "source_span": {
+        "end": 66,
+        "start": 56,
+        "text": "CPRM 23/06"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "Líquido livre",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "original_text": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "paragrafo": "EXAMES",
+      "raw_line": "6. Líquido livre | líquido livre em quantidade significativa",
+      "source_span": {
+        "end": 53,
+        "start": 12,
+        "text": "líquido livre em quantidade significativa"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "Discreta",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "original_text": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "paragrafo": "EXAMES",
+      "raw_line": "7. Discreta | Discreta ectasia do colédoco",
+      "source_span": {
+        "end": 96,
+        "start": 68,
+        "text": "Discreta ectasia do colédoco"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "concept": "7 mm",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "original_text": "Ausência de líquido livre em quantidade significativa . CPRM 23/06: Discreta ectasia do colédoco, medindo até 7 mm, sem evidência de coledocolitíase .",
+      "paragrafo": "EXAMES",
+      "raw_line": "8. 7 mm | medindo até 7 mm",
+      "source_span": {
+        "end": 114,
+        "start": 98,
+        "text": "medindo até 7 mm"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Vias biliares intra-hepáticas não dilatadas . Colelitíase . Alterações inflamatórias peripancreáticas, sem coleções organizadas.",
+      "chunk_id": 17,
+      "clinical_category": "Clinical",
+      "concept": "Vias biliares intra-hepáticas",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Vias biliares intra-hepáticas não dilatadas . Colelitíase . Alterações inflamatórias peripancreáticas, sem coleções organizadas.",
+      "original_text": "Vias biliares intra-hepáticas não dilatadas . Colelitíase . Alterações inflamatórias peripancreáticas, sem coleções organizadas.",
+      "paragrafo": "EXAMES",
+      "raw_line": "1. Vias biliares intra-hepáticas | Vias biliares intra-hepáticas não dilatadas",
+      "source_span": {
+        "end": 43,
+        "start": 0,
+        "text": "Vias biliares intra-hepáticas não dilatadas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Vias biliares intra-hepáticas não dilatadas . Colelitíase . Alterações inflamatórias peripancreáticas, sem coleções organizadas.",
+      "chunk_id": 17,
+      "clinical_category": "Clinical",
+      "concept": "Colelitíase",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Vias biliares intra-hepáticas não dilatadas . Colelitíase . Alterações inflamatórias peripancreáticas, sem coleções organizadas.",
+      "original_text": "Vias biliares intra-hepáticas não dilatadas . Colelitíase . Alterações inflamatórias peripancreáticas, sem coleções organizadas.",
+      "paragrafo": "EXAMES",
+      "raw_line": "2. Colelitíase | Colelitíase",
+      "source_span": {
+        "end": 57,
+        "start": 46,
+        "text": "Colelitíase"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Vias biliares intra-hepáticas não dilatadas . Colelitíase . Alterações inflamatórias peripancreáticas, sem coleções organizadas.",
+      "chunk_id": 17,
+      "clinical_category": "Clinical",
+      "concept": "Alterações inflamatórias peripancreáticas",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Vias biliares intra-hepáticas não dilatadas . Colelitíase . Alterações inflamatórias peripancreáticas, sem coleções organizadas.",
+      "original_text": "Vias biliares intra-hepáticas não dilatadas . Colelitíase . Alterações inflamatórias peripancreáticas, sem coleções organizadas.",
+      "paragrafo": "EXAMES",
+      "raw_line": "3. Alterações inflamatórias peripancreáticas | Alterações inflamatórias peripancreáticas",
+      "source_span": {
+        "end": 101,
+        "start": 60,
+        "text": "Alterações inflamatórias peripancreáticas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Vias biliares intra-hepáticas não dilatadas . Colelitíase . Alterações inflamatórias peripancreáticas, sem coleções organizadas.",
+      "chunk_id": 17,
+      "clinical_category": "Clinical",
+      "concept": "Coleções organizadas",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Vias biliares intra-hepáticas não dilatadas . Colelitíase . Alterações inflamatórias peripancreáticas, sem coleções organizadas.",
+      "original_text": "Vias biliares intra-hepáticas não dilatadas . Colelitíase . Alterações inflamatórias peripancreáticas, sem coleções organizadas.",
+      "paragrafo": "EXAMES",
+      "raw_line": "4. Coleções organizadas | coleções organizadas",
+      "source_span": {
+        "end": 127,
+        "start": 107,
+        "text": "coleções organizadas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Paciente interna por Camila Souza de provável etiologia biliar, sem critérios de gravidade ou complicações locais .",
+      "chunk_id": 18,
+      "clinical_category": "Clinical",
+      "concept": "Paciente",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Paciente interna por Camila Souza de provável etiologia biliar, sem critérios de gravidade ou complicações locais .",
+      "original_text": "I: Paciente interna por Camila Souza de provável etiologia biliar, sem critérios de gravidade ou complicações locais .",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "1. Paciente | Paciente interna por Camila Souza  ",
+      "source_span": {
+        "end": 36,
+        "start": 3,
+        "text": "Paciente interna por Camila Souza"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Paciente interna por Camila Souza de provável etiologia biliar, sem critérios de gravidade ou complicações locais .",
+      "chunk_id": 18,
+      "clinical_category": "Clinical",
+      "concept": "Etiologia biliar",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Paciente interna por Camila Souza de provável etiologia biliar, sem critérios de gravidade ou complicações locais .",
+      "original_text": "I: Paciente interna por Camila Souza de provável etiologia biliar, sem critérios de gravidade ou complicações locais .",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "2. Etiologia biliar | de provável etiologia biliar  ",
+      "source_span": {
+        "end": 65,
+        "start": 37,
+        "text": "de provável etiologia biliar"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Paciente interna por Camila Souza de provável etiologia biliar, sem critérios de gravidade ou complicações locais .",
+      "chunk_id": 18,
+      "clinical_category": "Clinical",
+      "concept": "Critérios de gravidade",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Paciente interna por Camila Souza de provável etiologia biliar, sem critérios de gravidade ou complicações locais .",
+      "original_text": "I: Paciente interna por Camila Souza de provável etiologia biliar, sem critérios de gravidade ou complicações locais .",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "3. Critérios de gravidade | sem critérios de gravidade  ",
+      "source_span": {
+        "end": 93,
+        "start": 67,
+        "text": "sem critérios de gravidade"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "I: Paciente interna por Camila Souza de provável etiologia biliar, sem critérios de gravidade ou complicações locais .",
+      "chunk_id": 18,
+      "clinical_category": "Clinical",
+      "concept": "Complicações locais",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "I: Paciente interna por Camila Souza de provável etiologia biliar, sem critérios de gravidade ou complicações locais .",
+      "original_text": "I: Paciente interna por Camila Souza de provável etiologia biliar, sem critérios de gravidade ou complicações locais .",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "4. Complicações locais | ou complicações locais",
+      "source_span": {
+        "end": 116,
+        "start": 94,
+        "text": "ou complicações locais"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Apresenta melhora clínica e laboratorial após hidratação, analgesia e progressão cautelosa da dieta .",
+      "chunk_id": 19,
+      "clinical_category": "Clinical",
+      "concept": "melhora clínica",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Apresenta melhora clínica e laboratorial após hidratação, analgesia e progressão cautelosa da dieta .",
+      "original_text": "Apresenta melhora clínica e laboratorial após hidratação, analgesia e progressão cautelosa da dieta .",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "1. melhora clínica | melhora clínica  ",
+      "source_span": {
+        "end": 25,
+        "start": 10,
+        "text": "melhora clínica"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Apresenta melhora clínica e laboratorial após hidratação, analgesia e progressão cautelosa da dieta .",
+      "chunk_id": 19,
+      "clinical_category": "Clinical",
+      "concept": "hidratação",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Apresenta melhora clínica e laboratorial após hidratação, analgesia e progressão cautelosa da dieta .",
+      "original_text": "Apresenta melhora clínica e laboratorial após hidratação, analgesia e progressão cautelosa da dieta .",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "3. hidratação | hidratação  ",
+      "source_span": {
+        "end": 56,
+        "start": 46,
+        "text": "hidratação"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Apresenta melhora clínica e laboratorial após hidratação, analgesia e progressão cautelosa da dieta .",
+      "chunk_id": 19,
+      "clinical_category": "Clinical",
+      "concept": "analgesia",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Apresenta melhora clínica e laboratorial após hidratação, analgesia e progressão cautelosa da dieta .",
+      "original_text": "Apresenta melhora clínica e laboratorial após hidratação, analgesia e progressão cautelosa da dieta .",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "4. analgesia | analgesia  ",
+      "source_span": {
+        "end": 67,
+        "start": 58,
+        "text": "analgesia"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Apresenta melhora clínica e laboratorial após hidratação, analgesia e progressão cautelosa da dieta .",
+      "chunk_id": 19,
+      "clinical_category": "Clinical",
+      "concept": "progressão cautelosa da dieta",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Apresenta melhora clínica e laboratorial após hidratação, analgesia e progressão cautelosa da dieta .",
+      "original_text": "Apresenta melhora clínica e laboratorial após hidratação, analgesia e progressão cautelosa da dieta .",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "5. progressão cautelosa da dieta | progressão cautelosa da dieta",
+      "source_span": {
+        "end": 99,
+        "start": 70,
+        "text": "progressão cautelosa da dieta"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "chunk_id": 20,
+      "clinical_category": "Clinical",
+      "concept": "Enzimas hepáticas",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "original_text": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "1. Enzimas hepáticas | Enzimas hepáticas  ",
+      "source_span": {
+        "end": 17,
+        "start": 0,
+        "text": "Enzimas hepáticas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "chunk_id": 20,
+      "clinical_category": "Clinical",
+      "concept": "Bilirrubinas",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "original_text": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "2. Bilirrubinas | bilirrubinas  ",
+      "source_span": {
+        "end": 32,
+        "start": 20,
+        "text": "bilirrubinas"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "chunk_id": 20,
+      "clinical_category": "Clinical",
+      "concept": "CPRM",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "original_text": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "3. CPRM | CPRM  ",
+      "source_span": {
+        "end": 47,
+        "start": 43,
+        "text": "CPRM"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "chunk_id": 20,
+      "clinical_category": "Clinical",
+      "concept": "Coledocolitíase",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "original_text": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "4. Coledocolitíase | coledocolitíase  ",
+      "source_span": {
+        "end": 80,
+        "start": 65,
+        "text": "coledocolitíase"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "chunk_id": 20,
+      "clinical_category": "Clinical",
+      "concept": "Residual",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "original_text": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "5. Residual | residual  ",
+      "source_span": {
+        "end": 89,
+        "start": 81,
+        "text": "residual"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "chunk_id": 20,
+      "clinical_category": "Clinical",
+      "concept": "Necessidade de CPRE",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "original_text": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "6. Necessidade de CPRE | necessidade atual de CPRE  ",
+      "source_span": {
+        "end": 118,
+        "start": 93,
+        "text": "necessidade atual de CPRE"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "chunk_id": 20,
+      "clinical_category": "Clinical",
+      "concept": "Evidência",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "original_text": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "7. Evidência | evidência  ",
+      "source_span": {
+        "end": 61,
+        "start": 52,
+        "text": "evidência"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "chunk_id": 20,
+      "clinical_category": "Clinical",
+      "concept": "Queda",
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "original_text": "Enzimas hepáticas e bilirrubinas em queda, CPRM sem evidência de coledocolitíase residual ou necessidade atual de CPRE.",
+      "paragrafo": "IMPRESSÃO",
+      "raw_line": "8. Queda | em queda",
+      "source_span": {
+        "end": 41,
+        "start": 33,
+        "text": "em queda"
+      }
+    },
+    {
+      "alternatives": [],
+      "anon": "CD Progredir dieta para pastosa hipolipídica conforme tolerância Mantenho hidratação EV, com redução progressiva conforme ingesta VO Mantenho analgesia e antiemético se necessário Acompanho dor abdominal, tolerância alimentar e função intestinal Solicito controle de hemograma, eletrólitos, função renal e perfil hepático amanhã Aguardo avaliação da Camila Souza para colecistectomia videolaparoscópica na mesma internação Sem indicação de ATB no momento Sem indicação de CPRE na ausência de colangite ou obstrução persistente Estimulo deambulação Oriento Rafael Nunes a avisar equipe de enfermagem em caso de piora da dor, vômitos, febre ou icterícia Mantenho prescrição em vigência Se intercorrências, bipar plantão Daniela Fagundes",
+      "chunk_id": 21,
+      "clinical_category": "Clinical Reasoning",
+      "concepts": [],
+      "concepts_audit": [],
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "CD Progredir dieta para pastosa hipolipídica conforme tolerância Mantenho hidratação EV, com redução progressiva conforme ingesta VO Mantenho analgesia e antiemético se necessário Acompanho dor abdominal, tolerância alimentar e função intestinal Solicito controle de hemograma, eletrólitos, função renal e perfil hepático amanhã Aguardo avaliação da Camila Souza para colecistectomia videolaparoscópica na mesma internação Sem indicação de ATB no momento Sem indicação de CPRE na ausência de colangite ou obstrução persistente Estimulo deambulação Oriento Rafael Nunes a avisar equipe de enfermagem em caso de piora da dor, vômitos, febre ou icterícia Mantenho prescrição em vigência Se intercorrências, bipar plantão Daniela Fagundes",
+      "original_text": "CD Progredir dieta para pastosa hipolipídica conforme tolerância Mantenho hidratação EV, com redução progressiva conforme ingesta VO Mantenho analgesia e antiemético se necessário Acompanho dor abdominal, tolerância alimentar e função intestinal Solicito controle de hemograma, eletrólitos, função renal e perfil hepático amanhã Aguardo avaliação da Camila Souza para colecistectomia videolaparoscópica na mesma internação Sem indicação de ATB no momento Sem indicação de CPRE na ausência de colangite ou obstrução persistente Estimulo deambulação Oriento Rafael Nunes a avisar equipe de enfermagem em caso de piora da dor, vômitos, febre ou icterícia Mantenho prescrição em vigência Se intercorrências, bipar plantão Daniela Fagundes",
+      "paragrafo": "CONDUTA"
+    },
+    {
+      "alternatives": [],
+      "anon": "R2 MFC Camila Souza | R2 MEI Rafael Nunes | Equipe Daniela Fagundes",
+      "chunk_id": 22,
+      "clinical_category": "Non-Clinical",
+      "concepts": [],
+      "concepts_audit": [],
+      "confidence": 0.75,
+      "expanded_abbreviations": [],
+      "normalized_text": "R2 MFC Camila Souza | R2 MEI Rafael Nunes | Equipe Daniela Fagundes",
+      "original_text": "R2 MFC Camila Souza | R2 MEI Rafael Nunes | Equipe Daniela Fagundes",
+      "paragrafo": "EQUIPE"
+    }
+  ],
+  "confidence": 0.78,
+  "correlation_id": "2a33b6ae-64a1-5924-ad46-f68df1f60250",
+  "created_at": "2026-07-14T16:13:35.080484Z",
+  "document_id": "1bd7eed7-1f75-5525-a0b7-f94b20fcee2f",
+  "run_id": "0b51bde0-aa22-5935-9669-f6eb06ed124b",
+  "schemaVersion": "1.0.0",
+  "service": "terminology_mapper",
+  "status": "completed"
+}

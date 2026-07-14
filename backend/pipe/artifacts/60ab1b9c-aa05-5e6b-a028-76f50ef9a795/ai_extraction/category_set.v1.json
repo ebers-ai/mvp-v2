@@ -1,0 +1,144 @@
+{
+  "categories": [
+    {
+      "chunk_id": 0,
+      "clinical_category": "Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 1,
+      "clinical_category": "Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 2,
+      "clinical_category": "Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 3,
+      "clinical_category": "Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 4,
+      "clinical_category": "Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 5,
+      "clinical_category": "Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 6,
+      "clinical_category": "Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 7,
+      "clinical_category": "Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 8,
+      "clinical_category": "Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 9,
+      "clinical_category": "Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 10,
+      "clinical_category": "Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 11,
+      "clinical_category": "Diagnostics",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 12,
+      "clinical_category": "Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 13,
+      "clinical_category": "Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 14,
+      "clinical_category": "Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 15,
+      "clinical_category": "Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 16,
+      "clinical_category": "Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 17,
+      "clinical_category": "Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 18,
+      "clinical_category": "Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 19,
+      "clinical_category": "Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 20,
+      "clinical_category": "Clinical Reasoning",
+      "confidence": 0.86,
+      "status": "categorized"
+    },
+    {
+      "chunk_id": 21,
+      "clinical_category": "Non-Clinical",
+      "confidence": 0.86,
+      "status": "categorized"
+    }
+  ],
+  "confidence": 0.8,
+  "correlation_id": "7bdde3e6-c7e2-5ef0-bd85-be5116c2dfcd",
+  "created_at": "2026-07-14T15:16:58.898887Z",
+  "document_id": "4f7d2b5d-247b-5b99-aa29-52a5dca9f1b8",
+  "run_id": "60ab1b9c-aa05-5e6b-a028-76f50ef9a795",
+  "schemaVersion": "1.0.0",
+  "service": "ai_extraction",
+  "status": "completed"
+}

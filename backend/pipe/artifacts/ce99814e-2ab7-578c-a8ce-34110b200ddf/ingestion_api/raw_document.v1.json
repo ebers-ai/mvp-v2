@@ -1,0 +1,21 @@
+{
+  "correlation_id": "da88fd18-109e-5b5b-9bbe-4a80dd21e13a",
+  "created_at": "2026-07-14T17:07:18.255241Z",
+  "document_id": "5b24ad99-7754-5462-8824-7c47e1a9fb0b",
+  "input_artifacts": [],
+  "raw_document": {
+    "source": "django_workflow",
+    "text": "MEDICINA INTERNA ##\n\nEDERSON PEREIRA SENNA, 46 anos\nE-HNSC 29/10 | MEI 31/10\nRegistro: 26018527\n\nPRÉVIO:\n# Cirurgia de hérnia inguinal bilateral há 2 anos\n# Nega comorbidades\n# Nega alergias\n\nHDA 29/10: paciente procura atendimento por dor intensa associada a edema em MIE, de início há 2 dias, com quadro progressivo. Nega dispneia, dor torácica ou outras queixas no momento. Refere ausência de evacuação há 3 dias e que necessitou de internação recente por quadro de constipação. Realizou viagem de voo recente para visitar a mãe internada nesta instituição.\n\nATUAL \n# Tromboses pós viagem aérea- a/e\n# TVP em MIE \n> Eco doppler MIE: Aspecto ecográfico compatível com extensa trombose venosa profunda acometendo veia femoral comum, femoral superficial e profunda e veia poplítea.\n# TEP bilateral \n> AngioTC pulmonar: Identificam-se defeitos de enchimento na artéria pulmonar principal e em ramos lobares e interlobares à esquerda. Também há trombos segmentares para o lobo inferior direito. Identifica-se opacidade com densidade de partes moles, grosseiramente arredonda, com 2,3 cm, inespecífica.\n# Trombose vasos ilíacos e femorais a E \n> AngioTC 01/11: Trombose parcial subtotal da veia cava inferior (segmento infraRrenal).Trombose parcial da veia ilíaca comum direita. Trombose completa dos vasos venosos ilíacos e femorais à esquerda.\n\nSubjetivo:\nEncontro paciente em leito de enfermaria, desacompanhado, lúcido e orientado, eupneico em ar ambiente. Paciente relata melhora importante de edema MIE. Relata lesões eritematosas em pé esquerdo e em região plantar a direita. Nega prurido associado, nega episódios semelhantes prévios, nega traumas. \n\nObjetivo:\nBEG, LOC, mucosas hipocoradas, afebril\nSV 24H: PAS 95 - 108 | PAD 60 - 70 | FC 80 - 87 | eupneico | afebril | satO2 93-97% AA \nAP: MVUD, SRA\nAC: RR 2T BNF\nABD: distendido, RHA+, sem dor à palpação\nExt: quentes, bem perfundidas; MIE aqeucido e edemaciado ++/4+, sem dor à palpação, sensibilidade e motricidade preservada, pulso pedioso palpável\n\nImpressão:\nPaciente interna devido edema assimétrico em MMII. Constatado TVP extenso de MIE, além de TEP extenso bilateral e trombose de vasos ilíacos e femorais . No momento, em anticoagulação plena, estável clínica e hemodinamicamente, em investigação etiológica. \n\nConduta:\n-Solicito labs \n- Ag consultoria de cx vascular \n- Ajusto dese de anticoagulação conforme peso de paciente \n- Manter membro elevado\n- Em caso de instabilidade Bipar plantão MEI",
+    "text_sha256": "1a15aa92eae97bd0007c46c158f847d1ce811fc5b73c194876978b05cef31c1c"
+  },
+  "requires_human_review": false,
+  "review_reason": null,
+  "run_id": "ce99814e-2ab7-578c-a8ce-34110b200ddf",
+  "schemaVersion": "1.0.0",
+  "service": "ingestion_api",
+  "status": "completed",
+  "summary": {
+    "chars": 2464,
+    "lines": 42
+  }
+}

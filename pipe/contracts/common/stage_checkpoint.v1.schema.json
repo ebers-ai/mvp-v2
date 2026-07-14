@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ebers.local/contracts/common/stage_checkpoint.v1.schema.json",
+  "title": "StageCheckpointV1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["stage", "status", "attempts", "input_artifacts", "output_artifacts", "started_at"],
+  "properties": {
+    "stage": { "type": "string", "minLength": 1 },
+    "status": { "type": "string", "enum": ["pending", "running", "completed", "failed", "review_required"] },
+    "attempts": { "type": "integer", "minimum": 0 },
+    "input_artifacts": { "type": "array", "items": { "type": "object" } },
+    "output_artifacts": { "type": "array", "items": { "type": "object" } },
+    "started_at": { "type": "string", "format": "date-time" },
+    "finished_at": { "type": ["string", "null"], "format": "date-time" },
+    "error_code": { "type": ["string", "null"] },
+    "error_message": { "type": ["string", "null"] }
+  }
+}
+

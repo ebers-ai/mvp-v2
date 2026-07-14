@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ebers.local/contracts/common/service_health.v1.schema.json",
+  "title": "ServiceHealthV1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["service", "status"],
+  "properties": {
+    "service": { "type": "string" },
+    "status": { "type": "string", "enum": ["ok", "degraded"] }
+  }
+}
+

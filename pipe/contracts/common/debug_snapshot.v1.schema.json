@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ebers.local/contracts/common/debug_snapshot.v1.schema.json",
+  "title": "DebugSnapshotV1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "service",
+    "run_id",
+    "document_id",
+    "correlation_id",
+    "status",
+    "input_artifacts",
+    "output_artifacts",
+    "summary",
+    "errors",
+    "created_at"
+  ],
+  "properties": {
+    "schemaVersion": { "type": "string", "const": "1.0.0" },
+    "service": { "type": "string" },
+    "run_id": { "type": "string", "format": "uuid" },
+    "document_id": { "type": "string", "format": "uuid" },
+    "correlation_id": { "type": "string", "format": "uuid" },
+    "status": { "type": "string", "enum": ["pending", "running", "completed", "failed", "review_required", "blocked"] },
+    "input_artifacts": { "type": "array", "items": { "type": "object" } },
+    "output_artifacts": { "type": "array", "items": { "type": "object" } },
+    "summary": { "type": "object", "additionalProperties": true },
+    "errors": { "type": "array", "items": { "type": "object" } },
+    "created_at": { "type": "string", "format": "date-time" }
+  }
+}
+
