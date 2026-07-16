@@ -158,5 +158,14 @@ class WorkflowOrchestratorTests(TestCase):
         self.assertFalse(ArtifactReference.objects.filter(schema_name="FhirTransactionCandidate").exists())
         self.assertEqual(PipelineStageExecution.objects.get(stage="terminology_mapper_snomed").status, "completed")
         self.assertEqual(PipelineStageExecution.objects.get(stage="fhir_transaction_factory").status, "pending")
+        run = PipelineRun.objects.get(run_id=run_id)
+        review = run.metadata["human_reviews"][0]
+        self.assertTrue(review["field_diffs"])
+        self.assertTrue(any(diff["path"].startswith("/terminology_mappings/0/selected_snomed") for diff in review["field_diffs"]))
+
+        gold = self.client.get("/workflow/gold-set.jsonl")
+        self.assertEqual(gold.status_code, 200)
+        gold_lines = [json.loads(line) for line in gold.content.decode("utf-8").splitlines() if line.strip()]
+        self.assertTrue(any(line["path"].startswith("/terminology_mappings/0/selected_snomed") for line in gold_lines))
 
 # Create your tests here.

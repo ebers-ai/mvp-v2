@@ -4,7 +4,7 @@ import json
 from typing import Any
 
 from django.db.models import Q
-from django.http import HttpRequest, JsonResponse
+from django.http import HttpRequest, HttpResponse, JsonResponse
 from django.views.decorators.csrf import csrf_exempt
 from django.views.decorators.http import require_http_methods
 
@@ -32,6 +32,18 @@ def _json_body(request: HttpRequest) -> dict[str, Any]:
     if not request.body:
         return {}
     return json.loads(request.body.decode("utf-8"))
+
+
+def _jsonl_response(rows: list[dict[str, Any]], filename: str) -> HttpResponse:
+    body = "\n".join(json.dumps(row, ensure_ascii=False, sort_keys=True) for row in rows)
+    if body:
+        body += "\n"
+    response = HttpResponse(body, content_type="application/x-ndjson; charset=utf-8")
+    response["Content-Disposition"] = f'attachment; filename="{filename}"'
+    response["Access-Control-Allow-Origin"] = "*"
+    response["Access-Control-Allow-Headers"] = "Content-Type"
+    response["Access-Control-Allow-Methods"] = "GET, OPTIONS"
+    return response
 
 
 def _stage_payload(stage) -> dict[str, Any]:
@@ -248,3 +260,38 @@ def artifact_detail(request: HttpRequest, run_id: str, schema_name: str):
 @require_http_methods(["GET", "OPTIONS"])
 def stages(request: HttpRequest):
     return _cors(JsonResponse({"ok": True, "stages": PIPELINE_STAGES}))
+
+
+@require_http_methods(["GET", "OPTIONS"])
+def gold_set_jsonl(request: HttpRequest):
+    if request.method == "OPTIONS":
+        return _jsonl_response([], "human_reviews.jsonl")
+
+    rows: list[dict[str, Any]] = []
+    for run in PipelineRun.objects.all():
+        metadata = run.metadata if isinstance(run.metadata, dict) else {}
+        for review in metadata.get("human_reviews") or []:
+            if not isinstance(review, dict):
+                continue
+            for diff in review.get("field_diffs") or []:
+                if not isinstance(diff, dict):
+                    continue
+                rows.append(
+                    {
+                        "run_id": str(run.run_id),
+                        "document_id": str(run.document_id),
+                        "correlation_id": str(run.correlation_id),
+                        "schema_name": review.get("schema_name"),
+                        "stage": review.get("stage"),
+                        "edited_by": review.get("edited_by"),
+                        "review_created_at": review.get("created_at"),
+                        "previous_sha256": review.get("previous_sha256"),
+                        "new_sha256": review.get("new_sha256"),
+                        "path": diff.get("path"),
+                        "before": diff.get("before"),
+                        "after": diff.get("after"),
+                        "before_missing": diff.get("before_missing", False),
+                        "after_missing": diff.get("after_missing", False),
+                    }
+                )
+    return _jsonl_response(rows, "human_reviews.jsonl")
