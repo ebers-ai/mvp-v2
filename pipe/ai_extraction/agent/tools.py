@@ -319,6 +319,48 @@ def _cue_before(text: str, start: int, cues: tuple[str, ...]) -> str | None:
     return None
 
 
+def _has_missing_source_span(source_span: dict[str, Any]) -> bool:
+    if not isinstance(source_span, dict):
+        return True
+    span_text = str(source_span.get("text") or "").strip()
+    start = source_span.get("start")
+    end = source_span.get("end")
+    return not span_text or start is None or end is None
+
+
+def _line_containing_span(text: str, source_span: dict[str, Any]) -> str:
+    try:
+        start = int(source_span.get("start", 0) or 0)
+        end = int(source_span.get("end", start) or start)
+    except (TypeError, ValueError):
+        return ""
+    line_start = text.rfind("\n", 0, start) + 1
+    line_end = text.find("\n", end)
+    if line_end < 0:
+        line_end = len(text)
+    return text[line_start:line_end].strip()
+
+
+def _is_heading_only_mention(text: str, source_span: dict[str, Any]) -> bool:
+    span_text = str(source_span.get("text") or "").strip().rstrip(":")
+    line = _line_containing_span(text, source_span).strip()
+    if not span_text or not line:
+        return False
+    normalized_line = line.rstrip(":").strip()
+    if normalized_line.casefold() != span_text.casefold():
+        return False
+    return line.endswith(":") or (len(line) <= 40 and line.upper() == line)
+
+
+def _has_unresolved_abbreviation(candidate: dict[str, Any]) -> bool:
+    expanded = candidate.get("expanded_abbreviations") or []
+    if expanded:
+        return False
+    source_span = candidate.get("source_span") or {}
+    span_text = str(source_span.get("text") or candidate.get("concept") or "").strip().rstrip(":")
+    return span_text in MEDICAL_DICT
+
+
 @tool("assertion_for_concept")
 def assertion_for_concept(candidate: dict[str, Any]) -> dict[str, Any]:
     """
@@ -345,7 +387,14 @@ def assertion_for_concept(candidate: dict[str, Any]) -> dict[str, Any]:
     if status == "possible":
         confidence = 0.74
     entity_id = f"ent-{candidate.get('chunk_id')}-{abs(hash((candidate.get('concept'), source_span.get('start'), source_span.get('end')))) % 1000000}"
-    requires_review = confidence < 0.8
+    review_flags = {
+        "missing_source_span": _has_missing_source_span(source_span),
+        "possible_assertion": status == "possible",
+        "unresolved_abbreviation": _has_unresolved_abbreviation(candidate),
+        "heading_only_mention": _is_heading_only_mention(text, source_span),
+    }
+    review_reasons = [name for name, active in review_flags.items() if active]
+    requires_review = bool(review_reasons)
     return {
         "entity_id": entity_id,
         "chunk_id": candidate.get("chunk_id"),
@@ -359,7 +408,8 @@ def assertion_for_concept(candidate: dict[str, Any]) -> dict[str, Any]:
         "cue_text": cue,
         "context_confidence": confidence,
         "requires_human_review": requires_review,
-        "review_reason": "low_context_confidence" if requires_review else None,
+        "review_flags": review_flags,
+        "review_reason": ";".join(review_reasons) if review_reasons else None,
         "fhir_mapping": {
             "resource_type": None,
             "status_hint": None,

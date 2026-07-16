@@ -53,7 +53,7 @@ def validate_grounding(payload: dict[str, Any]) -> dict[str, Any]:
         "document_id": document_id,
         "correlation_id": correlation_id,
         "service": SERVICE,
-        "status": "completed" if valid else "blocked",
+        "status": "completed" if valid else "review_required",
         "valid": valid,
         "findings": findings,
         "created_at": utc_now(),
@@ -79,4 +79,3 @@ def validate_grounding(payload: dict[str, Any]) -> dict[str, Any]:
         output_artifacts=[ref],
     )
     return {"status": result["status"], "artifact": ref}
-
