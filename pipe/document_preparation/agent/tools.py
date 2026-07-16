@@ -156,17 +156,8 @@ def anon_chat_phi(text: str) -> dict:
 @tool
 def clean_anon(linhas: List[str], phi_map: Dict[str, str]) -> str:
     """
-    Remove tags <PHI_XXXX> do texto.
-    Substitui pelo valor do mapa se existir, caso contrário, deleta a tag.
+    Remove tags <PHI_XXXX> do texto sem reintroduzir os valores sensíveis.
     """
     texto_unificado = "\n".join(linhas)
 
-    def replace_phi(match):
-        token = match.group(1) # Captura PHI_XXXX
-        # Se você quer APENAS retirar e NUNCA substituir pelos nomes reais,
-        # use apenas: return ""
-        # Se quiser tentar substituir e, se não der, retirar:
-        return phi_map.get(token, "")
-
-    # Aplica o regex e remove o que sobrar
-    return re.sub(r'<(PHI_\d+)>', replace_phi, texto_unificado)
+    return re.sub(r"<PHI_\d+>", "", texto_unificado)

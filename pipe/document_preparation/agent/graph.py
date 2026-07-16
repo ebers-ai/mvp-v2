@@ -19,6 +19,7 @@ class DocumentPreparationState(TypedDict, total=False):
     clinical_text_raw: str
     clinical_text: str
     blocos: list[dict[str, Any]]
+    source_blocos: list[dict[str, Any]]
     phi_map: dict[str, str]
     chunks: list[dict[str, Any]]
     prepared_text: str
@@ -141,6 +142,35 @@ def _recursive_split(text: str, cleaner: Any) -> list[str]:
     return cleaner.split_text(text)
 
 
+def _normalize_phi_key(key: Any) -> str:
+    return str(key or "").strip().removeprefix("<").removesuffix(">")
+
+
+def _reindex_phi_placeholders(
+    redacted_text: str,
+    phi_map: dict[str, Any],
+    next_index: int,
+) -> tuple[str, dict[str, str], int]:
+    normalized_map = {_normalize_phi_key(key): str(value) for key, value in (phi_map or {}).items()}
+    local_to_global: dict[str, str] = {}
+
+    def replace_phi(match: re.Match[str]) -> str:
+        nonlocal next_index
+        local_key = match.group(1)
+        if local_key not in local_to_global:
+            local_to_global[local_key] = f"PHI_{next_index:04d}"
+            next_index += 1
+        return f"<{local_to_global[local_key]}>"
+
+    rewritten = re.sub(r"<(PHI_\d+)>", replace_phi, redacted_text or "")
+    remapped = {
+        global_key: normalized_map[local_key]
+        for local_key, global_key in local_to_global.items()
+        if local_key in normalized_map
+    }
+    return rewritten, remapped, next_index
+
+
 def preprocess(state: DocumentPreparationState) -> DocumentPreparationState:
     clinical_text = (state.get("clinical_text_raw") or "").strip()
     if not clinical_text:
@@ -154,6 +184,14 @@ def preprocess(state: DocumentPreparationState) -> DocumentPreparationState:
         first = next((line for line in segmented_lines if line.strip()), "INICIO")
         blocos = [{"titulo_detectado": first.strip(), "linhas": segmented_lines}]
     state["blocos"] = blocos
+    state["source_blocos"] = [
+        {
+            "titulo_detectado": bloco.get("titulo_detectado", ""),
+            "linhas": [str(line) for line in bloco.get("linhas", [])],
+            "source_text": "\n".join(str(line) for line in bloco.get("linhas", [])),
+        }
+        for bloco in blocos
+    ]
     state["status"] = "preprocessed"
     return state
 
@@ -161,12 +199,26 @@ def preprocess(state: DocumentPreparationState) -> DocumentPreparationState:
 def anonymize(state: DocumentPreparationState) -> DocumentPreparationState:
     anonymized_blocks: list[dict[str, Any]] = []
     global_phi_map: dict[str, str] = {}
+    next_phi_index = 1
     for bloco in state.get("blocos", []):
         titulo = bloco.get("titulo_detectado", "")
-        linhas = bloco.get("linhas", [])
-        result = anon_chat_phi.invoke({"text": "\n".join(linhas)}) or {}
-        global_phi_map.update(result.get("phi_map", {}))
-        anonymized_blocks.append({"titulo_detectado": titulo, "linhas": str(result.get("redacted_text", "")).split("\n")})
+        source_linhas = [str(line) for line in bloco.get("linhas", [])]
+        source_text = "\n".join(source_linhas)
+        result = anon_chat_phi.invoke({"text": source_text}) or {}
+        redacted_text, remapped_phi_map, next_phi_index = _reindex_phi_placeholders(
+            str(result.get("redacted_text", source_text)),
+            result.get("phi_map", {}),
+            next_phi_index,
+        )
+        global_phi_map.update(remapped_phi_map)
+        anonymized_blocks.append(
+            {
+                "titulo_detectado": titulo,
+                "linhas": redacted_text.split("\n"),
+                "source_linhas": source_linhas,
+                "source_text": source_text,
+            }
+        )
     state["blocos"] = anonymized_blocks
     state["phi_map"] = global_phi_map
     state["clinical_text"] = "\n".join("\n".join(bloco["linhas"]) for bloco in anonymized_blocks)
@@ -182,48 +234,61 @@ def segment(state: DocumentPreparationState) -> DocumentPreparationState:
     for bloco in state.get("blocos", []):
         titulo = bloco.get("titulo_detectado", "Geral")
         linhas = bloco.get("linhas", [])
+        source_linhas = bloco.get("source_linhas", linhas)
+        source_text = str(bloco.get("source_text") or "\n".join(str(line) for line in source_linhas))
         texto_limpo = clean_anon.invoke({"linhas": linhas, "phi_map": state.get("phi_map", {})})
         if not texto_limpo.strip():
             continue
-        fragmentos = _recursive_split(texto_limpo, recursive_cleaner)
-        texto_normalizado = " ".join(piece.strip() for piece in fragmentos if piece.strip())
-        try:
-            if semantic_splitter is not None:
-                splits = semantic_splitter.split_text(texto_normalizado)
-            else:
-                splits = _recursive_split(texto_normalizado, recursive_cleaner)
-        except Exception:
-            splits = _recursive_split(texto_normalizado, recursive_cleaner)
-        if not splits:
-            splits = [texto_normalizado]
-        for segment_text in splits:
-            final_text = " ".join(segment_text.split())
-            if not final_text:
+        fragmentos_recursivos = _recursive_split(texto_limpo, recursive_cleaner)
+        fragmentos_source = _recursive_split(source_text, recursive_cleaner) if source_text.strip() else []
+        for fragment_index, fragment_text in enumerate(fragmentos_recursivos):
+            texto_recursivo = " ".join(fragment_text.split())
+            if not texto_recursivo:
                 continue
-            processed_chunks.append(
-                {
-                    "id": chunk_id,
-                    "paragrafo": titulo,
-                    "raw": list(linhas),
-                    "anon": final_text,
-                    "normalized": "",
-                    "clinical_category": "",
-                    "concepts_text": "",
-                    "concepts_raw": "",
-                    "concepts_anchored": [],
-                    "concepts_audit": [],
-                    "clinical_entities": [],
-                    "context_debug": {},
-                    "context_metrics": {},
-                    "assertion_detection": {},
-                    "fhir_structured": {},
-                    "primary_snomed": {},
-                    "snomed_audit": [],
-                    "status": "segmented",
-                    "error": None,
-                }
+            source_fragment = (
+                fragmentos_source[fragment_index]
+                if fragment_index < len(fragmentos_source)
+                else source_text
             )
-            chunk_id += 1
+            source_fragment = " ".join(source_fragment.split())
+            try:
+                if semantic_splitter is not None:
+                    splits = semantic_splitter.split_text(texto_recursivo)
+                else:
+                    splits = [texto_recursivo]
+            except Exception:
+                splits = [texto_recursivo]
+            if not splits:
+                splits = [texto_recursivo]
+            for segment_text in splits:
+                final_text = " ".join(segment_text.split())
+                if not final_text:
+                    continue
+                processed_chunks.append(
+                    {
+                        "id": chunk_id,
+                        "paragrafo": titulo,
+                        "raw": source_fragment,
+                        "source_text": source_fragment,
+                        "anon": final_text,
+                        "normalized": "",
+                        "clinical_category": "",
+                        "concepts_text": "",
+                        "concepts_raw": "",
+                        "concepts_anchored": [],
+                        "concepts_audit": [],
+                        "clinical_entities": [],
+                        "context_debug": {},
+                        "context_metrics": {},
+                        "assertion_detection": {},
+                        "fhir_structured": {},
+                        "primary_snomed": {},
+                        "snomed_audit": [],
+                        "status": "segmented",
+                        "error": None,
+                    }
+                )
+                chunk_id += 1
     state["chunks"] = processed_chunks
     state["prepared_text"] = "\n\n".join(chunk["anon"] for chunk in processed_chunks if chunk.get("anon"))
     state["status"] = "segmented"

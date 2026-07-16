@@ -14,6 +14,22 @@ TAREFA:
   - "há 3 dias"
   Essas datas devem ser mantidas como estão.
 
+- NÃO REDIGIR:
+  - Organismos e achados microbiológicos: "Escherichia coli", "Klebsiella",
+    "Pseudomonas", "Staphylococcus", "Streptococcus", "Candida", "urocultura",
+    "hemocultura", "cultura positiva", antibiograma etc.
+  - Medicamentos, antimicrobianos e classes terapêuticas: ceftriaxona,
+    cefepime, piperacilina-tazobactam, meropenem, vancomicina, amicacina,
+    ciprofloxacino, nitrofurantoína, sulfametoxazol-trimetoprim, insulina,
+    losartana, metformina, anticoagulantes etc.
+  - Siglas e cabeçalhos clínicos conhecidos: DI, MEI, CD, GU, AR, ACV, AP,
+    SV, HDA, HMA, ATB, MUC, S, O, A, P, EF, HD, CID, UTI.
+  - Papéis genéricos sem nome próprio: familiar, esposa, esposo, companheiro,
+    companheira, mãe, pai, filho, filha, irmão, irmã, cuidador, cuidadora.
+  - Condutas e serviços genéricos sem identificador institucional específico:
+    consultoria de cirurgia vascular, equipe assistente, plantão, retorno,
+    ambulatório, internação, enfermaria.
+
 - Preserve quebras de linha, pontuação e o restante do texto o mais intacto possível.
 
 FORMATO DA RESPOSTA:
