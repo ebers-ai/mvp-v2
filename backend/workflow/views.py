@@ -3,9 +3,12 @@ from __future__ import annotations
 import json
 from typing import Any
 
+from django.db.models import Q
 from django.http import HttpRequest, JsonResponse
 from django.views.decorators.csrf import csrf_exempt
 from django.views.decorators.http import require_http_methods
+
+from pipe.contracts.artifacts import load_artifact
 
 from .models import ArtifactReference, PipelineRun
 from .runner import (
@@ -48,9 +51,62 @@ def _stage_payload(stage) -> dict[str, Any]:
     }
 
 
+def _reason_items_from_payload(payload: dict[str, Any]) -> list[str]:
+    reasons: list[str] = []
+    for collection_name in ("assertions", "terminology_mappings", "findings"):
+        items = payload.get(collection_name)
+        if not isinstance(items, list):
+            continue
+        for item in items:
+            if not isinstance(item, dict):
+                continue
+            reason = str(item.get("review_reason") or item.get("reason") or "").strip()
+            if reason:
+                reasons.append(reason)
+    metadata = payload.get("metadata") if isinstance(payload.get("metadata"), dict) else {}
+    blocked_entities = metadata.get("blocked_entities") if isinstance(metadata, dict) else None
+    if isinstance(blocked_entities, list):
+        for item in blocked_entities:
+            if isinstance(item, dict) and item.get("reason"):
+                reasons.append(str(item["reason"]))
+    return reasons
+
+
+def _review_reasons_for_run(run: PipelineRun, artifacts: list[ArtifactReference]) -> list[dict[str, Any]]:
+    reasons: list[dict[str, Any]] = []
+    for stage in run.stages.all():
+        if stage.status != "review_required" and stage.result_status != "review_required":
+            continue
+        stage_reasons: list[str] = []
+        for ref in stage.output_artifacts or []:
+            schema_name = str(ref.get("schema_name") or "")
+            artifact_row = next((artifact for artifact in artifacts if artifact.schema_name == schema_name), None)
+            if artifact_row is None:
+                continue
+            try:
+                payload = load_artifact(artifact_row.as_reference())
+            except Exception:
+                continue
+            if str(payload.get("status") or "") == "review_required":
+                stage_reasons.extend(_reason_items_from_payload(payload))
+        if not stage_reasons and stage.error_message:
+            stage_reasons.append(stage.error_message)
+        if not stage_reasons:
+            stage_reasons.append(f"Revisão humana requerida em {stage.stage}")
+        reasons.append(
+            {
+                "stage": stage.stage,
+                "service": stage.service,
+                "reasons": sorted(set(stage_reasons)),
+            }
+        )
+    return reasons
+
+
 def _run_payload(run: PipelineRun) -> dict[str, Any]:
     stages = list(run.stages.all())
-    artifacts = {artifact.schema_name: artifact.as_reference() for artifact in run.artifacts.all()}
+    artifact_rows = list(run.artifacts.all())
+    artifacts = {artifact.schema_name: artifact.as_reference() for artifact in artifact_rows}
     return {
         "run_id": str(run.run_id),
         "document_id": str(run.document_id),
@@ -67,6 +123,7 @@ def _run_payload(run: PipelineRun) -> dict[str, Any]:
         "updated_at": run.updated_at.isoformat(),
         "stages": [_stage_payload(stage) for stage in stages],
         "artifacts": artifacts,
+        "review_reasons": _review_reasons_for_run(run, artifact_rows),
     }
 
 
@@ -82,7 +139,17 @@ def runs(request: HttpRequest):
         return _cors(JsonResponse({"ok": True}))
 
     if request.method == "GET":
-        items = [_run_payload(run) for run in PipelineRun.objects.prefetch_related("stages", "artifacts")[:30]]
+        status_filter = str(request.GET.get("status") or "").strip()
+        queryset = PipelineRun.objects.prefetch_related("stages", "artifacts")
+        if status_filter == "review_required":
+            queryset = queryset.filter(
+                Q(status="review_required")
+                | Q(stages__status="review_required")
+                | Q(stages__result_status="review_required")
+            ).distinct()
+        elif status_filter:
+            queryset = queryset.filter(status=status_filter)
+        items = [_run_payload(run) for run in queryset[:30]]
         return _cors(JsonResponse({"ok": True, "runs": items}))
 
     try:

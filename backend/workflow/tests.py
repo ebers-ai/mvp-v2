@@ -102,6 +102,23 @@ class WorkflowOrchestratorTests(TestCase):
         response = self.client.get("/workflow/runs/00000000-0000-0000-0000-000000000001/")
         self.assertEqual(response.status_code, 404)
 
+    def test_runs_endpoint_filters_review_required_with_reason(self):
+        self.client.post(
+            "/workflow/runs/",
+            data=json.dumps({"text": "Paciente refere dor abdominal. Nega febre.", "session_id": "django-review-list"}),
+            content_type="application/json",
+        )
+
+        response = self.client.get("/workflow/runs/?status=review_required")
+
+        self.assertEqual(response.status_code, 200)
+        payload = response.json()
+        self.assertTrue(payload["ok"])
+        self.assertEqual(len(payload["runs"]), 1)
+        self.assertTrue(payload["runs"][0]["review_reasons"])
+        serialized_reasons = json.dumps(payload["runs"][0]["review_reasons"])
+        self.assertIn("missing_snomed_candidate", serialized_reasons)
+
     def test_artifact_endpoint_exposes_payload_and_human_correction_invalidates_downstream(self):
         response = self.client.post(
             "/workflow/runs/",

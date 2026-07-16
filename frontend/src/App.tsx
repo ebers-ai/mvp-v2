@@ -10,6 +10,7 @@ import ThreadDetails from "./pages/ThreadDetails";
 import Profile from "./pages/Profile";
 import Login from "./pages/Login";
 import RequireAuth from "./components/RequireAuth";
+import ReviewQueue from "./pages/ReviewQueue";
 
 const queryClient = new QueryClient();
 
@@ -24,6 +25,7 @@ const App = () => (
           <Route element={<RequireAuth />}>
             <Route element={<AppLayout />}>
               <Route path="/" element={<Index />} />
+              <Route path="/reviews" element={<ReviewQueue />} />
               <Route path="/threads/:threadId" element={<ThreadDetails />} />
               <Route path="/profile" element={<Profile />} />
             </Route>

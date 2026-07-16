@@ -49,6 +49,57 @@ export type PipelineRuntimeTraceEvent = {
   metadata?: Record<string, unknown>;
 };
 
+export type WorkflowArtifactReference = {
+  run_id: string;
+  document_id: string;
+  correlation_id: string;
+  schema_name: string;
+  schema_version: string;
+  uri: string;
+  sha256: string;
+  created_at: string;
+};
+
+export type WorkflowReviewReason = {
+  stage: string;
+  service: string;
+  reasons: string[];
+};
+
+export type WorkflowStage = {
+  stage: string;
+  service: string;
+  endpoint: string;
+  status: string;
+  attempts: number;
+  input_artifacts: WorkflowArtifactReference[];
+  output_artifacts: WorkflowArtifactReference[];
+  result_status: string;
+  started_at: string | null;
+  finished_at: string | null;
+  error_code: string | null;
+  error_message: string | null;
+};
+
+export type WorkflowRun = {
+  run_id: string;
+  document_id: string;
+  correlation_id: string;
+  session_id: string;
+  user_external_id: string | null;
+  status: string;
+  mode: string;
+  input_preview: string;
+  text_sha256: string;
+  error_code: string | null;
+  error_message: string | null;
+  created_at: string;
+  updated_at: string;
+  stages: WorkflowStage[];
+  artifacts: Record<string, WorkflowArtifactReference>;
+  review_reasons: WorkflowReviewReason[];
+};
+
 const toText = (value: unknown): string => {
   if (typeof value === "string") return value;
   if (value == null) return "";
@@ -319,4 +370,59 @@ export async function deleteThread(userId: string, threadId: string): Promise<vo
     const detail = await response.text();
     throw new Error(`Falha ao excluir thread (${response.status}): ${detail}`);
   }
+}
+
+export async function fetchWorkflowRuns(status?: string): Promise<WorkflowRun[]> {
+  const params = new URLSearchParams();
+  if (status) params.set("status", status);
+  const response = await fetch(`${API_BASE_URL}/workflow/runs/${params.toString() ? `?${params.toString()}` : ""}`);
+  if (!response.ok) {
+    const detail = await response.text();
+    throw new Error(`Falha ao carregar fila de revisão (${response.status}): ${detail}`);
+  }
+  const payload = (await response.json()) as { ok: boolean; runs?: WorkflowRun[] };
+  return payload.ok && Array.isArray(payload.runs) ? payload.runs : [];
+}
+
+export async function fetchWorkflowArtifact(
+  runId: string,
+  schemaName: string,
+): Promise<{ artifact: WorkflowArtifactReference; payload: JsonRecord }> {
+  const response = await fetch(
+    `${API_BASE_URL}/workflow/runs/${encodeURIComponent(runId)}/artifacts/${encodeURIComponent(schemaName)}/`,
+  );
+  if (!response.ok) {
+    const detail = await response.text();
+    throw new Error(`Falha ao carregar artefato (${response.status}): ${detail}`);
+  }
+  const payload = (await response.json()) as {
+    ok: boolean;
+    artifact: WorkflowArtifactReference;
+    payload: JsonRecord;
+  };
+  if (!payload.ok) throw new Error("Artefato indisponível.");
+  return { artifact: payload.artifact, payload: payload.payload };
+}
+
+export async function patchWorkflowArtifact(
+  runId: string,
+  schemaName: string,
+  payload: JsonRecord,
+  editedBy = "human",
+): Promise<WorkflowRun> {
+  const response = await fetch(
+    `${API_BASE_URL}/workflow/runs/${encodeURIComponent(runId)}/artifacts/${encodeURIComponent(schemaName)}/`,
+    {
+      method: "PATCH",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ payload, edited_by: editedBy }),
+    },
+  );
+  if (!response.ok) {
+    const detail = await response.text();
+    throw new Error(`Falha ao salvar correção (${response.status}): ${detail}`);
+  }
+  const result = (await response.json()) as { ok: boolean; run?: WorkflowRun; error?: string };
+  if (!result.ok || !result.run) throw new Error(result.error || "Correção não salva.");
+  return result.run;
 }

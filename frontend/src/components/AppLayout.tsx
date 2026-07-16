@@ -190,6 +190,14 @@ const AppLayout = () => {
             >
               Ebers
             </button>
+            <button
+              type="button"
+              onClick={() => navigate("/reviews")}
+              className="hidden items-center gap-1.5 rounded-md px-2 py-1.5 font-mono text-xs text-muted-foreground transition-colors hover:bg-accent hover:text-foreground sm:inline-flex"
+            >
+              <AlertTriangle className="h-3.5 w-3.5" />
+              Revisões
+            </button>
           </div>
 
           <div className="flex items-center gap-1">
