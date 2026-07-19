@@ -21,6 +21,7 @@ class DocumentPreparationState(TypedDict, total=False):
     blocos: list[dict[str, Any]]
     source_blocos: list[dict[str, Any]]
     phi_map: dict[str, str]
+    prompt_overrides: dict[str, str]
     chunks: list[dict[str, Any]]
     prepared_text: str
     status: str
@@ -142,6 +143,56 @@ def _recursive_split(text: str, cleaner: Any) -> list[str]:
     return cleaner.split_text(text)
 
 
+_ENTRY_LABEL_RE = re.compile(r"^([A-ZÀ-Ý][A-ZÀ-Ýa-zà-ÿ0-9º°/\-\s]{0,28}):\s?")
+
+
+def _is_entry_boundary(line: str) -> bool:
+    """Detecta o início de uma entrada clínica atômica dentro de um bloco.
+
+    Cobre tanto marcadores '#' quanto rótulos de campo como 'AR:', 'ACV:',
+    'HDA 29/10:' etc. — esses marcadores podem aparecer em linhas próprias,
+    sem '#', então não dá para depender só dele.
+    """
+    stripped = str(line or "").strip()
+    if not stripped:
+        return False
+    if stripped.startswith("#"):
+        return True
+    return bool(_ENTRY_LABEL_RE.match(stripped))
+
+
+def _group_lines_into_entries(lines: list[str]) -> list[list[int]]:
+    """Agrupa índices de linha em entradas atômicas, nunca fundindo duas
+    entradas marcadas em um único grupo. Linhas de continuação (sem marcador
+    de fronteira) permanecem associadas à entrada anterior."""
+    groups: list[list[int]] = []
+    current: list[int] = []
+    for idx, line in enumerate(lines):
+        if current and _is_entry_boundary(line):
+            groups.append(current)
+            current = [idx]
+        else:
+            current.append(idx)
+    if current:
+        groups.append(current)
+    return groups
+
+
+def normalize_preserving_lines(text: str) -> str:
+    """Normaliza espaços dentro de cada linha sem achatar a quebra de linha
+    original em espaço — substitui o antigo ' '.join(text.split())."""
+    normalized_lines = [" ".join(line.split()) for line in str(text or "").splitlines()]
+    return "\n".join(line for line in normalized_lines if line)
+
+
+def _prompt_override(state: DocumentPreparationState, key: str) -> str | None:
+    overrides = state.get("prompt_overrides") or {}
+    if not isinstance(overrides, dict):
+        return None
+    value = overrides.get(key)
+    return str(value) if value else None
+
+
 def _normalize_phi_key(key: Any) -> str:
     return str(key or "").strip().removeprefix("<").removesuffix(">")
 
@@ -176,7 +227,11 @@ def preprocess(state: DocumentPreparationState) -> DocumentPreparationState:
     if not clinical_text:
         raise ValueError("clinical_text_raw está vazio")
     segmented_lines = ler_e_segmentar.invoke({"texto": clinical_text})
-    structured = segmentar_em_blocos_ia.invoke({"lista_linhas": segmented_lines}) or {}
+    segment_payload: dict[str, Any] = {"lista_linhas": segmented_lines}
+    segment_prompt = _prompt_override(state, "document_preparation.segmentar_em_blocos")
+    if segment_prompt:
+        segment_payload["prompt_override"] = segment_prompt
+    structured = segmentar_em_blocos_ia.invoke(segment_payload) or {}
     blocos = structured.get("blocos") or []
     if not blocos:
         blocos = _fallback_split_blocks(segmented_lines)
@@ -204,7 +259,11 @@ def anonymize(state: DocumentPreparationState) -> DocumentPreparationState:
         titulo = bloco.get("titulo_detectado", "")
         source_linhas = [str(line) for line in bloco.get("linhas", [])]
         source_text = "\n".join(source_linhas)
-        result = anon_chat_phi.invoke({"text": source_text}) or {}
+        anon_payload: dict[str, Any] = {"text": source_text}
+        anon_prompt = _prompt_override(state, "document_preparation.anon_chat_phi")
+        if anon_prompt:
+            anon_payload["prompt_override"] = anon_prompt
+        result = anon_chat_phi.invoke(anon_payload) or {}
         redacted_text, remapped_phi_map, next_phi_index = _reindex_phi_placeholders(
             str(result.get("redacted_text", source_text)),
             result.get("phi_map", {}),
@@ -235,60 +294,72 @@ def segment(state: DocumentPreparationState) -> DocumentPreparationState:
         titulo = bloco.get("titulo_detectado", "Geral")
         linhas = bloco.get("linhas", [])
         source_linhas = bloco.get("source_linhas", linhas)
-        source_text = str(bloco.get("source_text") or "\n".join(str(line) for line in source_linhas))
-        texto_limpo = clean_anon.invoke({"linhas": linhas, "phi_map": state.get("phi_map", {})})
-        if not texto_limpo.strip():
-            continue
-        fragmentos_recursivos = _recursive_split(texto_limpo, recursive_cleaner)
-        fragmentos_source = _recursive_split(source_text, recursive_cleaner) if source_text.strip() else []
-        for fragment_index, fragment_text in enumerate(fragmentos_recursivos):
-            texto_recursivo = " ".join(fragment_text.split())
-            if not texto_recursivo:
+        entry_groups = _group_lines_into_entries(linhas)
+        for entry_id, entry_line_indices in enumerate(entry_groups):
+            entry_lines = [str(linhas[i]) for i in entry_line_indices if i < len(linhas)]
+            entry_source_lines = [str(source_linhas[i]) for i in entry_line_indices if i < len(source_linhas)]
+
+            texto_limpo = clean_anon.invoke({"linhas": entry_lines, "phi_map": state.get("phi_map", {})})
+            texto_limpo = normalize_preserving_lines(texto_limpo)
+            if not texto_limpo:
                 continue
-            source_fragment = (
-                fragmentos_source[fragment_index]
-                if fragment_index < len(fragmentos_source)
-                else source_text
-            )
-            source_fragment = " ".join(source_fragment.split())
-            try:
-                if semantic_splitter is not None:
-                    splits = semantic_splitter.split_text(texto_recursivo)
-                else:
-                    splits = [texto_recursivo]
-            except Exception:
-                splits = [texto_recursivo]
-            if not splits:
-                splits = [texto_recursivo]
-            for segment_text in splits:
-                final_text = " ".join(segment_text.split())
-                if not final_text:
+            source_text = normalize_preserving_lines("\n".join(entry_source_lines))
+
+            # Cada entrada é segmentada isoladamente: o splitter nunca vê linhas
+            # de duas entradas diferentes ao mesmo tempo, então não tem como
+            # fundir '# Nega alergias' com a entrada seguinte, por exemplo.
+            fragmentos_recursivos = _recursive_split(texto_limpo, recursive_cleaner)
+            fragmentos_source = _recursive_split(source_text, recursive_cleaner) if source_text else []
+
+            for fragment_index, fragment_text in enumerate(fragmentos_recursivos):
+                texto_recursivo = normalize_preserving_lines(fragment_text)
+                if not texto_recursivo:
                     continue
-                processed_chunks.append(
-                    {
-                        "id": chunk_id,
-                        "paragrafo": titulo,
-                        "raw": source_fragment,
-                        "source_text": source_fragment,
-                        "anon": final_text,
-                        "normalized": "",
-                        "clinical_category": "",
-                        "concepts_text": "",
-                        "concepts_raw": "",
-                        "concepts_anchored": [],
-                        "concepts_audit": [],
-                        "clinical_entities": [],
-                        "context_debug": {},
-                        "context_metrics": {},
-                        "assertion_detection": {},
-                        "fhir_structured": {},
-                        "primary_snomed": {},
-                        "snomed_audit": [],
-                        "status": "segmented",
-                        "error": None,
-                    }
+                source_fragment = (
+                    fragmentos_source[fragment_index]
+                    if fragment_index < len(fragmentos_source)
+                    else source_text
                 )
-                chunk_id += 1
+                source_fragment = normalize_preserving_lines(source_fragment)
+                try:
+                    if semantic_splitter is not None:
+                        splits = semantic_splitter.split_text(texto_recursivo)
+                    else:
+                        splits = [texto_recursivo]
+                except Exception:
+                    splits = [texto_recursivo]
+                if not splits:
+                    splits = [texto_recursivo]
+                for segment_text in splits:
+                    final_text = normalize_preserving_lines(segment_text)
+                    if not final_text:
+                        continue
+                    processed_chunks.append(
+                        {
+                            "id": chunk_id,
+                            "paragrafo": titulo,
+                            "entry_id": entry_id,
+                            "raw": source_fragment,
+                            "source_text": source_fragment,
+                            "anon": final_text,
+                            "normalized": "",
+                            "clinical_category": "",
+                            "concepts_text": "",
+                            "concepts_raw": "",
+                            "concepts_anchored": [],
+                            "concepts_audit": [],
+                            "clinical_entities": [],
+                            "context_debug": {},
+                            "context_metrics": {},
+                            "assertion_detection": {},
+                            "fhir_structured": {},
+                            "primary_snomed": {},
+                            "snomed_audit": [],
+                            "status": "segmented",
+                            "error": None,
+                        }
+                    )
+                    chunk_id += 1
     state["chunks"] = processed_chunks
     state["prepared_text"] = "\n\n".join(chunk["anon"] for chunk in processed_chunks if chunk.get("anon"))
     state["status"] = "segmented"

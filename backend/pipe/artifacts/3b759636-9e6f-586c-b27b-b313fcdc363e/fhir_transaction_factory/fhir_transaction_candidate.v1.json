@@ -1,0 +1,939 @@
+{
+  "bundle_candidate": {
+    "blocked_entities": [
+      {
+        "entity_id": "ent-2-693616",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 18,
+          "start": 12,
+          "text": "hérnia"
+        }
+      },
+      {
+        "entity_id": "ent-2-326327",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 8,
+          "start": 0,
+          "text": "Cirurgia"
+        }
+      },
+      {
+        "entity_id": "ent-2-601345",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 27,
+          "start": 19,
+          "text": "inguinal"
+        }
+      },
+      {
+        "entity_id": "ent-2-969969",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 37,
+          "start": 28,
+          "text": "bilateral"
+        }
+      },
+      {
+        "entity_id": "ent-3-842993",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 17,
+          "start": 5,
+          "text": "comorbidades"
+        }
+      },
+      {
+        "entity_id": "ent-4-880121",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 13,
+          "start": 5,
+          "text": "alergias"
+        }
+      },
+      {
+        "entity_id": "ent-5-949270",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 35,
+          "start": 24,
+          "text": "dor intensa"
+        }
+      },
+      {
+        "entity_id": "ent-5-996345",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 81,
+          "start": 48,
+          "text": "edema em membro inferior esquerdo"
+        }
+      },
+      {
+        "entity_id": "ent-5-308830",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 81,
+          "start": 57,
+          "text": "membro inferior esquerdo"
+        }
+      },
+      {
+        "entity_id": "ent-6-93175",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 13,
+          "start": 5,
+          "text": "dispneia"
+        }
+      },
+      {
+        "entity_id": "ent-6-130787",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 27,
+          "start": 15,
+          "text": "dor torácica"
+        }
+      },
+      {
+        "entity_id": "ent-7-683662",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 103,
+          "start": 82,
+          "text": "quadro de constipação"
+        }
+      },
+      {
+        "entity_id": "ent-7-1804",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 28,
+          "start": 7,
+          "text": "ausência de evacuação"
+        }
+      },
+      {
+        "entity_id": "ent-7-845545",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 77,
+          "start": 59,
+          "text": "internação recente"
+        }
+      },
+      {
+        "entity_id": "ent-9-180883",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 9,
+          "start": 0,
+          "text": "Tromboses"
+        }
+      },
+      {
+        "entity_id": "ent-9-851899",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 26,
+          "start": 14,
+          "text": "viagem aérea"
+        }
+      },
+      {
+        "entity_id": "ent-10-792064",
+        "reason": "possible_assertion;reconciliation:llm_only;missing_snomed_candidate",
+        "source_span": {
+          "end": 26,
+          "start": 2,
+          "text": "Trombose Venosa Profunda"
+        }
+      },
+      {
+        "entity_id": "ent-11-815160",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 17,
+          "start": 0,
+          "text": "Ecografia Doppler"
+        }
+      },
+      {
+        "entity_id": "ent-11-838169",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 85,
+          "start": 61,
+          "text": "trombose venosa profunda"
+        }
+      },
+      {
+        "entity_id": "ent-11-556239",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 115,
+          "start": 97,
+          "text": "veia femoral comum"
+        }
+      },
+      {
+        "entity_id": "ent-11-50664",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 141,
+          "start": 117,
+          "text": "veia femoral superficial"
+        }
+      },
+      {
+        "entity_id": "ent-11-134116",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 169,
+          "start": 156,
+          "text": "veia poplítea"
+        }
+      },
+      {
+        "entity_id": "ent-12-663363",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 34,
+          "start": 0,
+          "text": "Tromboembolismo pulmonar bilateral"
+        }
+      },
+      {
+        "entity_id": "ent-13-635869",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 31,
+          "start": 0,
+          "text": "Angiotomografia computadorizada"
+        }
+      },
+      {
+        "entity_id": "ent-13-1480",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 99,
+          "start": 83,
+          "text": "artéria pulmonar"
+        }
+      },
+      {
+        "entity_id": "ent-13-115624",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 128,
+          "start": 115,
+          "text": "ramos lobares"
+        }
+      },
+      {
+        "entity_id": "ent-14-237134",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 17,
+          "start": 10,
+          "text": "trombos"
+        }
+      },
+      {
+        "entity_id": "ent-14-761233",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 58,
+          "start": 37,
+          "text": "lobo inferior direito"
+        }
+      },
+      {
+        "entity_id": "ent-14-723352",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 50,
+          "start": 42,
+          "text": "inferior"
+        }
+      },
+      {
+        "entity_id": "ent-15-857285",
+        "reason": "possible_assertion;reconciliation:llm_only;missing_snomed_candidate",
+        "source_span": {
+          "end": 23,
+          "start": 14,
+          "text": "opacidade"
+        }
+      },
+      {
+        "entity_id": "ent-15-27720",
+        "reason": "possible_assertion;reconciliation:llm_only;missing_snomed_candidate",
+        "source_span": {
+          "end": 37,
+          "start": 28,
+          "text": "densidade"
+        }
+      },
+      {
+        "entity_id": "ent-15-860680",
+        "reason": "possible_assertion;reconciliation:llm_only;missing_snomed_candidate",
+        "source_span": {
+          "end": 53,
+          "start": 41,
+          "text": "partes moles"
+        }
+      },
+      {
+        "entity_id": "ent-15-298497",
+        "reason": "possible_assertion;reconciliation:llm_only;missing_snomed_candidate",
+        "source_span": {
+          "end": 81,
+          "start": 70,
+          "text": "arredondada"
+        }
+      },
+      {
+        "entity_id": "ent-15-655349",
+        "reason": "possible_assertion;reconciliation:llm_only;missing_snomed_candidate",
+        "source_span": {
+          "end": 93,
+          "start": 91,
+          "text": "cm"
+        }
+      },
+      {
+        "entity_id": "ent-15-789582",
+        "reason": "possible_assertion;reconciliation:llm_only;missing_snomed_candidate",
+        "source_span": {
+          "end": 107,
+          "start": 95,
+          "text": "inespecífica"
+        }
+      },
+      {
+        "entity_id": "ent-16-623670",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 26,
+          "start": 0,
+          "text": "Trombose dos vasos ilíacos"
+        }
+      },
+      {
+        "entity_id": "ent-16-619931",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 37,
+          "start": 29,
+          "text": "femorais"
+        }
+      },
+      {
+        "entity_id": "ent-17-597854",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 31,
+          "start": 0,
+          "text": "Angiotomografia Computadorizada"
+        }
+      },
+      {
+        "entity_id": "ent-17-51806",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 59,
+          "start": 51,
+          "text": "Trombose"
+        }
+      },
+      {
+        "entity_id": "ent-17-208483",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 98,
+          "start": 80,
+          "text": "veia cava inferior"
+        }
+      },
+      {
+        "entity_id": "ent-17-636859",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 168,
+          "start": 143,
+          "text": "veia ilíaca comum direita"
+        }
+      },
+      {
+        "entity_id": "ent-18-484517",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 8,
+          "start": 0,
+          "text": "Trombose"
+        }
+      },
+      {
+        "entity_id": "ent-18-860902",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 35,
+          "start": 22,
+          "text": "vasos venosos"
+        }
+      },
+      {
+        "entity_id": "ent-18-810525",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 43,
+          "start": 36,
+          "text": "ilíacos"
+        }
+      },
+      {
+        "entity_id": "ent-18-390210",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 54,
+          "start": 46,
+          "text": "femorais"
+        }
+      },
+      {
+        "entity_id": "ent-19-15167",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 55,
+          "start": 49,
+          "text": "lúcido"
+        }
+      },
+      {
+        "entity_id": "ent-19-565970",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 67,
+          "start": 58,
+          "text": "orientado"
+        }
+      },
+      {
+        "entity_id": "ent-19-962356",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 77,
+          "start": 69,
+          "text": "eupneico"
+        }
+      },
+      {
+        "entity_id": "ent-19-404918",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 150,
+          "start": 123,
+          "text": "edema de membros inferiores"
+        }
+      },
+      {
+        "entity_id": "ent-21-501136",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 26,
+          "start": 7,
+          "text": "lesões eritematosas"
+        }
+      },
+      {
+        "entity_id": "ent-21-744084",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 41,
+          "start": 30,
+          "text": "pé esquerdo"
+        }
+      },
+      {
+        "entity_id": "ent-21-305965",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 71,
+          "start": 47,
+          "text": "região plantar à direita"
+        }
+      },
+      {
+        "entity_id": "ent-21-759402",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 85,
+          "start": 78,
+          "text": "prurido"
+        }
+      },
+      {
+        "entity_id": "ent-21-453399",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 145,
+          "start": 138,
+          "text": "traumas"
+        }
+      },
+      {
+        "entity_id": "ent-22-389717",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 6,
+          "start": 0,
+          "text": "Bexiga"
+        }
+      },
+      {
+        "entity_id": "ent-22-753863",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 34,
+          "start": 25,
+          "text": "locomoção"
+        }
+      },
+      {
+        "entity_id": "ent-22-278315",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 43,
+          "start": 36,
+          "text": "mucosas"
+        }
+      },
+      {
+        "entity_id": "ent-22-452244",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 55,
+          "start": 44,
+          "text": "hipocoradas"
+        }
+      },
+      {
+        "entity_id": "ent-22-26862",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 64,
+          "start": 57,
+          "text": "afebril"
+        }
+      },
+      {
+        "entity_id": "ent-23-633104",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 52,
+          "start": 36,
+          "text": "Pressão arterial"
+        }
+      },
+      {
+        "entity_id": "ent-23-170641",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 62,
+          "start": 36,
+          "text": "Pressão arterial sistólica"
+        }
+      },
+      {
+        "entity_id": "ent-23-411921",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 106,
+          "start": 79,
+          "text": "Pressão arterial diastólica"
+        }
+      },
+      {
+        "entity_id": "ent-23-535339",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 141,
+          "start": 122,
+          "text": "Frequência cardíaca"
+        }
+      },
+      {
+        "entity_id": "ent-23-397008",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 164,
+          "start": 156,
+          "text": "Eupneico"
+        }
+      },
+      {
+        "entity_id": "ent-23-116939",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 174,
+          "start": 167,
+          "text": "Afebril"
+        }
+      },
+      {
+        "entity_id": "ent-23-73649",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 198,
+          "start": 177,
+          "text": "Saturação de oxigênio"
+        }
+      },
+      {
+        "entity_id": "ent-24-919630",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 26,
+          "start": 18,
+          "text": "Músculos"
+        }
+      },
+      {
+        "entity_id": "ent-24-402719",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 42,
+          "start": 28,
+          "text": "Vascularização"
+        }
+      },
+      {
+        "entity_id": "ent-24-835128",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 52,
+          "start": 44,
+          "text": "Urinário"
+        }
+      },
+      {
+        "entity_id": "ent-24-391220",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 63,
+          "start": 54,
+          "text": "Digestivo"
+        }
+      },
+      {
+        "entity_id": "ent-24-379606",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 85,
+          "start": 65,
+          "text": "Sistema Respiratório"
+        }
+      },
+      {
+        "entity_id": "ent-24-625116",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 97,
+          "start": 88,
+          "text": "Abdominal"
+        }
+      },
+      {
+        "entity_id": "ent-25-488700",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 40,
+          "start": 19,
+          "text": "Ressonância Magnética"
+        }
+      },
+      {
+        "entity_id": "ent-25-397692",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 49,
+          "start": 41,
+          "text": "2 Teslas"
+        }
+      },
+      {
+        "entity_id": "ent-25-155735",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 80,
+          "start": 51,
+          "text": "Bens de Necessidade Funcional"
+        }
+      },
+      {
+        "entity_id": "ent-26-177368",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 7,
+          "start": 0,
+          "text": "Abdômen"
+        }
+      },
+      {
+        "entity_id": "ent-26-461142",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 19,
+          "start": 9,
+          "text": "distendido"
+        }
+      },
+      {
+        "entity_id": "ent-26-255366",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 39,
+          "start": 21,
+          "text": "ruídos hidroaéreos"
+        }
+      },
+      {
+        "entity_id": "ent-26-279725",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 69,
+          "start": 61,
+          "text": "palpação"
+        }
+      },
+      {
+        "entity_id": "ent-27-600603",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 12,
+          "start": 0,
+          "text": "Extremidades"
+        }
+      },
+      {
+        "entity_id": "ent-27-660092",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 85,
+          "start": 75,
+          "text": "edemaciado"
+        }
+      },
+      {
+        "entity_id": "ent-27-34006",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 100,
+          "start": 97,
+          "text": "dor"
+        }
+      },
+      {
+        "entity_id": "ent-27-917717",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 111,
+          "start": 103,
+          "text": "palpação"
+        }
+      },
+      {
+        "entity_id": "ent-27-641884",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 126,
+          "start": 113,
+          "text": "sensibilidade"
+        }
+      },
+      {
+        "entity_id": "ent-27-519988",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 140,
+          "start": 129,
+          "text": "motricidade"
+        }
+      },
+      {
+        "entity_id": "ent-27-343262",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 159,
+          "start": 154,
+          "text": "pulso"
+        }
+      },
+      {
+        "entity_id": "ent-27-762652",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 167,
+          "start": 154,
+          "text": "pulso pedioso"
+        }
+      },
+      {
+        "entity_id": "ent-28-758121",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 67,
+          "start": 28,
+          "text": "edema assimétrico em membros inferiores"
+        }
+      },
+      {
+        "entity_id": "ent-28-814544",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 112,
+          "start": 80,
+          "text": "trombose venosa profunda extensa"
+        }
+      },
+      {
+        "entity_id": "ent-28-328501",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 164,
+          "start": 122,
+          "text": "tromboembolismo pulmonar extenso bilateral"
+        }
+      },
+      {
+        "entity_id": "ent-28-797672",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 203,
+          "start": 167,
+          "text": "trombose de vasos ilíacos e femorais"
+        }
+      },
+      {
+        "entity_id": "ent-29-612242",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 29,
+          "start": 15,
+          "text": "anticoagulação"
+        }
+      },
+      {
+        "entity_id": "ent-29-75820",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 52,
+          "start": 37,
+          "text": "estável clínica"
+        }
+      },
+      {
+        "entity_id": "ent-29-881490",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 72,
+          "start": 55,
+          "text": "hemodinamicamente"
+        }
+      },
+      {
+        "entity_id": "ent-29-474541",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 100,
+          "start": 77,
+          "text": "investigação etiológica"
+        }
+      },
+      {
+        "entity_id": "ent-30-585559",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 29,
+          "start": 9,
+          "text": "exames laboratoriais"
+        }
+      },
+      {
+        "entity_id": "ent-30-518877",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 70,
+          "start": 53,
+          "text": "cirurgia vascular"
+        }
+      },
+      {
+        "entity_id": "ent-30-733915",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 101,
+          "start": 87,
+          "text": "anticoagulação"
+        }
+      },
+      {
+        "entity_id": "ent-30-695453",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 141,
+          "start": 127,
+          "text": "membro elevado"
+        }
+      },
+      {
+        "entity_id": "ent-31-564655",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 70,
+          "start": 40,
+          "text": "Médico de Emergência Integrada"
+        }
+      },
+      {
+        "entity_id": "ent-31-797638",
+        "reason": "possible_assertion;missing_snomed_candidate",
+        "source_span": {
+          "end": 24,
+          "start": 11,
+          "text": "instabilidade"
+        }
+      }
+    ],
+    "entry": [],
+    "resourceType": "Bundle",
+    "type": "transaction"
+  },
+  "correlation_id": "8f567975-de78-5fcd-a924-9b797a799993",
+  "created_at": "2026-07-19T07:35:46.088632Z",
+  "document_id": "5b24ad99-7754-5462-8824-7c47e1a9fb0b",
+  "provenance_draft": {
+    "entity": [
+      {
+        "role": "source",
+        "what": {
+          "identifier": {
+            "value": "5b24ad99-7754-5462-8824-7c47e1a9fb0b"
+          }
+        }
+      }
+    ],
+    "resourceType": "Provenance",
+    "target": []
+  },
+  "run_id": "3b759636-9e6f-586c-b27b-b313fcdc363e",
+  "schemaVersion": "1.0.0",
+  "service": "fhir_transaction_factory",
+  "status": "review_required"
+}

@@ -17,7 +17,7 @@ from fastapi.testclient import TestClient
 from pipe.contracts.artifacts import load_artifact, sha256_bytes, utc_now, write_artifact
 from pipe.contracts.validation import validate_payload
 
-from .models import ArtifactReference, PipelineRun, PipelineStageExecution
+from .models import ArtifactReference, PipelineRun, PipelineStageExecution, PromptTemplate
 
 
 SCHEMA_CONTRACTS = {
@@ -104,6 +104,16 @@ def call_service(service: str, path: str, payload: dict[str, Any]) -> dict[str, 
     if response.status_code >= 400:
         raise RuntimeError(f"{service}{path} failed: {response.status_code} {response.text}")
     return response.json()
+
+
+def _prompt_overrides_for_service(service: str) -> dict[str, str]:
+    overrides: dict[str, str] = {}
+    templates = PromptTemplate.objects.filter(service=service).select_related("active_version")
+    for template in templates:
+        content = template.active_version.content if template.active_version_id and template.active_version else ""
+        if content:
+            overrides[template.key] = content
+    return overrides
 
 
 def _artifact_is_valid(ref: dict[str, Any]) -> bool:
@@ -428,6 +438,10 @@ def run_pipeline(*, text: str, session_id: str, user_id: str | None = None, run_
                     "input_artifacts": input_refs,
                     "metadata": {"session_id": session_id, "user_id": user_id},
                 }
+
+            prompt_overrides = _prompt_overrides_for_service(spec["service"])
+            if prompt_overrides:
+                request_payload["prompt_overrides"] = prompt_overrides
 
             response = call_service(spec["service"], spec["path"], request_payload)
             output_ref = response.get("artifact")

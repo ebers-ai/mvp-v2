@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import shutil
 from typing import Any
 
 from django.db.models import Q
@@ -8,7 +9,7 @@ from django.http import HttpRequest, HttpResponse, JsonResponse
 from django.views.decorators.csrf import csrf_exempt
 from django.views.decorators.http import require_http_methods
 
-from pipe.contracts.artifacts import load_artifact
+from pipe.contracts.artifacts import artifact_root, load_artifact
 
 from .models import ArtifactReference, PipelineRun
 from .runner import (
@@ -23,7 +24,7 @@ from .runner import (
 
 def _cors(response: JsonResponse) -> JsonResponse:
     response["Access-Control-Allow-Origin"] = "*"
-    response["Access-Control-Allow-Headers"] = "Content-Type"
+    response["Access-Control-Allow-Headers"] = "Content-Type, Authorization"
     response["Access-Control-Allow-Methods"] = "GET, POST, PATCH, DELETE, OPTIONS"
     return response
 
@@ -34,6 +35,21 @@ def _json_body(request: HttpRequest) -> dict[str, Any]:
     return json.loads(request.body.decode("utf-8"))
 
 
+def _remove_run_artifact_dir(run: PipelineRun) -> dict[str, Any]:
+    root = artifact_root()
+    run_dir = (root / str(run.run_id)).resolve()
+    if not run_dir.is_relative_to(root):
+        raise ValueError("Diretório de artefatos fora da raiz configurada")
+    if run_dir.name != str(run.run_id):
+        raise ValueError("Diretório de artefatos inválido para a run")
+    if not run_dir.exists():
+        return {"artifact_dir": str(run_dir), "artifact_dir_removed": False}
+    if not run_dir.is_dir():
+        raise ValueError(f"Caminho de artefatos não é diretório: {run_dir}")
+    shutil.rmtree(run_dir)
+    return {"artifact_dir": str(run_dir), "artifact_dir_removed": True}
+
+
 def _jsonl_response(rows: list[dict[str, Any]], filename: str) -> HttpResponse:
     body = "\n".join(json.dumps(row, ensure_ascii=False, sort_keys=True) for row in rows)
     if body:
@@ -41,7 +57,7 @@ def _jsonl_response(rows: list[dict[str, Any]], filename: str) -> HttpResponse:
     response = HttpResponse(body, content_type="application/x-ndjson; charset=utf-8")
     response["Content-Disposition"] = f'attachment; filename="{filename}"'
     response["Access-Control-Allow-Origin"] = "*"
-    response["Access-Control-Allow-Headers"] = "Content-Type"
+    response["Access-Control-Allow-Headers"] = "Content-Type, Authorization"
     response["Access-Control-Allow-Methods"] = "GET, OPTIONS"
     return response
 
@@ -192,8 +208,9 @@ def run_detail(request: HttpRequest, run_id: str):
 
     if request.method == "DELETE":
         deleted_run_id = str(run.run_id)
+        artifact_cleanup = _remove_run_artifact_dir(run)
         run.delete()
-        return _cors(JsonResponse({"ok": True, "deleted_run_id": deleted_run_id}))
+        return _cors(JsonResponse({"ok": True, "deleted_run_id": deleted_run_id, **artifact_cleanup}))
 
     if request.method == "POST":
         try:

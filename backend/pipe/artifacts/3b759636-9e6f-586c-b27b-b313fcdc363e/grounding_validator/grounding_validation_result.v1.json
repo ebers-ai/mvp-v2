@@ -1,0 +1,11 @@
+{
+  "correlation_id": "8f567975-de78-5fcd-a924-9b797a799993",
+  "created_at": "2026-07-19T07:35:46.108471Z",
+  "document_id": "5b24ad99-7754-5462-8824-7c47e1a9fb0b",
+  "findings": [],
+  "run_id": "3b759636-9e6f-586c-b27b-b313fcdc363e",
+  "schemaVersion": "1.0.0",
+  "service": "grounding_validator",
+  "status": "completed",
+  "valid": true
+}

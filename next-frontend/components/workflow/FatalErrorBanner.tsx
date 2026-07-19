@@ -1,7 +1,7 @@
 import { AlertTriangle, RefreshCw } from "lucide-react";
 
 import type { WorkflowRun } from "../../lib/types";
-import { currentStage, shortId, stageLabel } from "../../lib/workflow";
+import { currentStage, stageLabel } from "../../lib/workflow";
 
 export function FatalErrorBanner({
   error,
@@ -22,7 +22,6 @@ export function FatalErrorBanner({
         <div className="fatal-title">Falha que exige atenção</div>
         <div className="fatal-message">{error || run?.error_message || failedStage?.error_message || "A execução entrou em estado de falha."}</div>
         <div className="fatal-meta">
-          {run?.correlation_id ? <span>correlation {shortId(run.correlation_id, 10, 6)}</span> : null}
           {failedStage ? <span>etapa {stageLabel(failedStage.stage)}</span> : null}
         </div>
       </div>

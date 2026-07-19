@@ -5,6 +5,7 @@ from fastapi import FastAPI, HTTPException, Request
 from pipe.contracts.artifacts import first_artifact, load_artifact, utc_now, write_artifact, write_debug_snapshot
 from pipe.contracts.validation import validate_payload
 from pipe.document_preparation.agent.graph import run_document_preparation
+from pipe.document_preparation.agent.tools import anon_chat_phi, ler_e_segmentar, segmentar_em_blocos_ia
 
 
 SERVICE = "document_preparation"
@@ -32,6 +33,7 @@ async def prepare(req: Request):
                 "document_id": document_id,
                 "correlation_id": correlation_id,
                 "clinical_text_raw": raw_document["text"],
+                "prompt_overrides": payload.get("prompt_overrides") or {},
             }
         )
         prepared_text = prepared.get("prepared_text") or "\n\n".join(
@@ -57,7 +59,6 @@ async def prepare(req: Request):
                 "phi_map": prepared.get("phi_map", {}),
             },
             "chunks": prepared.get("chunks", []),
-            "confidence": 0.9,
             "created_at": utc_now(),
         }
         validate_payload("document_preparation_result", result)
@@ -81,5 +82,29 @@ async def prepare(req: Request):
             output_artifacts=[ref],
         )
         return {"status": "completed", "artifact": ref}
+    except Exception as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+
+
+@app.post("/prompts/preview")
+async def preview_prompt(req: Request):
+    try:
+        payload = await req.json()
+        prompt_key = str(payload.get("prompt_key") or "").strip()
+        content = str(payload.get("content") or "")
+        sample_input = str(payload.get("sample_input") or "")
+
+        if prompt_key == "document_preparation.segmentar_em_blocos":
+            linhas = ler_e_segmentar.invoke({"texto": sample_input})
+            output = segmentar_em_blocos_ia.invoke({"lista_linhas": linhas, "prompt_override": content})
+            return {"prompt_key": prompt_key, "output": output}
+
+        if prompt_key == "document_preparation.anon_chat_phi":
+            output = anon_chat_phi.invoke({"text": sample_input, "prompt_override": content})
+            return {"prompt_key": prompt_key, "output": output}
+
+        raise HTTPException(status_code=404, detail="prompt_not_found")
+    except HTTPException:
+        raise
     except Exception as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc

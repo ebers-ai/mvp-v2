@@ -5,6 +5,7 @@ export type JsonObject = Record<string, unknown>;
 export const artifactOrder = [
   "IngestionResult",
   "DocumentPreparationResult",
+  "CategorySet",
   "ConceptCandidateSet",
   "AssertionResultSet",
   "TerminologyMappingResult",
@@ -18,8 +19,9 @@ export const artifactOrder = [
 export const schemaLabels: Record<string, string> = {
   IngestionResult: "Texto recebido",
   DocumentPreparationResult: "Preparação",
+  CategorySet: "Categorização",
   ConceptCandidateSet: "Conceitos",
-  AssertionResultSet: "Assertions",
+  AssertionResultSet: "Periferias",
   TerminologyMappingResult: "Terminologia SNOMED",
   FhirTransactionCandidate: "Transação FHIR",
   ReconciliationResult: "Reconciliação",
@@ -31,8 +33,9 @@ export const schemaLabels: Record<string, string> = {
 export const STAGE_LABELS: Record<string, string> = {
   ingestion_api: "Recebimento do texto",
   document_preparation: "Preparação do documento",
+  ai_extraction_categorize: "Categorização clínica",
   ai_extraction_concepts: "Normalização e conceitos",
-  ai_extraction_assertions: "Detecção de assertions",
+  ai_extraction_assertions: "Detecção de Periferias",
   terminology_mapper_snomed: "Mapeamento SNOMED",
   fhir_transaction_factory: "Construção FHIR",
   entity_reconciliation: "Reconciliação clínica",
@@ -52,8 +55,14 @@ export const shortId = (value: string, left = 8, right = 4) => {
 };
 
 export const statusLabel = (status: string) => {
-  if (status === "review_required") return "review";
-  return status || "pending";
+  if (status === "completed") return "concluído";
+  if (status === "failed") return "falha";
+  if (status === "running") return "em processamento";
+  if (status === "review_required" || status === "blocked") return "revisão";
+  if (status === "pending") return "aguardando";
+  if (status === "accepted") return "aceito";
+  if (status === "warning") return "atenção";
+  return status || "aguardando";
 };
 
 export const durationLabel = (stage: WorkflowStage) => {

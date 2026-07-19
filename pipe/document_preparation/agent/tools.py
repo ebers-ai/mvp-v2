@@ -66,7 +66,7 @@ def ler_e_segmentar(texto: str) -> list[str]:
 
 
 @tool("segmentar_em_blocos_ia")
-def segmentar_em_blocos_ia(lista_linhas: list[str]) -> dict:
+def segmentar_em_blocos_ia(lista_linhas: list[str], prompt_override: str | None = None) -> dict:
     """
     Agrupa linhas de prontuário em blocos clínicos coerentes usando LLM.
     Retorna JSON no formato {"blocos": [{"titulo_detectado": str, "linhas": list[str]}]}.
@@ -78,7 +78,7 @@ def segmentar_em_blocos_ia(lista_linhas: list[str]) -> dict:
         llm_json = llm.bind(response_format={"type": "json_object"})
         msg = llm_json.invoke(
             [
-                SystemMessage(content=SEGMENTAR_EM_BLOCOS_IA_PROMPT_TEMPLATE),
+                SystemMessage(content=prompt_override or SEGMENTAR_EM_BLOCOS_IA_PROMPT_TEMPLATE),
                 HumanMessage(content=json.dumps(lista_linhas, ensure_ascii=False)),
             ]
         )
@@ -104,17 +104,17 @@ def segmentar_em_blocos_ia(lista_linhas: list[str]) -> dict:
 
 
 @tool("anon_chat_phi")
-def anon_chat_phi(text: str) -> dict:
+def anon_chat_phi(text: str, prompt_override: str | None = None) -> dict:
     """
     Anonimiza PHI em texto clínico e retorna JSON com texto redigido e mapa de substituições.
     """
     if not isinstance(text, str) or not text.strip():
         return {"redacted_text": "", "phi_map": {}}
 
-    prompt = ANON_CHAT_PHI_PROMPT_TEMPLATE.format(text=text)
     raw = ""  # Inicialização preventiva
 
     try:
+        prompt = (prompt_override or ANON_CHAT_PHI_PROMPT_TEMPLATE).format(text=text)
         llm = _llm()
         if llm is None:
             raise RuntimeError("OPENAI_API_KEY não configurada")

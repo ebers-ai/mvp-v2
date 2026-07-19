@@ -77,7 +77,7 @@ function StageDetail({
             <div className="node-eyebrow">Nodo {String(index + 1).padStart(2, "0")}</div>
             <div className="stage-name">{stageLabel(stage.stage)}</div>
             <div className="stage-meta">
-              {isCurrent ? "Etapa atual" : stage.status === "running" ? "Em processamento" : stage.result_status || stage.status} ·{" "}
+              {isCurrent ? "Etapa atual" : stage.status === "running" ? "Em processamento" : statusLabel(stage.result_status || stage.status)} ·{" "}
               {durationLabel(stage)}
             </div>
           </div>
@@ -161,7 +161,7 @@ function StageNode({
       <span className="timeline-copy">
         <span className="stage-name">{stageLabel(stage.stage)}</span>
         <span className="stage-meta">
-          {stage.status === "running" ? "Em processamento" : stage.result_status || stage.status} · {durationLabel(stage)}
+          {stage.status === "running" ? "Em processamento" : statusLabel(stage.result_status || stage.status)} · {durationLabel(stage)}
         </span>
       </span>
       <ChevronRight className="timeline-node-chevron" size={15} />
