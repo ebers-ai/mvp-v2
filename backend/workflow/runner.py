@@ -17,7 +17,7 @@ from fastapi.testclient import TestClient
 from pipe.contracts.artifacts import load_artifact, sha256_bytes, utc_now, write_artifact
 from pipe.contracts.validation import validate_payload
 
-from .models import ArtifactReference, PipelineRun, PipelineStageExecution
+from .models import ArtifactReference, PipelineRun, PipelineStageExecution, PromptTemplate
 
 
 SCHEMA_CONTRACTS = {
@@ -106,6 +106,16 @@ def call_service(service: str, path: str, payload: dict[str, Any]) -> dict[str, 
     return response.json()
 
 
+def _prompt_overrides_for_service(service: str) -> dict[str, str]:
+    overrides: dict[str, str] = {}
+    templates = PromptTemplate.objects.filter(service=service).select_related("active_version")
+    for template in templates:
+        content = template.active_version.content if template.active_version_id and template.active_version else ""
+        if content:
+            overrides[template.key] = content
+    return overrides
+
+
 def _artifact_is_valid(ref: dict[str, Any]) -> bool:
     try:
         payload = load_artifact(ref)
@@ -175,6 +185,45 @@ def _human_filename(schema_name: str) -> str:
     return f"{stem}.human.{stamp}.json"
 
 
+_MISSING = object()
+
+
+def _diff_value(value: Any) -> Any:
+    if value is _MISSING:
+        return None
+    return value
+
+
+def _field_diffs(before: Any, after: Any, path: str = "") -> list[dict[str, Any]]:
+    current_path = path or "/"
+    if isinstance(before, dict) and isinstance(after, dict):
+        diffs: list[dict[str, Any]] = []
+        keys = sorted(set(before) | set(after))
+        for key in keys:
+            if key == "created_at":
+                continue
+            diffs.extend(_field_diffs(before.get(key, _MISSING), after.get(key, _MISSING), f"{current_path.rstrip('/')}/{key}"))
+        return diffs
+    if isinstance(before, list) and isinstance(after, list):
+        diffs = []
+        for index in range(max(len(before), len(after))):
+            left = before[index] if index < len(before) else _MISSING
+            right = after[index] if index < len(after) else _MISSING
+            diffs.extend(_field_diffs(left, right, f"{current_path.rstrip('/')}/{index}"))
+        return diffs
+    if before == after:
+        return []
+    return [
+        {
+            "path": current_path,
+            "before": _diff_value(before),
+            "after": _diff_value(after),
+            "before_missing": before is _MISSING,
+            "after_missing": after is _MISSING,
+        }
+    ]
+
+
 def _status_from_payload(payload: dict[str, Any]) -> str:
     status = str(payload.get("status") or "completed")
     if status == "failed":
@@ -215,6 +264,7 @@ def save_human_corrected_artifact(
     spec = _stage_spec_for_schema(schema_name)
     stage = PipelineStageExecution.objects.get(run=run, stage=spec["stage"])
     previous_ref = ArtifactReference.objects.get(run=run, schema_name=schema_name).as_reference()
+    previous_payload = load_artifact(previous_ref)
 
     corrected = dict(payload)
     corrected["schemaVersion"] = "1.0.0"
@@ -277,6 +327,7 @@ def save_human_corrected_artifact(
                 "previous_sha256": previous_ref.get("sha256"),
                 "new_sha256": ref["sha256"],
                 "created_at": ref["created_at"],
+                "field_diffs": _field_diffs(previous_payload, corrected),
             }
         )
         metadata["human_reviews"] = reviews
@@ -387,6 +438,10 @@ def run_pipeline(*, text: str, session_id: str, user_id: str | None = None, run_
                     "input_artifacts": input_refs,
                     "metadata": {"session_id": session_id, "user_id": user_id},
                 }
+
+            prompt_overrides = _prompt_overrides_for_service(spec["service"])
+            if prompt_overrides:
+                request_payload["prompt_overrides"] = prompt_overrides
 
             response = call_service(spec["service"], spec["path"], request_payload)
             output_ref = response.get("artifact")

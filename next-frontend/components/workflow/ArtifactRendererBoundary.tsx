@@ -2,8 +2,6 @@
 
 import React from "react";
 
-import { shortId } from "../../lib/workflow";
-
 type Props = {
   runId?: string;
   correlationId?: string;
@@ -48,11 +46,9 @@ export class ArtifactRendererBoundary extends React.Component<Props, State> {
           <summary>Detalhes do erro</summary>
           <code>
             {this.state.error.name}: {this.state.error.message}
-            {this.props.correlationId ? ` · correlation ${shortId(this.props.correlationId, 10, 6)}` : ""}
           </code>
         </details>
       </div>
     );
   }
 }
-

@@ -23,7 +23,7 @@ type ChartDatum = {
   display?: string;
 };
 
-const CHART_COLORS = ["#38d7c7", "#8b7cf6", "#6fb982", "#c5a15a", "#cc6e6e", "#9ca3af", "#d7d7d7"];
+const CHART_COLORS = ["var(--chart-1)", "var(--chart-2)", "var(--chart-3)", "var(--chart-4)", "var(--chart-5)", "var(--chart-6)"];
 
 const durationMs = (startedAt: string | null, finishedAt: string | null) => {
   if (!startedAt || !finishedAt) return 0;
@@ -100,11 +100,11 @@ function HorizontalBars({
   return (
     <ResponsiveContainer height={Math.max(220, data.length * 34)} width="100%">
       <BarChart data={data} layout="vertical" margin={{ left: 12, right: 20, top: 8, bottom: 8 }}>
-        <CartesianGrid horizontal={false} stroke="rgba(255,255,255,0.06)" />
-        <XAxis axisLine={false} dataKey="value" tick={{ fill: "#8a8a8a", fontSize: 10 }} type="number" />
-        <YAxis axisLine={false} dataKey="label" tick={{ fill: "#bdbdbd", fontSize: 11 }} tickLine={false} type="category" width={170} />
+        <CartesianGrid horizontal={false} stroke="var(--border)" />
+        <XAxis axisLine={false} dataKey="value" tick={{ fill: "var(--text-muted)", fontSize: 10 }} type="number" />
+        <YAxis axisLine={false} dataKey="label" tick={{ fill: "var(--text-secondary)", fontSize: 11 }} tickLine={false} type="category" width={170} />
         <Tooltip
-          cursor={{ fill: "rgba(255,255,255,0.04)" }}
+          cursor={{ fill: "var(--hover)" }}
           formatter={(value: number, _name: string, props: { payload?: ChartDatum }) => [
             formatValue ? formatValue(value, props.payload) : `${value}`,
             valueName

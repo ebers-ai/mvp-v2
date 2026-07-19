@@ -2,295 +2,214 @@
   "bundle_candidate": {
     "blocked_entities": [
       {
-        "entity_id": "ent-0-708605",
+        "entity_id": "ent-0-197878",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 13,
-          "start": 0,
-          "text": "Júlia Martins"
+          "end": 58,
+          "start": 27,
+          "text": "Diabetes Mellitus em emergência"
         }
       },
       {
-        "entity_id": "ent-0-665877",
+        "entity_id": "ent-0-86063",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 22,
-          "start": 15,
-          "text": "63 anos"
+          "end": 104,
+          "start": 73,
+          "text": "Diabetes Mellitus em internação"
         }
       },
       {
-        "entity_id": "ent-0-692615",
+        "entity_id": "ent-1-713538",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 47,
-          "start": 42,
-          "text": "12/03"
+          "end": 50,
+          "start": 20,
+          "text": "Hipertensão Arterial Sistêmica"
         }
       },
       {
-        "entity_id": "ent-0-204111",
+        "entity_id": "ent-1-65730",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 62,
-          "start": 57,
-          "text": "14/03"
+          "end": 76,
+          "start": 52,
+          "text": "Diabetes Mellitus tipo 2"
         }
       },
       {
-        "entity_id": "ent-0-962353",
+        "entity_id": "ent-1-151469",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 33,
-          "start": 23,
-          "text": "André Luiz"
+          "end": 172,
+          "start": 153,
+          "text": "hemoglobina glicada"
         }
       },
       {
-        "entity_id": "ent-0-225879",
+        "entity_id": "ent-1-240970",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 41,
-          "start": 34,
-          "text": "DI EMER"
-        }
-      },
-      {
-        "entity_id": "ent-0-698709",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 56,
-          "start": 50,
-          "text": "DI MEI"
-        }
-      },
-      {
-        "entity_id": "ent-0-127740",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 36,
-          "start": 34,
-          "text": "DI"
-        }
-      },
-      {
-        "entity_id": "ent-1-129089",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 5,
-          "start": 2,
-          "text": "HAS"
-        }
-      },
-      {
-        "entity_id": "ent-1-996619",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 11,
-          "start": 8,
-          "text": "DM2"
-        }
-      },
-      {
-        "entity_id": "ent-1-114900",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 74,
-          "start": 69,
-          "text": "HbA1c"
-        }
-      },
-      {
-        "entity_id": "ent-1-91799",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 120,
-          "start": 90,
+          "end": 217,
+          "start": 187,
           "text": "Hiperplasia prostática benigna"
         }
       },
       {
-        "entity_id": "ent-1-283181",
+        "entity_id": "ent-2-706932",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 207,
-          "start": 185,
-          "text": "Losartana 50 mg 12/12h"
+          "end": 64,
+          "start": 56,
+          "text": "urologia"
         }
       },
       {
-        "entity_id": "ent-1-150611",
+        "entity_id": "ent-2-312696",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 234,
-          "start": 210,
-          "text": "Metformina 850 mg 12/12h"
+          "end": 79,
+          "start": 71,
+          "text": "alergias"
         }
       },
       {
-        "entity_id": "ent-1-155836",
+        "entity_id": "ent-2-828747",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 261,
-          "start": 237,
-          "text": "Tansulosina 0,4 mg/noite"
+          "end": 123,
+          "start": 100,
+          "text": "Losartana 50 miligramas"
         }
       },
       {
-        "entity_id": "ent-1-590004",
+        "entity_id": "ent-2-219696",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 362,
-          "start": 347,
-          "text": "IAM AOS 59 ANOS"
+          "end": 166,
+          "start": 141,
+          "text": "Metformina 850 miligramas"
         }
       },
       {
-        "entity_id": "ent-2-452093",
+        "entity_id": "ent-2-520900",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 16,
-          "start": 13,
-          "text": "DM2"
+          "end": 210,
+          "start": 184,
+          "text": "Tansulosina 0,4 miligramas"
         }
       },
       {
-        "entity_id": "ent-2-116349",
+        "entity_id": "ent-4-661545",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 22,
-          "start": 19,
-          "text": "DRC"
+          "end": 61,
+          "start": 35,
+          "text": "infecção do trato urinário"
         }
       },
       {
-        "entity_id": "ent-2-721124",
+        "entity_id": "ent-4-818074",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 46,
-          "start": 25,
-          "text": "Internação em 11/2024"
+          "end": 98,
+          "start": 86,
+          "text": "antibióticos"
         }
       },
       {
-        "entity_id": "ent-2-561211",
+        "entity_id": "ent-4-663644",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 65,
-          "start": 51,
-          "text": "ITU complicada"
+          "end": 111,
+          "start": 99,
+          "text": "intravenosos"
         }
       },
       {
-        "entity_id": "ent-2-405065",
+        "entity_id": "ent-4-219626",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 85,
-          "start": 79,
-          "text": "ATB EV"
+          "end": 160,
+          "start": 132,
+          "text": "unidade de terapia intensiva"
         }
       },
       {
-        "entity_id": "ent-2-6958",
+        "entity_id": "ent-5-788728",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 109,
-          "start": 87,
-          "text": "sem necessidade de UTI"
-        }
-      },
-      {
-        "entity_id": "ent-2-886517",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 65,
-          "start": 55,
-          "text": "complicada"
-        }
-      },
-      {
-        "entity_id": "ent-2-874413",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 46,
-          "start": 39,
-          "text": "11/2024"
-        }
-      },
-      {
-        "entity_id": "ent-3-708638",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 117,
-          "start": 110,
+          "end": 108,
+          "start": 101,
           "text": "disúria"
         }
       },
       {
-        "entity_id": "ent-3-827466",
+        "entity_id": "ent-5-911862",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 129,
-          "start": 119,
+          "end": 146,
+          "start": 136,
           "text": "polaciúria"
         }
       },
       {
-        "entity_id": "ent-3-15598",
+        "entity_id": "ent-5-898196",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 150,
-          "start": 132,
+          "end": 200,
+          "start": 182,
           "text": "urgência miccional"
         }
       },
       {
-        "entity_id": "ent-3-968354",
+        "entity_id": "ent-5-382671",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 197,
-          "start": 176,
+          "end": 279,
+          "start": 258,
           "text": "dor em flanco direito"
         }
       },
       {
-        "entity_id": "ent-3-718121",
+        "entity_id": "ent-5-121688",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 216,
-          "start": 199,
-          "text": "febre não aferida"
+          "end": 286,
+          "start": 281,
+          "text": "febre"
         }
       },
       {
-        "entity_id": "ent-3-854905",
+        "entity_id": "ent-5-613374",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 227,
-          "start": 218,
+          "end": 309,
+          "start": 300,
           "text": "calafrios"
         }
       },
       {
-        "entity_id": "ent-3-560935",
+        "entity_id": "ent-5-421828",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 236,
-          "start": 229,
+          "end": 318,
+          "start": 311,
           "text": "náuseas"
         }
       },
       {
-        "entity_id": "ent-3-929390",
+        "entity_id": "ent-5-190978",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 265,
-          "start": 239,
-          "text": "redução da ingesta hídrica"
+          "end": 348,
+          "start": 321,
+          "text": "redução da ingestão hídrica"
         }
       },
       {
-        "entity_id": "ent-4-130161",
+        "entity_id": "ent-6-5715",
         "reason": "missing_snomed_candidate",
         "source_span": {
           "end": 28,
@@ -299,896 +218,1246 @@
         }
       },
       {
-        "entity_id": "ent-4-174074",
+        "entity_id": "ent-6-395239",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 51,
-          "start": 31,
-          "text": "episódio de confusão"
+          "end": 54,
+          "start": 46,
+          "text": "confusão"
         }
       },
       {
-        "entity_id": "ent-4-803389",
+        "entity_id": "ent-7-647844",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 64,
-          "start": 55,
-          "text": "domicílio"
-        }
-      },
-      {
-        "entity_id": "ent-5-288960",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 34,
-          "start": 24,
+          "end": 35,
+          "start": 25,
           "text": "hipotensão"
         }
       },
       {
-        "entity_id": "ent-5-911705",
+        "entity_id": "ent-7-865098",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 65,
-          "start": 48,
-          "text": "expansão volêmica"
+          "end": 94,
+          "start": 69,
+          "text": "alteração da função renal"
         }
       },
       {
-        "entity_id": "ent-5-71366",
+        "entity_id": "ent-8-199768",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 13,
+          "start": 0,
+          "text": "Pielonefritis"
+        }
+      },
+      {
+        "entity_id": "ent-8-370671",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 24,
+          "start": 14,
+          "text": "complicada"
+        }
+      },
+      {
+        "entity_id": "ent-9-393718",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 10,
+          "start": 0,
+          "text": "Urocultura"
+        }
+      },
+      {
+        "entity_id": "ent-9-404159",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 88,
+          "start": 77,
+          "text": "ceftriaxona"
+        }
+      },
+      {
+        "entity_id": "ent-9-480069",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 102,
+          "start": 90,
+          "text": "Hemoculturas"
+        }
+      },
+      {
+        "entity_id": "ent-9-719151",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 156,
+          "start": 142,
+          "text": "abscesso renal"
+        }
+      },
+      {
+        "entity_id": "ent-9-14589",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 185,
+          "start": 159,
+          "text": "tomografia computadorizada"
+        }
+      },
+      {
+        "entity_id": "ent-10-663808",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 39,
+          "start": 22,
+          "text": "Lesão Renal Aguda"
+        }
+      },
+      {
+        "entity_id": "ent-10-268229",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 67,
+          "start": 51,
+          "text": "Diretrizes KDIGO"
+        }
+      },
+      {
+        "entity_id": "ent-10-233500",
+        "reason": "low_context_confidence;missing_snomed_candidate",
+        "source_span": {
+          "end": 109,
+          "start": 99,
+          "text": "infecciosa"
+        }
+      },
+      {
+        "entity_id": "ent-10-599038",
+        "reason": "low_context_confidence;missing_snomed_candidate",
+        "source_span": {
+          "end": 95,
+          "start": 86,
+          "text": "pré-renal"
+        }
+      },
+      {
+        "entity_id": "ent-11-791164",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 55,
+          "start": 23,
+          "text": "Creatinina admissional 1,8 mg/dL"
+        }
+      },
+      {
+        "entity_id": "ent-11-117616",
         "reason": "missing_snomed_candidate",
         "source_span": {
           "end": 93,
-          "start": 68,
-          "text": "alteração de função renal"
+          "start": 58,
+          "text": "Creatinina basal estimada 1,0 mg/dL"
         }
       },
       {
-        "entity_id": "ent-6-970022",
+        "entity_id": "ent-11-35191",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 25,
-          "start": 2,
-          "text": "Pielonefrite complicada"
+          "end": 122,
+          "start": 112,
+          "text": "hidratação"
         }
       },
       {
-        "entity_id": "ent-6-219050",
+        "entity_id": "ent-11-793947",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 71,
-          "start": 28,
-          "text": "Urocultura com crescimento de Júlia Martins"
+          "end": 193,
+          "start": 155,
+          "text": "Diabetes Mellitus tipo 2 descompensado"
         }
       },
       {
-        "entity_id": "ent-6-56121",
+        "entity_id": "ent-11-740935",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 95,
-          "start": 73,
-          "text": "sensível a ceftriaxona"
+          "end": 152,
+          "start": 137,
+          "text": "foco infeccioso"
         }
       },
       {
-        "entity_id": "ent-6-959722",
+        "entity_id": "ent-12-209103",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 46,
+          "start": 22,
+          "text": "Glicemia capilar elevada"
+        }
+      },
+      {
+        "entity_id": "ent-12-885151",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 109,
+          "start": 88,
+          "text": "Cetoacidose Diabética"
+        }
+      },
+      {
+        "entity_id": "ent-12-612221",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 147,
+          "start": 113,
+          "text": "Estado Hiperglicêmico Hiperosmolar"
+        }
+      },
+      {
+        "entity_id": "ent-13-784534",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 124,
+          "start": 121,
+          "text": "dor"
+        }
+      },
+      {
+        "entity_id": "ent-13-608173",
         "reason": "missing_snomed_candidate",
         "source_span": {
           "end": 134,
-          "start": 98,
-          "text": "Hemoculturas negativas até o momento"
+          "start": 128,
+          "text": "flanco"
         }
       },
       {
-        "entity_id": "ent-6-691640",
+        "entity_id": "ent-13-167963",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 170,
-          "start": 137,
-          "text": "Sem sinais de abscesso renal à TC"
-        }
-      },
-      {
-        "entity_id": "ent-6-759283",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 215,
-          "start": 173,
-          "text": "LRA KDIGO 1, provável pré-renal/infecciosa"
-        }
-      },
-      {
-        "entity_id": "ent-6-749005",
-        "reason": "low_context_confidence;missing_snomed_candidate",
-        "source_span": {
-          "end": 236,
-          "start": 218,
-          "text": "Cr admissional 1,8"
-        }
-      },
-      {
-        "entity_id": "ent-6-764215",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 339,
-          "start": 322,
-          "text": "DM2 descompensado"
-        }
-      },
-      {
-        "entity_id": "ent-7-542121",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 126,
-          "start": 113,
-          "text": "dor em flanco"
-        }
-      },
-      {
-        "entity_id": "ent-7-50630",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 139,
-          "start": 132,
+          "end": 147,
+          "start": 140,
           "text": "disúria"
         }
       },
       {
-        "entity_id": "ent-7-361142",
+        "entity_id": "ent-14-268133",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 28,
-          "start": 20,
-          "text": "paciente"
-        }
-      },
-      {
-        "entity_id": "ent-7-578549",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 51,
-          "start": 32,
-          "text": "leito de enfermaria"
-        }
-      },
-      {
-        "entity_id": "ent-7-646637",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 109,
-          "start": 91,
-          "text": "melhora importante"
-        }
-      },
-      {
-        "entity_id": "ent-7-284867",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 81,
-          "start": 53,
-          "text": "acompanhado da Júlia Martins"
-        }
-      },
-      {
-        "entity_id": "ent-7-727526",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 19,
-          "start": 11,
-          "text": "Encontro"
-        }
-      },
-      {
-        "entity_id": "ent-7-958825",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 9,
-          "start": 0,
-          "text": "Subjetivo"
-        }
-      },
-      {
-        "entity_id": "ent-8-272539",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 29,
-          "start": 24,
+          "end": 47,
+          "start": 42,
           "text": "febre"
         }
       },
       {
-        "entity_id": "ent-8-303399",
+        "entity_id": "ent-14-119957",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 42,
-          "start": 33,
+          "end": 60,
+          "start": 51,
           "text": "calafrios"
         }
       },
       {
-        "entity_id": "ent-8-325113",
+        "entity_id": "ent-15-961189",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 57,
-          "start": 50,
+          "end": 41,
+          "start": 34,
           "text": "náuseas"
         }
       },
       {
-        "entity_id": "ent-8-248747",
+        "entity_id": "ent-15-830698",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 66,
-          "start": 59,
+          "end": 50,
+          "start": 43,
           "text": "vômitos"
         }
       },
       {
-        "entity_id": "ent-8-513411",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 84,
-          "start": 77,
-          "text": "queixas"
-        }
-      },
-      {
-        "entity_id": "ent-8-791797",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 105,
-          "start": 87,
-          "text": "Diurese preservada"
-        }
-      },
-      {
-        "entity_id": "ent-8-62642",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 141,
-          "start": 107,
-          "text": "urina ainda de aspecto concentrado"
-        }
-      },
-      {
-        "entity_id": "ent-8-637543",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 141,
-          "start": 122,
-          "text": "aspecto concentrado"
-        }
-      },
-      {
-        "entity_id": "ent-9-736781",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 13,
-          "start": 0,
-          "text": "Evacuou ontem"
-        }
-      },
-      {
-        "entity_id": "ent-9-179382",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 29,
-          "start": 15,
-          "text": "fezes formadas"
-        }
-      },
-      {
-        "entity_id": "ent-9-182049",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 59,
-          "start": 42,
-          "text": "dieta VO moderada"
-        }
-      },
-      {
-        "entity_id": "ent-9-751995",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 85,
-          "start": 62,
-          "text": "Deambulando com auxílio"
-        }
-      },
-      {
-        "entity_id": "ent-9-774625",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 50,
-          "start": 48,
-          "text": "VO"
-        }
-      },
-      {
-        "entity_id": "ent-9-421134",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 85,
-          "start": 74,
-          "text": "com auxílio"
-        }
-      },
-      {
-        "entity_id": "ent-9-377539",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 59,
-          "start": 51,
-          "text": "moderada"
-        }
-      },
-      {
-        "entity_id": "ent-9-1131",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 13,
-          "start": 8,
-          "text": "ontem"
-        }
-      },
-      {
-        "entity_id": "ent-10-882621",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 40,
-          "start": 29,
-          "text": "PAS 110-135"
-        }
-      },
-      {
-        "entity_id": "ent-10-159522",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 52,
-          "start": 43,
-          "text": "PAD 65-80"
-        }
-      },
-      {
-        "entity_id": "ent-10-267177",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 63,
-          "start": 55,
-          "text": "FC 72-94"
-        }
-      },
-      {
-        "entity_id": "ent-10-978054",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 74,
-          "start": 66,
-          "text": "FR 16-20"
-        }
-      },
-      {
-        "entity_id": "ent-10-607760",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 89,
-          "start": 77,
-          "text": "TAx máx 37,2"
-        }
-      },
-      {
-        "entity_id": "ent-10-46276",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 105,
-          "start": 92,
-          "text": "Sat O2 96-98%"
-        }
-      },
-      {
-        "entity_id": "ent-10-156733",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 286,
-          "start": 254,
-          "text": "Abdome: flácido, normodistendido"
-        }
-      },
-      {
-        "entity_id": "ent-10-155847",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 529,
-          "start": 519,
-          "text": "Glasgow 15"
-        }
-      },
-      {
-        "entity_id": "ent-11-690629",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 27,
-          "start": 20,
-          "text": "Hb 13,2"
-        }
-      },
-      {
-        "entity_id": "ent-11-77995",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 37,
-          "start": 30,
-          "text": "Ht 39,1"
-        }
-      },
-      {
-        "entity_id": "ent-11-782032",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 52,
-          "start": 40,
-          "text": "Leuco 17.800"
-        }
-      },
-      {
-        "entity_id": "ent-11-788391",
+        "entity_id": "ent-15-636952",
         "reason": "missing_snomed_candidate",
         "source_span": {
           "end": 77,
-          "start": 65,
-          "text": "Plaq 218.000"
+          "start": 70,
+          "text": "Diurese"
         }
       },
       {
-        "entity_id": "ent-11-777640",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 87,
-          "start": 80,
-          "text": "PCR 186"
-        }
-      },
-      {
-        "entity_id": "ent-11-882798",
+        "entity_id": "ent-15-452497",
         "reason": "missing_snomed_candidate",
         "source_span": {
           "end": 95,
           "start": 90,
-          "text": "Ur 68"
+          "text": "urina"
         }
       },
       {
-        "entity_id": "ent-11-517885",
+        "entity_id": "ent-15-679207",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 104,
-          "start": 98,
-          "text": "Cr 1,8"
+          "end": 125,
+          "start": 106,
+          "text": "aspecto concentrado"
         }
       },
       {
-        "entity_id": "ent-11-815871",
+        "entity_id": "ent-16-411749",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 351,
-          "start": 336,
-          "text": "bacteriúria +++"
+          "end": 36,
+          "start": 29,
+          "text": "evacuou"
         }
       },
       {
-        "entity_id": "ent-12-803886",
+        "entity_id": "ent-16-200880",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 55,
-          "start": 2,
-          "text": "Resistente a ampicilina e sulfametoxazol-trimetoprima"
+          "end": 71,
+          "start": 57,
+          "text": "fezes formadas"
         }
       },
       {
-        "entity_id": "ent-12-821319",
+        "entity_id": "ent-16-973726",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 115,
+          "start": 88,
+          "text": "dieta por via oral moderada"
+        }
+      },
+      {
+        "entity_id": "ent-17-738870",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 11,
+          "start": 0,
+          "text": "Deambulando"
+        }
+      },
+      {
+        "entity_id": "ent-17-668238",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 23,
+          "start": 16,
+          "text": "auxílio"
+        }
+      },
+      {
+        "entity_id": "ent-18-85490",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 79,
+          "start": 40,
+          "text": "Pressão Arterial Sistólica 110-135 mmHg"
+        }
+      },
+      {
+        "entity_id": "ent-18-485283",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 120,
+          "start": 82,
+          "text": "Pressão Arterial Diastólica 65-80 mmHg"
+        }
+      },
+      {
+        "entity_id": "ent-18-66168",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 170,
+          "start": 123,
+          "text": "Frequência Cardíaca 72-94 batimentos por minuto"
+        }
+      },
+      {
+        "entity_id": "ent-18-3832",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 225,
+          "start": 173,
+          "text": "Frequência Respiratória 16-20 respirações por minuto"
+        }
+      },
+      {
+        "entity_id": "ent-18-738250",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 272,
+          "start": 228,
+          "text": "Temperatura Axilar máxima 37,2 graus Celsius"
+        }
+      },
+      {
+        "entity_id": "ent-18-483299",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 303,
+          "start": 275,
+          "text": "Saturação de Oxigênio 96-98%"
+        }
+      },
+      {
+        "entity_id": "ent-18-379113",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 338,
+          "start": 306,
+          "text": "Glicemia em jejum: 168-242 mg/dL"
+        }
+      },
+      {
+        "entity_id": "ent-19-949274",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 37,
+          "start": 20,
+          "text": "Arterial Pressure"
+        }
+      },
+      {
+        "entity_id": "ent-19-261911",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 56,
+          "start": 39,
+          "text": "Múltiplo Vascular"
+        }
+      },
+      {
+        "entity_id": "ent-19-946941",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 123,
+          "start": 97,
+          "text": "acidente vascular cerebral"
+        }
+      },
+      {
+        "entity_id": "ent-19-127169",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 146,
+          "start": 125,
+          "text": "Ressonância Magnética"
+        }
+      },
+      {
+        "entity_id": "ent-19-895509",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 155,
+          "start": 147,
+          "text": "2 Teslas"
+        }
+      },
+      {
+        "entity_id": "ent-19-406998",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 173,
+          "start": 160,
+          "text": "anormalidades"
+        }
+      },
+      {
+        "entity_id": "ent-20-46550",
         "reason": "missing_snomed_candidate",
         "source_span": {
           "end": 25,
-          "start": 15,
-          "text": "ampicilina"
+          "start": 18,
+          "text": "Abdômen"
         }
       },
       {
-        "entity_id": "ent-12-723638",
+        "entity_id": "ent-20-658562",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 34,
+          "start": 27,
+          "text": "flácido"
+        }
+      },
+      {
+        "entity_id": "ent-20-955231",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 51,
+          "start": 36,
+          "text": "normodistendido"
+        }
+      },
+      {
+        "entity_id": "ent-20-482576",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 81,
+          "start": 53,
+          "text": "ruídos hidroaéreos positivos"
+        }
+      },
+      {
+        "entity_id": "ent-20-434034",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 124,
+          "start": 83,
+          "text": "indolor à palpação superficial e profunda"
+        }
+      },
+      {
+        "entity_id": "ent-20-59322",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 136,
+          "start": 126,
+          "text": "sem defesa"
+        }
+      },
+      {
+        "entity_id": "ent-20-289621",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 162,
+          "start": 138,
+          "text": "sem sinais de peritonite"
+        }
+      },
+      {
+        "entity_id": "ent-21-279789",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 28,
+          "start": 20,
+          "text": "Glicemia"
+        }
+      },
+      {
+        "entity_id": "ent-21-938034",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 106,
+          "start": 94,
+          "text": "Extremidades"
+        }
+      },
+      {
+        "entity_id": "ent-21-240573",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 152,
+          "start": 125,
+          "text": "tempo de enchimento capilar"
+        }
+      },
+      {
+        "entity_id": "ent-21-358081",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 185,
+          "start": 180,
+          "text": "edema"
+        }
+      },
+      {
+        "entity_id": "ent-21-339015",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 213,
+          "start": 191,
+          "text": "sinais de empastamento"
+        }
+      },
+      {
+        "entity_id": "ent-22-825028",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 35,
+          "start": 7,
+          "text": "Escala de Coma de Glasgow 15"
+        }
+      },
+      {
+        "entity_id": "ent-22-146019",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 44,
+          "start": 37,
+          "text": "pupilas"
+        }
+      },
+      {
+        "entity_id": "ent-22-672148",
         "reason": "missing_snomed_candidate",
         "source_span": {
           "end": 55,
-          "start": 28,
-          "text": "sulfametoxazol-trimetoprima"
+          "start": 45,
+          "text": "isocóricas"
         }
       },
       {
-        "entity_id": "ent-13-330940",
+        "entity_id": "ent-22-835476",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 40,
-          "start": 29,
+          "end": 72,
+          "start": 58,
+          "text": "fotorreagentes"
+        }
+      },
+      {
+        "entity_id": "ent-22-576806",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 93,
+          "start": 78,
+          "text": "déficits focais"
+        }
+      },
+      {
+        "entity_id": "ent-23-512428",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 54,
+          "start": 33,
+          "text": "Hemoglobina 13,2 g/dL"
+        }
+      },
+      {
+        "entity_id": "ent-23-571010",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 74,
+          "start": 57,
+          "text": "Hematócrito 39,1%"
+        }
+      },
+      {
+        "entity_id": "ent-23-329697",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 106,
+          "start": 77,
+          "text": "Leucócitos 17.800 células/mm³"
+        }
+      },
+      {
+        "entity_id": "ent-23-826862",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 122,
+          "start": 109,
+          "text": "Bastonetes 4%"
+        }
+      },
+      {
+        "entity_id": "ent-23-859306",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 154,
+          "start": 125,
+          "text": "Plaquetas 218.000 células/mm³"
+        }
+      },
+      {
+        "entity_id": "ent-23-256362",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 184,
+          "start": 157,
+          "text": "Proteína C-reativa 186 mg/L"
+        }
+      },
+      {
+        "entity_id": "ent-23-71429",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 201,
+          "start": 187,
+          "text": "Ureia 68 mg/dL"
+        }
+      },
+      {
+        "entity_id": "ent-23-917519",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 224,
+          "start": 204,
+          "text": "Creatinina 1,8 mg/dL"
+        }
+      },
+      {
+        "entity_id": "ent-24-702488",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 46,
+          "start": 25,
+          "text": "Hemoglobina 12,5 g/dL"
+        }
+      },
+      {
+        "entity_id": "ent-24-335972",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 66,
+          "start": 49,
+          "text": "Hematócrito 37,4%"
+        }
+      },
+      {
+        "entity_id": "ent-24-948682",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 98,
+          "start": 69,
+          "text": "Leucócitos 11.900 células/mm³"
+        }
+      },
+      {
+        "entity_id": "ent-24-405499",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 130,
+          "start": 101,
+          "text": "Plaquetas 205.000 células/mm³"
+        }
+      },
+      {
+        "entity_id": "ent-24-530048",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 160,
+          "start": 133,
+          "text": "Proteína C-reativa 112 mg/L"
+        }
+      },
+      {
+        "entity_id": "ent-24-169555",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 177,
+          "start": 163,
+          "text": "Ureia 49 mg/dL"
+        }
+      },
+      {
+        "entity_id": "ent-24-393113",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 200,
+          "start": 180,
+          "text": "Creatinina 1,3 mg/dL"
+        }
+      },
+      {
+        "entity_id": "ent-24-155678",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 218,
+          "start": 203,
+          "text": "Sódio 136 mEq/L"
+        }
+      },
+      {
+        "entity_id": "ent-25-387591",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 32,
+          "start": 18,
+          "text": "Exame de urina"
+        }
+      },
+      {
+        "entity_id": "ent-25-519887",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 47,
+          "start": 34,
+          "text": "aspecto turvo"
+        }
+      },
+      {
+        "entity_id": "ent-25-217086",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 65,
+          "start": 49,
+          "text": "nitrito positivo"
+        }
+      },
+      {
+        "entity_id": "ent-25-9830",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 89,
+          "start": 67,
+          "text": "leucócitos incontáveis"
+        }
+      },
+      {
+        "entity_id": "ent-25-94603",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 112,
+          "start": 91,
+          "text": "hemácias 18 por campo"
+        }
+      },
+      {
+        "entity_id": "ent-25-555449",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 134,
+          "start": 114,
+          "text": "bacteriúria positiva"
+        }
+      },
+      {
+        "entity_id": "ent-26-393718",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 10,
+          "start": 0,
+          "text": "Urocultura"
+        }
+      },
+      {
+        "entity_id": "ent-26-995153",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 74,
+          "start": 43,
+          "text": "unidades formadoras de colônias"
+        }
+      },
+      {
+        "entity_id": "ent-26-457758",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 88,
+          "start": 79,
+          "text": "mililitro"
+        }
+      },
+      {
+        "entity_id": "ent-26-470448",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 157,
+          "start": 147,
+          "text": "Resistente"
+        }
+      },
+      {
+        "entity_id": "ent-26-999236",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 98,
+          "start": 90,
+          "text": "sensível"
+        }
+      },
+      {
+        "entity_id": "ent-27-632521",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 26,
+          "start": 0,
+          "text": "Tomografia Computadorizada"
+        }
+      },
+      {
+        "entity_id": "ent-27-610122",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 37,
+          "start": 30,
+          "text": "abdômen"
+        }
+      },
+      {
+        "entity_id": "ent-27-378081",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 45,
+          "start": 40,
+          "text": "pelve"
+        }
+      },
+      {
+        "entity_id": "ent-27-756680",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 87,
+          "start": 76,
           "text": "Rim direito"
         }
       },
       {
-        "entity_id": "ent-13-918665",
+        "entity_id": "ent-27-935257",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 66,
-          "start": 45,
-          "text": "dimensões preservadas"
+          "end": 152,
+          "start": 137,
+          "text": "heterogeneidade"
         }
       },
       {
-        "entity_id": "ent-13-297422",
+        "entity_id": "ent-27-980106",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 119,
-          "start": 90,
-          "text": "heterogeneidade do nefrograma"
+          "end": 192,
+          "start": 185,
+          "text": "gordura"
         }
       },
       {
-        "entity_id": "ent-13-511612",
+        "entity_id": "ent-27-794973",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 156,
-          "start": 122,
-          "text": "densificação da gordura perirrenal"
+          "end": 203,
+          "start": 193,
+          "text": "perirrenal"
         }
       },
       {
-        "entity_id": "ent-13-39285",
+        "entity_id": "ent-27-701775",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 218,
-          "start": 197,
+          "end": 265,
+          "start": 244,
           "text": "processo inflamatório"
         }
       },
       {
-        "entity_id": "ent-13-580683",
+        "entity_id": "ent-29-254900",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 17,
-          "start": 0,
-          "text": "TC abdome e pelve"
-        }
-      },
-      {
-        "entity_id": "ent-13-57516",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 165,
-          "start": 158,
-          "text": "achados"
-        }
-      },
-      {
-        "entity_id": "ent-14-774315",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 22,
-          "start": 2,
-          "text": "Ausência de coleções"
-        }
-      },
-      {
-        "entity_id": "ent-14-773748",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 56,
-          "start": 26,
+          "end": 54,
+          "start": 24,
           "text": "imagens sugestivas de abscesso"
         }
       },
       {
-        "entity_id": "ent-14-715163",
+        "entity_id": "ent-29-327478",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 93,
-          "start": 75,
+          "end": 90,
+          "start": 72,
           "text": "cálculos ureterais"
         }
       },
       {
-        "entity_id": "ent-14-57524",
+        "entity_id": "ent-29-3204",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 120,
-          "start": 97,
-          "text": "dilatação significativa"
+          "end": 142,
+          "start": 94,
+          "text": "dilatação significativa do sistema pielocalicial"
         }
       },
       {
-        "entity_id": "ent-14-565255",
+        "entity_id": "ent-31-898683",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 145,
+          "end": 12,
+          "start": 0,
+          "text": "Rim esquerdo"
+        }
+      },
+      {
+        "entity_id": "ent-31-339141",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 50,
+          "start": 44,
+          "text": "Bexiga"
+        }
+      },
+      {
+        "entity_id": "ent-31-869651",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 123,
+          "start": 115,
+          "text": "Próstata"
+        }
+      },
+      {
+        "entity_id": "ent-31-625616",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 143,
           "start": 124,
-          "text": "sistema pielocalicial"
+          "text": "aumentada de volume"
         }
       },
       {
-        "entity_id": "ent-14-807124",
+        "entity_id": "ent-31-83091",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 56,
-          "start": 48,
-          "text": "abscesso"
+          "end": 113,
+          "start": 81,
+          "text": "paredes discretamente espessadas"
         }
       },
       {
-        "entity_id": "ent-14-544502",
+        "entity_id": "ent-32-993693",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 22,
-          "start": 14,
-          "text": "coleções"
+          "end": 43,
+          "start": 30,
+          "text": "líquido livre"
         }
       },
       {
-        "entity_id": "ent-14-545358",
+        "entity_id": "ent-32-446874",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 93,
-          "start": 84,
-          "text": "ureterais"
-        }
-      },
-      {
-        "entity_id": "ent-15-576903",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 42,
-          "start": 0,
-          "text": "Rim esquerdo sem alterações significativas"
-        }
-      },
-      {
-        "entity_id": "ent-15-125988",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 76,
-          "start": 45,
-          "text": "Bexiga moderadamente distendida"
-        }
-      },
-      {
-        "entity_id": "ent-15-425140",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 114,
-          "start": 78,
-          "text": "com paredes discretamente espessadas"
-        }
-      },
-      {
-        "entity_id": "ent-15-197191",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 145,
-          "start": 117,
-          "text": "Próstata aumentada de volume"
-        }
-      },
-      {
-        "entity_id": "ent-16-505583",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 25,
-          "start": 0,
-          "text": "Ausência de líquido livre"
-        }
-      },
-      {
-        "entity_id": "ent-16-701511",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 46,
-          "start": 29,
+          "end": 64,
+          "start": 47,
           "text": "linfonodomegalias"
         }
       },
       {
-        "entity_id": "ent-16-858274",
+        "entity_id": "ent-33-328845",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 57,
-          "start": 47,
-          "text": "abdominais"
+          "end": 63,
+          "start": 51,
+          "text": "pielonefrite"
         }
       },
       {
-        "entity_id": "ent-17-157371",
+        "entity_id": "ent-33-79165",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 60,
-          "start": 37,
-          "text": "pielonefrite complicada"
+          "end": 104,
+          "start": 87,
+          "text": "Lesão Renal Aguda"
         }
       },
       {
-        "entity_id": "ent-17-318413",
+        "entity_id": "ent-33-605631",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 84,
-          "start": 73,
-          "text": "LRA KDIGO 1"
-        }
-      },
-      {
-        "entity_id": "ent-17-896155",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 124,
-          "start": 113,
+          "end": 179,
+          "start": 168,
           "text": "hipovolemia"
         }
       },
       {
-        "entity_id": "ent-17-309249",
+        "entity_id": "ent-33-317424",
         "reason": "low_context_confidence;missing_snomed_candidate",
         "source_span": {
-          "end": 165,
-          "start": 136,
-          "text": "disfunção orgânica infecciosa"
+          "end": 209,
+          "start": 191,
+          "text": "disfunção orgânica"
         }
       },
       {
-        "entity_id": "ent-17-286742",
+        "entity_id": "ent-33-50561",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 203,
-          "start": 186,
-          "text": "expansão volêmica"
+          "end": 291,
+          "start": 261,
+          "text": "antibioticoterapia intravenosa"
         }
       },
       {
-        "entity_id": "ent-17-205083",
+        "entity_id": "ent-35-393718",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 212,
-          "start": 206,
-          "text": "ATB EV"
+          "end": 10,
+          "start": 0,
+          "text": "Urocultura"
         }
       },
       {
-        "entity_id": "ent-17-163283",
+        "entity_id": "ent-35-822117",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 19,
-          "start": 3,
-          "text": "Paciente interna"
+          "end": 31,
+          "start": 15,
+          "text": "Escherichia coli"
         }
       },
       {
-        "entity_id": "ent-17-709004",
+        "entity_id": "ent-35-876993",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 124,
-          "start": 103,
-          "text": "sinais de hipovolemia"
+          "end": 40,
+          "start": 32,
+          "text": "sensível"
         }
       },
       {
-        "entity_id": "ent-18-404649",
+        "entity_id": "ent-36-411506",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 57,
-          "start": 2,
-          "text": "Urocultura com Júlia Martins sensível ao esquema em uso"
-        }
-      },
-      {
-        "entity_id": "ent-18-34050",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 57,
-          "start": 2,
-          "text": "Urocultura com Júlia Martins sensível ao esquema em uso"
-        }
-      },
-      {
-        "entity_id": "ent-18-162942",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 57,
-          "start": 2,
-          "text": "Urocultura com Júlia Martins sensível ao esquema em uso"
-        }
-      },
-      {
-        "entity_id": "ent-18-870677",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 57,
-          "start": 2,
-          "text": "Urocultura com Júlia Martins sensível ao esquema em uso"
-        }
-      },
-      {
-        "entity_id": "ent-18-738788",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 57,
-          "start": 2,
-          "text": "Urocultura com Júlia Martins sensível ao esquema em uso"
-        }
-      },
-      {
-        "entity_id": "ent-19-256164",
-        "reason": "missing_snomed_candidate",
-        "source_span": {
-          "end": 25,
-          "start": 10,
+          "end": 43,
+          "start": 28,
           "text": "melhora clínica"
         }
       },
       {
-        "entity_id": "ent-19-562836",
+        "entity_id": "ent-36-895818",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 57,
-          "start": 45,
+          "end": 75,
+          "start": 63,
           "text": "função renal"
         }
       },
       {
-        "entity_id": "ent-19-286183",
+        "entity_id": "ent-36-119650",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 93,
-          "start": 68,
+          "end": 111,
+          "start": 86,
           "text": "estabilidade hemodinâmica"
         }
       },
       {
-        "entity_id": "ent-19-766983",
+        "entity_id": "ent-36-856072",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 102,
-          "start": 95,
+          "end": 120,
+          "start": 113,
           "text": "afebril"
         }
       },
       {
-        "entity_id": "ent-19-112785",
+        "entity_id": "ent-36-969785",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 131,
-          "start": 109,
+          "end": 149,
+          "start": 127,
           "text": "sinais de complicações"
         }
       },
       {
-        "entity_id": "ent-19-144876",
+        "entity_id": "ent-37-241315",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 140,
-          "start": 134,
-          "text": "imagem"
+          "end": 36,
+          "start": 20,
+          "text": "Coronary Disease"
         }
       },
       {
-        "entity_id": "ent-19-53979",
+        "entity_id": "ent-38-473807",
         "reason": "missing_snomed_candidate",
         "source_span": {
-          "end": 131,
-          "start": 119,
-          "text": "complicações"
+          "end": 40,
+          "start": 29,
+          "text": "ceftriaxona"
         }
       },
       {
-        "entity_id": "ent-20-740818",
+        "entity_id": "ent-38-797564",
         "reason": "missing_snomed_candidate",
-        "source_span": {}
+        "source_span": {
+          "end": 60,
+          "start": 45,
+          "text": "via intravenosa"
+        }
       },
       {
-        "entity_id": "ent-21-740818",
+        "entity_id": "ent-38-795079",
         "reason": "missing_snomed_candidate",
-        "source_span": {}
+        "source_span": {
+          "end": 113,
+          "start": 105,
+          "text": "glicemia"
+        }
+      },
+      {
+        "entity_id": "ent-38-843724",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 139,
+          "start": 124,
+          "text": "insulinoterapia"
+        }
+      },
+      {
+        "entity_id": "ent-38-929225",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 176,
+          "start": 166,
+          "text": "metformina"
+        }
+      },
+      {
+        "entity_id": "ent-38-717989",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 213,
+          "start": 196,
+          "text": "lesão renal aguda"
+        }
+      },
+      {
+        "entity_id": "ent-40-307352",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 26,
+          "start": 11,
+          "text": "balanço hídrico"
+        }
+      },
+      {
+        "entity_id": "ent-40-70765",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 52,
+          "start": 45,
+          "text": "diurese"
+        }
+      },
+      {
+        "entity_id": "ent-42-283352",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 93,
+          "start": 69,
+          "text": "Diabetes Mellitus tipo 2"
+        }
+      },
+      {
+        "entity_id": "ent-42-853966",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 126,
+          "start": 96,
+          "text": "Hipertensão Arterial Sistêmica"
+        }
+      },
+      {
+        "entity_id": "ent-42-488614",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 206,
+          "start": 176,
+          "text": "Hiperplasia Prostática Benigna"
+        }
+      },
+      {
+        "entity_id": "ent-42-678221",
+        "reason": "missing_snomed_candidate",
+        "source_span": {
+          "end": 239,
+          "start": 209,
+          "text": "espessamento da parede vesical"
+        }
       }
     ],
     "entry": [],
@@ -1196,7 +1465,7 @@
     "type": "transaction"
   },
   "correlation_id": "7bdde3e6-c7e2-5ef0-bd85-be5116c2dfcd",
-  "created_at": "2026-07-14T15:17:44.389869Z",
+  "created_at": "2026-07-15T20:22:47.482790Z",
   "document_id": "4f7d2b5d-247b-5b99-aa29-52a5dca9f1b8",
   "provenance_draft": {
     "entity": [

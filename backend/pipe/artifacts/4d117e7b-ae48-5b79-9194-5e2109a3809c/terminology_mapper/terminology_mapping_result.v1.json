@@ -1,0 +1,1496 @@
+{
+  "correlation_id": "b2be93d3-e124-5edd-8466-2b34a39094fc",
+  "created_at": "2026-07-19T08:09:04.373104Z",
+  "document_id": "393185f4-c64e-5f37-b82c-a3a7260b679e",
+  "run_id": "4d117e7b-ae48-5b79-9194-5e2109a3809c",
+  "schemaVersion": "1.0.0",
+  "service": "terminology_mapper",
+  "status": "review_required",
+  "terminology_mappings": [
+    {
+      "assertion_status": "present",
+      "chunk_id": 0,
+      "entity_id": "ent-0-653833",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Multinodular goiter (disorder)",
+      "source_span": {
+        "end": 18,
+        "start": 0,
+        "text": "Bócio multinodular"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 0,
+      "entity_id": "ent-0-734725",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Non-toxic (finding)",
+      "source_span": {
+        "end": 29,
+        "start": 19,
+        "text": "não tóxico"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 0,
+      "entity_id": "ent-0-886907",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Compressing symptoms (finding)",
+      "source_span": {
+        "end": 56,
+        "start": 35,
+        "text": "sintomas compressivos"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 0,
+      "entity_id": "ent-0-89711",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Partial thyroidectomy (procedure)",
+      "source_span": {
+        "end": 98,
+        "start": 67,
+        "text": "tireoidectomia parcial esquerda"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 1,
+      "entity_id": "ent-1-643509",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Comorbidity (finding)",
+      "source_span": {
+        "end": 24,
+        "start": 12,
+        "text": "comorbidades"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 2,
+      "entity_id": "ent-2-370702",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Allergy (finding)",
+      "source_span": {
+        "end": 13,
+        "start": 5,
+        "text": "alergias"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 3,
+      "entity_id": "ent-3-112006",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Mucositis (finding)",
+      "source_span": {
+        "end": 13,
+        "start": 5,
+        "text": "mucosite"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 4,
+      "entity_id": "ent-4-163156",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Tobacco Use (finding)",
+      "source_span": {
+        "end": 16,
+        "start": 7,
+        "text": "tabagismo"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 5,
+      "entity_id": "ent-5-678436",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Etilismo (finding)",
+      "source_span": {
+        "end": 13,
+        "start": 5,
+        "text": "etilismo"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 6,
+      "entity_id": "ent-6-571046",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;possible_unresolved_family_mention;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Intestinal cancer (disorder)",
+      "source_span": {
+        "end": 45,
+        "start": 26,
+        "text": "câncer de intestino"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 6,
+      "entity_id": "ent-6-201053",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;possible_unresolved_family_mention;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Thyroid cancer (disorder)",
+      "source_span": {
+        "end": 65,
+        "start": 47,
+        "text": "câncer de tireoide"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 6,
+      "entity_id": "ent-6-380753",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;possible_unresolved_family_mention;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Uterine cancer (disorder)",
+      "source_span": {
+        "end": 83,
+        "start": 68,
+        "text": "câncer de útero"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 7,
+      "entity_id": "ent-7-504685",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Dysphagia (finding)",
+      "source_span": {
+        "end": 40,
+        "start": 32,
+        "text": "disfagia"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 7,
+      "entity_id": "ent-7-943063",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Cervical compression (finding)",
+      "source_span": {
+        "end": 110,
+        "start": 91,
+        "text": "compressão cervical"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 8,
+      "entity_id": "ent-8-38620",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Hematoquezia (finding)",
+      "source_span": {
+        "end": 109,
+        "start": 97,
+        "text": "hematoquezia"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 8,
+      "entity_id": "ent-8-156462",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Colic (finding)",
+      "source_span": {
+        "end": 141,
+        "start": 135,
+        "text": "cólica"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 8,
+      "entity_id": "ent-8-193804",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Nausea (finding)",
+      "source_span": {
+        "end": 150,
+        "start": 143,
+        "text": "náuseas"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 8,
+      "entity_id": "ent-8-362645",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Weakness (finding)",
+      "source_span": {
+        "end": 160,
+        "start": 152,
+        "text": "fraqueza"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 8,
+      "entity_id": "ent-8-285090",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Weight loss (finding)",
+      "source_span": {
+        "end": 210,
+        "start": 169,
+        "text": "perda de peso de 6 quilogramas em 2 meses"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 9,
+      "entity_id": "ent-9-959583",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Hematoquezia (finding)",
+      "source_span": {
+        "end": 35,
+        "start": 23,
+        "text": "hematoquezia"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 10,
+      "entity_id": "ent-10-387530",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Hematochezia (finding)",
+      "source_span": {
+        "end": 12,
+        "start": 0,
+        "text": "Hematoquezia"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 10,
+      "entity_id": "ent-10-772162",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Hemodynamic repercussion (finding)",
+      "source_span": {
+        "end": 49,
+        "start": 25,
+        "text": "repercussão hemodinâmica"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 10,
+      "entity_id": "ent-10-867391",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Computed Tomography (procedure)",
+      "source_span": {
+        "end": 78,
+        "start": 52,
+        "text": "Tomografia Computadorizada"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 10,
+      "entity_id": "ent-10-956781",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Abdomen (body structure)",
+      "source_span": {
+        "end": 88,
+        "start": 82,
+        "text": "abdome"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 12,
+      "entity_id": "ent-12-664338",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Bleeding (finding)",
+      "source_span": {
+        "end": 35,
+        "start": 24,
+        "text": "sangramento"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 13,
+      "entity_id": "ent-13-799658",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Feces (finding)",
+      "source_span": {
+        "end": 20,
+        "start": 15,
+        "text": "fezes"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 13,
+      "entity_id": "ent-13-812457",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Diuresis (finding)",
+      "source_span": {
+        "end": 38,
+        "start": 31,
+        "text": "Diurese"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 14,
+      "entity_id": "ent-14-828271",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Diet (procedure)",
+      "source_span": {
+        "end": 28,
+        "start": 10,
+        "text": "dieta por via oral"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 14,
+      "entity_id": "ent-14-210693",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Ambulation (finding)",
+      "source_span": {
+        "end": 50,
+        "start": 39,
+        "text": "Deambulando"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 15,
+      "entity_id": "ent-15-930527",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "BEG (finding)",
+      "source_span": {
+        "end": 5,
+        "start": 2,
+        "text": "BEG"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 15,
+      "entity_id": "ent-15-369197",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "LOC (finding)",
+      "source_span": {
+        "end": 9,
+        "start": 6,
+        "text": "LOC"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 15,
+      "entity_id": "ent-15-217488",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "MUC (finding)",
+      "source_span": {
+        "end": 13,
+        "start": 10,
+        "text": "MUC"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 16,
+      "entity_id": "ent-16-112782",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Blood Pressure (finding)",
+      "source_span": {
+        "end": 40,
+        "start": 24,
+        "text": "Pressão arterial"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 16,
+      "entity_id": "ent-16-616435",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Systolic Blood Pressure (finding)",
+      "source_span": {
+        "end": 50,
+        "start": 24,
+        "text": "Pressão arterial sistólica"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 16,
+      "entity_id": "ent-16-703279",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Diastolic Blood Pressure (finding)",
+      "source_span": {
+        "end": 93,
+        "start": 66,
+        "text": "Pressão arterial diastólica"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 16,
+      "entity_id": "ent-16-975357",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Respiratory Rate (finding)",
+      "source_span": {
+        "end": 130,
+        "start": 107,
+        "text": "Frequência respiratória"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 16,
+      "entity_id": "ent-16-700815",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Body Temperature (finding)",
+      "source_span": {
+        "end": 165,
+        "start": 147,
+        "text": "Temperatura axilar"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 16,
+      "entity_id": "ent-16-634517",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Oxygen Saturation (finding)",
+      "source_span": {
+        "end": 220,
+        "start": 199,
+        "text": "Saturação de oxigênio"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 17,
+      "entity_id": "ent-17-662097",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Vesicular Breath Sounds (finding)",
+      "source_span": {
+        "end": 41,
+        "start": 23,
+        "text": "Murmúrio Vesicular"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 17,
+      "entity_id": "ent-17-689505",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Adventitious Sounds (finding)",
+      "source_span": {
+        "end": 72,
+        "start": 56,
+        "text": "Ruído Adventício"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 18,
+      "entity_id": "ent-18-255650",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Cerebrovascular Accident (disorder)",
+      "source_span": {
+        "end": 26,
+        "start": 0,
+        "text": "Acidente Vascular Cerebral"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 18,
+      "entity_id": "ent-18-507946",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Magnetic Resonance Imaging (procedure)",
+      "source_span": {
+        "end": 49,
+        "start": 28,
+        "text": "Ressonância Magnética"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 18,
+      "entity_id": "ent-18-536364",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Tesla (observable)",
+      "source_span": {
+        "end": 58,
+        "start": 50,
+        "text": "2 Teslas"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 18,
+      "entity_id": "ent-18-411650",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Sedation (procedure)",
+      "source_span": {
+        "end": 70,
+        "start": 59,
+        "text": "Sem Sedação"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 19,
+      "entity_id": "ent-19-892081",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Abdomen (body structure)",
+      "source_span": {
+        "end": 7,
+        "start": 0,
+        "text": "Abdômen"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 19,
+      "entity_id": "ent-19-608082",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Flaccidity (finding)",
+      "source_span": {
+        "end": 16,
+        "start": 9,
+        "text": "flácido"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 19,
+      "entity_id": "ent-19-456911",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Normodistension (finding)",
+      "source_span": {
+        "end": 33,
+        "start": 18,
+        "text": "normodistendido"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 19,
+      "entity_id": "ent-19-835703",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Pain (finding)",
+      "source_span": {
+        "end": 42,
+        "start": 35,
+        "text": "indolor"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 19,
+      "entity_id": "ent-19-703539",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Palpation (procedure)",
+      "source_span": {
+        "end": 53,
+        "start": 45,
+        "text": "palpação"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 19,
+      "entity_id": "ent-19-116706",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Defense (finding)",
+      "source_span": {
+        "end": 88,
+        "start": 82,
+        "text": "defesa"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 19,
+      "entity_id": "ent-19-944370",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Signs of peritonitis (finding)",
+      "source_span": {
+        "end": 114,
+        "start": 94,
+        "text": "sinais de peritonite"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 20,
+      "entity_id": "ent-20-671698",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Extremities (body structure)",
+      "source_span": {
+        "end": 12,
+        "start": 0,
+        "text": "Extremidades"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 20,
+      "entity_id": "ent-20-170835",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Edema (finding)",
+      "source_span": {
+        "end": 39,
+        "start": 34,
+        "text": "edema"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 20,
+      "entity_id": "ent-20-764575",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Signs (finding)",
+      "source_span": {
+        "end": 51,
+        "start": 45,
+        "text": "sinais"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 20,
+      "entity_id": "ent-20-353738",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Stiffness (finding)",
+      "source_span": {
+        "end": 67,
+        "start": 55,
+        "text": "empastamento"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 21,
+      "entity_id": "ent-21-933229",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Blood (finding)",
+      "source_span": {
+        "end": 23,
+        "start": 17,
+        "text": "sangue"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 21,
+      "entity_id": "ent-21-4053",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Mass (finding)",
+      "source_span": {
+        "end": 57,
+        "start": 51,
+        "text": "massas"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 21,
+      "entity_id": "ent-21-338574",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Anal plicoma (disorder)",
+      "source_span": {
+        "end": 83,
+        "start": 71,
+        "text": "plicoma anal"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 21,
+      "entity_id": "ent-21-248981",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Bleeding (finding)",
+      "source_span": {
+        "end": 100,
+        "start": 89,
+        "text": "sangramento"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 23,
+      "entity_id": "ent-23-967947",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Computed Tomography (procedure)",
+      "source_span": {
+        "end": 26,
+        "start": 0,
+        "text": "Tomografia Computadorizada"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 23,
+      "entity_id": "ent-23-319498",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Abdomen (body structure)",
+      "source_span": {
+        "end": 37,
+        "start": 30,
+        "text": "abdômen"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 23,
+      "entity_id": "ent-23-691339",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Liver (body structure)",
+      "source_span": {
+        "end": 76,
+        "start": 70,
+        "text": "Fígado"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 23,
+      "entity_id": "ent-23-616602",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Homogeneous attenuation coefficient (finding)",
+      "source_span": {
+        "end": 152,
+        "start": 118,
+        "text": "coeficiente de atenuação homogêneo"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 23,
+      "entity_id": "ent-23-593104",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Normal dimensions (finding)",
+      "source_span": {
+        "end": 115,
+        "start": 98,
+        "text": "dimensões normais"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 23,
+      "entity_id": "ent-23-785572",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Smooth contours (finding)",
+      "source_span": {
+        "end": 96,
+        "start": 81,
+        "text": "contornos lisos"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 25,
+      "entity_id": "ent-25-272510",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Gallbladder (body structure)",
+      "source_span": {
+        "end": 15,
+        "start": 0,
+        "text": "Vesícula biliar"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 25,
+      "entity_id": "ent-25-190773",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Distension (finding)",
+      "source_span": {
+        "end": 29,
+        "start": 20,
+        "text": "distensão"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 25,
+      "entity_id": "ent-25-325987",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Thin walls (finding)",
+      "source_span": {
+        "end": 52,
+        "start": 39,
+        "text": "paredes finas"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 25,
+      "entity_id": "ent-25-810623",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Calculi (finding)",
+      "source_span": {
+        "end": 79,
+        "start": 71,
+        "text": "cálculos"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 25,
+      "entity_id": "ent-25-931120",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Dilation (finding)",
+      "source_span": {
+        "end": 106,
+        "start": 97,
+        "text": "dilatação"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 25,
+      "entity_id": "ent-25-280020",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Biliary tract (body structure)",
+      "source_span": {
+        "end": 124,
+        "start": 111,
+        "text": "vias biliares"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 25,
+      "entity_id": "ent-25-864742",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Extrahepatic (body structure)",
+      "source_span": {
+        "end": 148,
+        "start": 133,
+        "text": "extra-hepáticas"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 27,
+      "entity_id": "ent-27-739146",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Lesão expansiva (finding)",
+      "source_span": {
+        "end": 33,
+        "start": 18,
+        "text": "lesão expansiva"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 27,
+      "entity_id": "ent-27-843621",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Glândulas adrenais (body structure)",
+      "source_span": {
+        "end": 56,
+        "start": 38,
+        "text": "glândulas adrenais"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 27,
+      "entity_id": "ent-27-887647",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Rins (body structure)",
+      "source_span": {
+        "end": 62,
+        "start": 58,
+        "text": "Rins"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 27,
+      "entity_id": "ent-27-515167",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Contornos normais (finding)",
+      "source_span": {
+        "end": 96,
+        "start": 67,
+        "text": "contornos e dimensões normais"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 27,
+      "entity_id": "ent-27-192580",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Dimensões normais (finding)",
+      "source_span": {
+        "end": 96,
+        "start": 79,
+        "text": "dimensões normais"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 27,
+      "entity_id": "ent-27-248410",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Dilatação (finding)",
+      "source_span": {
+        "end": 111,
+        "start": 102,
+        "text": "dilatação"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 27,
+      "entity_id": "ent-27-265107",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Sistemas coletores (body structure)",
+      "source_span": {
+        "end": 134,
+        "start": 116,
+        "text": "sistemas coletores"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 29,
+      "entity_id": "ent-29-236823",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Contrast (observable)",
+      "source_span": {
+        "end": 43,
+        "start": 34,
+        "text": "contraste"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 29,
+      "entity_id": "ent-29-588763",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Pancreas (body structure)",
+      "source_span": {
+        "end": 73,
+        "start": 65,
+        "text": "Pâncreas"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 29,
+      "entity_id": "ent-29-107242",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Spleen (body structure)",
+      "source_span": {
+        "end": 80,
+        "start": 76,
+        "text": "baço"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 29,
+      "entity_id": "ent-29-921715",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Contours (observable)",
+      "source_span": {
+        "end": 94,
+        "start": 85,
+        "text": "contornos"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 29,
+      "entity_id": "ent-29-261907",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Morphology (observable)",
+      "source_span": {
+        "end": 106,
+        "start": 96,
+        "text": "morfologia"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 29,
+      "entity_id": "ent-29-221159",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Dimensions (observable)",
+      "source_span": {
+        "end": 118,
+        "start": 109,
+        "text": "dimensões"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 29,
+      "entity_id": "ent-29-723083",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Normal (finding)",
+      "source_span": {
+        "end": 126,
+        "start": 119,
+        "text": "normais"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 31,
+      "entity_id": "ent-31-575807",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Lymphadenopathy (finding)",
+      "source_span": {
+        "end": 29,
+        "start": 12,
+        "text": "linfonodomegalias"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 31,
+      "entity_id": "ent-31-140689",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Bladder (body structure)",
+      "source_span": {
+        "end": 54,
+        "start": 48,
+        "text": "Bexiga"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 32,
+      "entity_id": "ent-32-855538",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Fluid (finding)",
+      "source_span": {
+        "end": 20,
+        "start": 7,
+        "text": "líquido livre"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 32,
+      "entity_id": "ent-32-139613",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Abdominal cavity (body structure)",
+      "source_span": {
+        "end": 70,
+        "start": 52,
+        "text": "cavidade abdominal"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 33,
+      "entity_id": "ent-33-635218",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Hemorrhage (finding)",
+      "source_span": {
+        "end": 40,
+        "start": 30,
+        "text": "hemorragia"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 33,
+      "entity_id": "ent-33-379525",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Digestive system (body structure)",
+      "source_span": {
+        "end": 50,
+        "start": 30,
+        "text": "hemorragia digestiva"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 33,
+      "entity_id": "ent-33-216034",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Low (qualifier)",
+      "source_span": {
+        "end": 56,
+        "start": 51,
+        "text": "baixa"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 33,
+      "entity_id": "ent-33-445140",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "High (qualifier)",
+      "source_span": {
+        "end": 122,
+        "start": 105,
+        "text": "grande quantidade"
+      }
+    },
+    {
+      "assertion_status": "absent",
+      "chunk_id": 33,
+      "entity_id": "ent-33-581310",
+      "requires_human_review": true,
+      "review_reason": "vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Hemodynamic repercussion (finding)",
+      "source_span": {
+        "end": 169,
+        "start": 145,
+        "text": "repercussão hemodinâmica"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 35,
+      "entity_id": "ent-35-769654",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Colonoscopy (procedure)",
+      "source_span": {
+        "end": 17,
+        "start": 5,
+        "text": "colonoscopia"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 35,
+      "entity_id": "ent-35-887211",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Computed Tomography (procedure)",
+      "source_span": {
+        "end": 45,
+        "start": 19,
+        "text": "tomografia computadorizada"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 35,
+      "entity_id": "ent-35-609885",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Clinical Stability (finding)",
+      "source_span": {
+        "end": 77,
+        "start": 62,
+        "text": "Estável clínica"
+      }
+    },
+    {
+      "assertion_status": "present",
+      "chunk_id": 35,
+      "entity_id": "ent-35-747182",
+      "requires_human_review": true,
+      "review_reason": "possible_assertion;vector_search_disabled",
+      "selected_snomed": null,
+      "snomed_candidates": [],
+      "source_concept": "Hemodynamic Stability (finding)",
+      "source_span": {
+        "end": 97,
+        "start": 80,
+        "text": "hemodinamicamente"
+      }
+    }
+  ]
+}

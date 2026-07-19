@@ -1,0 +1,921 @@
+{
+  "bundle_candidate": {
+    "blocked_entities": [
+      {
+        "entity_id": "ent-0-653833",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 18,
+          "start": 0,
+          "text": "Bócio multinodular"
+        }
+      },
+      {
+        "entity_id": "ent-0-734725",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 29,
+          "start": 19,
+          "text": "não tóxico"
+        }
+      },
+      {
+        "entity_id": "ent-0-886907",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 56,
+          "start": 35,
+          "text": "sintomas compressivos"
+        }
+      },
+      {
+        "entity_id": "ent-0-89711",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 98,
+          "start": 67,
+          "text": "tireoidectomia parcial esquerda"
+        }
+      },
+      {
+        "entity_id": "ent-1-643509",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 24,
+          "start": 12,
+          "text": "comorbidades"
+        }
+      },
+      {
+        "entity_id": "ent-2-370702",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 13,
+          "start": 5,
+          "text": "alergias"
+        }
+      },
+      {
+        "entity_id": "ent-3-112006",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 13,
+          "start": 5,
+          "text": "mucosite"
+        }
+      },
+      {
+        "entity_id": "ent-4-163156",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 16,
+          "start": 7,
+          "text": "tabagismo"
+        }
+      },
+      {
+        "entity_id": "ent-5-678436",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 13,
+          "start": 5,
+          "text": "etilismo"
+        }
+      },
+      {
+        "entity_id": "ent-6-571046",
+        "reason": "possible_assertion;possible_unresolved_family_mention;vector_search_disabled",
+        "source_span": {
+          "end": 45,
+          "start": 26,
+          "text": "câncer de intestino"
+        }
+      },
+      {
+        "entity_id": "ent-6-201053",
+        "reason": "possible_assertion;possible_unresolved_family_mention;vector_search_disabled",
+        "source_span": {
+          "end": 65,
+          "start": 47,
+          "text": "câncer de tireoide"
+        }
+      },
+      {
+        "entity_id": "ent-6-380753",
+        "reason": "possible_assertion;possible_unresolved_family_mention;vector_search_disabled",
+        "source_span": {
+          "end": 83,
+          "start": 68,
+          "text": "câncer de útero"
+        }
+      },
+      {
+        "entity_id": "ent-7-504685",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 40,
+          "start": 32,
+          "text": "disfagia"
+        }
+      },
+      {
+        "entity_id": "ent-7-943063",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 110,
+          "start": 91,
+          "text": "compressão cervical"
+        }
+      },
+      {
+        "entity_id": "ent-8-38620",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 109,
+          "start": 97,
+          "text": "hematoquezia"
+        }
+      },
+      {
+        "entity_id": "ent-8-156462",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 141,
+          "start": 135,
+          "text": "cólica"
+        }
+      },
+      {
+        "entity_id": "ent-8-193804",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 150,
+          "start": 143,
+          "text": "náuseas"
+        }
+      },
+      {
+        "entity_id": "ent-8-362645",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 160,
+          "start": 152,
+          "text": "fraqueza"
+        }
+      },
+      {
+        "entity_id": "ent-8-285090",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 210,
+          "start": 169,
+          "text": "perda de peso de 6 quilogramas em 2 meses"
+        }
+      },
+      {
+        "entity_id": "ent-9-959583",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 35,
+          "start": 23,
+          "text": "hematoquezia"
+        }
+      },
+      {
+        "entity_id": "ent-10-387530",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 12,
+          "start": 0,
+          "text": "Hematoquezia"
+        }
+      },
+      {
+        "entity_id": "ent-10-772162",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 49,
+          "start": 25,
+          "text": "repercussão hemodinâmica"
+        }
+      },
+      {
+        "entity_id": "ent-10-867391",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 78,
+          "start": 52,
+          "text": "Tomografia Computadorizada"
+        }
+      },
+      {
+        "entity_id": "ent-10-956781",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 88,
+          "start": 82,
+          "text": "abdome"
+        }
+      },
+      {
+        "entity_id": "ent-12-664338",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 35,
+          "start": 24,
+          "text": "sangramento"
+        }
+      },
+      {
+        "entity_id": "ent-13-799658",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 20,
+          "start": 15,
+          "text": "fezes"
+        }
+      },
+      {
+        "entity_id": "ent-13-812457",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 38,
+          "start": 31,
+          "text": "Diurese"
+        }
+      },
+      {
+        "entity_id": "ent-14-828271",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 28,
+          "start": 10,
+          "text": "dieta por via oral"
+        }
+      },
+      {
+        "entity_id": "ent-14-210693",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 50,
+          "start": 39,
+          "text": "Deambulando"
+        }
+      },
+      {
+        "entity_id": "ent-15-930527",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 5,
+          "start": 2,
+          "text": "BEG"
+        }
+      },
+      {
+        "entity_id": "ent-15-369197",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 9,
+          "start": 6,
+          "text": "LOC"
+        }
+      },
+      {
+        "entity_id": "ent-15-217488",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 13,
+          "start": 10,
+          "text": "MUC"
+        }
+      },
+      {
+        "entity_id": "ent-16-112782",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 40,
+          "start": 24,
+          "text": "Pressão arterial"
+        }
+      },
+      {
+        "entity_id": "ent-16-616435",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 50,
+          "start": 24,
+          "text": "Pressão arterial sistólica"
+        }
+      },
+      {
+        "entity_id": "ent-16-703279",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 93,
+          "start": 66,
+          "text": "Pressão arterial diastólica"
+        }
+      },
+      {
+        "entity_id": "ent-16-975357",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 130,
+          "start": 107,
+          "text": "Frequência respiratória"
+        }
+      },
+      {
+        "entity_id": "ent-16-700815",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 165,
+          "start": 147,
+          "text": "Temperatura axilar"
+        }
+      },
+      {
+        "entity_id": "ent-16-634517",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 220,
+          "start": 199,
+          "text": "Saturação de oxigênio"
+        }
+      },
+      {
+        "entity_id": "ent-17-662097",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 41,
+          "start": 23,
+          "text": "Murmúrio Vesicular"
+        }
+      },
+      {
+        "entity_id": "ent-17-689505",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 72,
+          "start": 56,
+          "text": "Ruído Adventício"
+        }
+      },
+      {
+        "entity_id": "ent-18-255650",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 26,
+          "start": 0,
+          "text": "Acidente Vascular Cerebral"
+        }
+      },
+      {
+        "entity_id": "ent-18-507946",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 49,
+          "start": 28,
+          "text": "Ressonância Magnética"
+        }
+      },
+      {
+        "entity_id": "ent-18-536364",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 58,
+          "start": 50,
+          "text": "2 Teslas"
+        }
+      },
+      {
+        "entity_id": "ent-18-411650",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 70,
+          "start": 59,
+          "text": "Sem Sedação"
+        }
+      },
+      {
+        "entity_id": "ent-19-892081",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 7,
+          "start": 0,
+          "text": "Abdômen"
+        }
+      },
+      {
+        "entity_id": "ent-19-608082",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 16,
+          "start": 9,
+          "text": "flácido"
+        }
+      },
+      {
+        "entity_id": "ent-19-456911",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 33,
+          "start": 18,
+          "text": "normodistendido"
+        }
+      },
+      {
+        "entity_id": "ent-19-835703",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 42,
+          "start": 35,
+          "text": "indolor"
+        }
+      },
+      {
+        "entity_id": "ent-19-703539",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 53,
+          "start": 45,
+          "text": "palpação"
+        }
+      },
+      {
+        "entity_id": "ent-19-116706",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 88,
+          "start": 82,
+          "text": "defesa"
+        }
+      },
+      {
+        "entity_id": "ent-19-944370",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 114,
+          "start": 94,
+          "text": "sinais de peritonite"
+        }
+      },
+      {
+        "entity_id": "ent-20-671698",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 12,
+          "start": 0,
+          "text": "Extremidades"
+        }
+      },
+      {
+        "entity_id": "ent-20-170835",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 39,
+          "start": 34,
+          "text": "edema"
+        }
+      },
+      {
+        "entity_id": "ent-20-764575",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 51,
+          "start": 45,
+          "text": "sinais"
+        }
+      },
+      {
+        "entity_id": "ent-20-353738",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 67,
+          "start": 55,
+          "text": "empastamento"
+        }
+      },
+      {
+        "entity_id": "ent-21-933229",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 23,
+          "start": 17,
+          "text": "sangue"
+        }
+      },
+      {
+        "entity_id": "ent-21-4053",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 57,
+          "start": 51,
+          "text": "massas"
+        }
+      },
+      {
+        "entity_id": "ent-21-338574",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 83,
+          "start": 71,
+          "text": "plicoma anal"
+        }
+      },
+      {
+        "entity_id": "ent-21-248981",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 100,
+          "start": 89,
+          "text": "sangramento"
+        }
+      },
+      {
+        "entity_id": "ent-23-967947",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 26,
+          "start": 0,
+          "text": "Tomografia Computadorizada"
+        }
+      },
+      {
+        "entity_id": "ent-23-319498",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 37,
+          "start": 30,
+          "text": "abdômen"
+        }
+      },
+      {
+        "entity_id": "ent-23-691339",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 76,
+          "start": 70,
+          "text": "Fígado"
+        }
+      },
+      {
+        "entity_id": "ent-23-616602",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 152,
+          "start": 118,
+          "text": "coeficiente de atenuação homogêneo"
+        }
+      },
+      {
+        "entity_id": "ent-23-593104",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 115,
+          "start": 98,
+          "text": "dimensões normais"
+        }
+      },
+      {
+        "entity_id": "ent-23-785572",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 96,
+          "start": 81,
+          "text": "contornos lisos"
+        }
+      },
+      {
+        "entity_id": "ent-25-272510",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 15,
+          "start": 0,
+          "text": "Vesícula biliar"
+        }
+      },
+      {
+        "entity_id": "ent-25-190773",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 29,
+          "start": 20,
+          "text": "distensão"
+        }
+      },
+      {
+        "entity_id": "ent-25-325987",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 52,
+          "start": 39,
+          "text": "paredes finas"
+        }
+      },
+      {
+        "entity_id": "ent-25-810623",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 79,
+          "start": 71,
+          "text": "cálculos"
+        }
+      },
+      {
+        "entity_id": "ent-25-931120",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 106,
+          "start": 97,
+          "text": "dilatação"
+        }
+      },
+      {
+        "entity_id": "ent-25-280020",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 124,
+          "start": 111,
+          "text": "vias biliares"
+        }
+      },
+      {
+        "entity_id": "ent-25-864742",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 148,
+          "start": 133,
+          "text": "extra-hepáticas"
+        }
+      },
+      {
+        "entity_id": "ent-27-739146",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 33,
+          "start": 18,
+          "text": "lesão expansiva"
+        }
+      },
+      {
+        "entity_id": "ent-27-843621",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 56,
+          "start": 38,
+          "text": "glândulas adrenais"
+        }
+      },
+      {
+        "entity_id": "ent-27-887647",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 62,
+          "start": 58,
+          "text": "Rins"
+        }
+      },
+      {
+        "entity_id": "ent-27-515167",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 96,
+          "start": 67,
+          "text": "contornos e dimensões normais"
+        }
+      },
+      {
+        "entity_id": "ent-27-192580",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 96,
+          "start": 79,
+          "text": "dimensões normais"
+        }
+      },
+      {
+        "entity_id": "ent-27-248410",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 111,
+          "start": 102,
+          "text": "dilatação"
+        }
+      },
+      {
+        "entity_id": "ent-27-265107",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 134,
+          "start": 116,
+          "text": "sistemas coletores"
+        }
+      },
+      {
+        "entity_id": "ent-29-236823",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 43,
+          "start": 34,
+          "text": "contraste"
+        }
+      },
+      {
+        "entity_id": "ent-29-588763",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 73,
+          "start": 65,
+          "text": "Pâncreas"
+        }
+      },
+      {
+        "entity_id": "ent-29-107242",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 80,
+          "start": 76,
+          "text": "baço"
+        }
+      },
+      {
+        "entity_id": "ent-29-921715",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 94,
+          "start": 85,
+          "text": "contornos"
+        }
+      },
+      {
+        "entity_id": "ent-29-261907",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 106,
+          "start": 96,
+          "text": "morfologia"
+        }
+      },
+      {
+        "entity_id": "ent-29-221159",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 118,
+          "start": 109,
+          "text": "dimensões"
+        }
+      },
+      {
+        "entity_id": "ent-29-723083",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 126,
+          "start": 119,
+          "text": "normais"
+        }
+      },
+      {
+        "entity_id": "ent-31-575807",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 29,
+          "start": 12,
+          "text": "linfonodomegalias"
+        }
+      },
+      {
+        "entity_id": "ent-31-140689",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 54,
+          "start": 48,
+          "text": "Bexiga"
+        }
+      },
+      {
+        "entity_id": "ent-32-855538",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 20,
+          "start": 7,
+          "text": "líquido livre"
+        }
+      },
+      {
+        "entity_id": "ent-32-139613",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 70,
+          "start": 52,
+          "text": "cavidade abdominal"
+        }
+      },
+      {
+        "entity_id": "ent-33-635218",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 40,
+          "start": 30,
+          "text": "hemorragia"
+        }
+      },
+      {
+        "entity_id": "ent-33-379525",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 50,
+          "start": 30,
+          "text": "hemorragia digestiva"
+        }
+      },
+      {
+        "entity_id": "ent-33-216034",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 56,
+          "start": 51,
+          "text": "baixa"
+        }
+      },
+      {
+        "entity_id": "ent-33-445140",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 122,
+          "start": 105,
+          "text": "grande quantidade"
+        }
+      },
+      {
+        "entity_id": "ent-33-581310",
+        "reason": "vector_search_disabled",
+        "source_span": {
+          "end": 169,
+          "start": 145,
+          "text": "repercussão hemodinâmica"
+        }
+      },
+      {
+        "entity_id": "ent-35-769654",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 17,
+          "start": 5,
+          "text": "colonoscopia"
+        }
+      },
+      {
+        "entity_id": "ent-35-887211",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 45,
+          "start": 19,
+          "text": "tomografia computadorizada"
+        }
+      },
+      {
+        "entity_id": "ent-35-609885",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 77,
+          "start": 62,
+          "text": "Estável clínica"
+        }
+      },
+      {
+        "entity_id": "ent-35-747182",
+        "reason": "possible_assertion;vector_search_disabled",
+        "source_span": {
+          "end": 97,
+          "start": 80,
+          "text": "hemodinamicamente"
+        }
+      }
+    ],
+    "entry": [],
+    "resourceType": "Bundle",
+    "type": "transaction"
+  },
+  "correlation_id": "b2be93d3-e124-5edd-8466-2b34a39094fc",
+  "created_at": "2026-07-19T08:09:04.382366Z",
+  "document_id": "393185f4-c64e-5f37-b82c-a3a7260b679e",
+  "provenance_draft": {
+    "entity": [
+      {
+        "role": "source",
+        "what": {
+          "identifier": {
+            "value": "393185f4-c64e-5f37-b82c-a3a7260b679e"
+          }
+        }
+      }
+    ],
+    "resourceType": "Provenance",
+    "target": []
+  },
+  "run_id": "4d117e7b-ae48-5b79-9194-5e2109a3809c",
+  "schemaVersion": "1.0.0",
+  "service": "fhir_transaction_factory",
+  "status": "review_required"
+}

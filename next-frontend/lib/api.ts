@@ -1,4 +1,7 @@
+"use client";
+
 import type { ArtifactContent, WorkflowRun, WorkflowRunResponse } from "./types";
+import { authFetch, getCurrentUser } from "./auth";
 
 const API_BASE = process.env.NEXT_PUBLIC_DJANGO_API_BASE || "http://127.0.0.1:8000";
 
@@ -77,6 +80,7 @@ const logApiIssue = (
 ) => {
   const error = meta.error instanceof Error ? { name: meta.error.name, message: meta.error.message } : meta.error;
   const payload = {
+    severity: level,
     run_id: meta.run_id,
     endpoint: meta.endpoint,
     status: meta.status,
@@ -85,8 +89,7 @@ const logApiIssue = (
     method: meta.method,
     error
   };
-  if (level === "warn") console.warn(message, payload);
-  else console.error(message, payload);
+  console.warn(message, payload);
 };
 
 async function requestPayload(endpoint: string, init: RequestOptions = {}): Promise<WorkflowRunResponse> {
@@ -97,7 +100,7 @@ async function requestPayload(endpoint: string, init: RequestOptions = {}): Prom
   delete (requestInit as RequestOptions).context;
 
   try {
-    const response = await fetch(`${API_BASE}${endpoint}`, requestInit);
+    const response = await authFetch(`${API_BASE}${endpoint}`, requestInit);
     const duration = performance.now() - started;
     let payload: WorkflowRunResponse;
 
@@ -167,11 +170,12 @@ async function requestPayload(endpoint: string, init: RequestOptions = {}): Prom
 }
 
 export async function startWorkflowRun(text: string, sessionId: string, options: RequestOptions = {}): Promise<WorkflowRun> {
+  const user = getCurrentUser();
   const payload = await requestPayload("/workflow/runs/", {
     ...options,
     method: "POST",
     headers: { "Content-Type": "application/json", ...options.headers },
-    body: JSON.stringify({ text, session_id: sessionId, async: true })
+    body: JSON.stringify({ text, session_id: sessionId, user_id: user?.id, async: true })
   });
   if (!payload.run) throw new Error("Resposta sem run");
   return payload.run;
@@ -195,8 +199,9 @@ export async function deleteWorkflowRun(runId: string, options: RequestOptions =
   });
 }
 
-export async function listWorkflowRuns(options: RequestOptions = {}): Promise<WorkflowRun[]> {
-  const payload = await requestPayload("/workflow/runs/", { cache: "no-store", ...options });
+export async function listWorkflowRuns(status?: string, options: RequestOptions = {}): Promise<WorkflowRun[]> {
+  const query = status ? `?status=${encodeURIComponent(status)}` : "";
+  const payload = await requestPayload(`/workflow/runs/${query}`, { cache: "no-store", ...options });
   return payload.runs || [];
 }
 
@@ -219,7 +224,7 @@ export async function saveArtifactCorrection(
 ): Promise<WorkflowRun> {
   const payload = await requestPayload(`/workflow/runs/${runId}/artifacts/${schemaName}/`, {
     ...options,
-    method: "POST",
+    method: "PATCH",
     headers: { "Content-Type": "application/json", ...options.headers },
     body: JSON.stringify({ payload: artifactPayload, edited_by: "next-human-review", resume }),
     context: { run_id: runId, ...options.context }

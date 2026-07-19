@@ -11,10 +11,9 @@
     "document_id": { "type": "string", "format": "uuid" },
     "correlation_id": { "type": "string", "format": "uuid" },
     "service": { "type": "string", "const": "grounding_validator" },
-    "status": { "type": "string", "enum": ["completed", "failed", "blocked"] },
+    "status": { "type": "string", "enum": ["completed", "failed", "review_required"] },
     "valid": { "type": "boolean" },
     "findings": { "type": "array", "items": { "type": "object" } },
     "created_at": { "type": "string", "format": "date-time" }
   }
 }
-

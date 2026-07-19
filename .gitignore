@@ -17,6 +17,7 @@ __pycache__/
 # Dados grandes que não devem ir pro repo
 # -------------------------------
 realeases/
+debug_states/
 data/
 !frontend/src/data/
 !frontend/src/data/**
