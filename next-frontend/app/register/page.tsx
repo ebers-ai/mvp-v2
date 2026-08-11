@@ -34,13 +34,10 @@ export default function RegisterPage() {
     setError(null);
     try {
       const user = await registerUser({ name, email, password });
-      if (!user) {
-        setError("Não foi possível criar o usuário. Verifique email, usuário ou senha.");
-        return;
-      }
+      if (!user) return;
       router.replace(`/login?registered=1&email=${encodeURIComponent(email.trim().toLowerCase())}`);
-    } catch {
-      setError("Não foi possível conectar ao registro Django.");
+    } catch (caughtError) {
+      setError(caughtError instanceof Error ? caughtError.message : "Não foi possível conectar ao registro Django.");
     } finally {
       setIsSubmitting(false);
     }
