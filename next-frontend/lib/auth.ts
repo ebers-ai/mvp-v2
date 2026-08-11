@@ -27,6 +27,7 @@ type JwtResponse = {
   expires_in?: number;
   user?: AppUser;
   error?: string;
+  details?: string[];
 };
 
 const API_BASE = process.env.NEXT_PUBLIC_DJANGO_API_BASE || "http://127.0.0.1:8000";
@@ -75,6 +76,25 @@ const sessionFromPayload = (payload: JwtResponse): AuthSession | null => {
   };
 };
 
+const readJwtResponse = async (response: Response): Promise<JwtResponse | null> => {
+  try {
+    return (await response.json()) as JwtResponse;
+  } catch {
+    return null;
+  }
+};
+
+const authErrorMessage = (payload: JwtResponse | null, fallback: string): string => {
+  if (!payload?.error) return fallback;
+  if (payload.error === "email_already_exists") return "Este email já está cadastrado.";
+  if (payload.error === "username_already_exists") return "Este usuário já existe.";
+  if (payload.error === "email_required") return "Informe um email.";
+  if (payload.error === "password_required") return "Informe uma senha.";
+  if (payload.error === "password_invalid" && payload.details?.length) return payload.details.join(" ");
+  if (payload.error === "invalid_credentials") return "Credenciais inválidas.";
+  return payload.error;
+};
+
 export const getCurrentUser = (): AppUser | null => readSession()?.user || null;
 
 export const subscribeAuth = (listener: () => void): (() => void) => {
@@ -118,9 +138,10 @@ export const registerUser = async ({
       password,
     }),
   });
-  if (!response.ok) return null;
-  const payload = (await response.json()) as JwtResponse;
-  if (!payload.ok || !payload.user) return null;
+  const payload = await readJwtResponse(response);
+  if (!response.ok || !payload?.ok || !payload.user) {
+    throw new Error(authErrorMessage(payload, `Falha no registro (${response.status}).`));
+  }
   return payload.user;
 };
 
