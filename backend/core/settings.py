@@ -62,12 +62,37 @@ TEMPLATES = [
 
 WSGI_APPLICATION = "core.wsgi.application"
 
-DATABASES = {
-    "default": {
-        "ENGINE": "django.db.backends.sqlite3",
-        "NAME": os.getenv("DJANGO_SQLITE_PATH", str(BASE_DIR / "db.sqlite3")),
+# DB_LIVE=true usa o Postgres já provisionado (DATABASE_URL_PIPELINE) como
+# banco do Django - auth_user, PromptTemplate, PipelineRun etc. DB_LIVE=false
+# (default) usa SQLite local, para dev sem depender de rede. Esse SQLite não
+# é persistido em deploy (sem volume, arquivo vem do build da imagem) - por
+# isso produção precisa de DB_LIVE=true, nunca do SQLite.
+_DB_LIVE = os.getenv("DB_LIVE", "false").strip().lower() in {"1", "true", "yes", "on"}
+_DATABASE_URL_PIPELINE = os.getenv("DATABASE_URL_PIPELINE", "").strip()
+
+if _DB_LIVE and _DATABASE_URL_PIPELINE:
+    from urllib.parse import urlparse
+
+    _pg = urlparse(_DATABASE_URL_PIPELINE)
+    DATABASES = {
+        "default": {
+            "ENGINE": "django.db.backends.postgresql",
+            "NAME": _pg.path.lstrip("/"),
+            "USER": _pg.username,
+            "PASSWORD": _pg.password,
+            "HOST": _pg.hostname,
+            "PORT": _pg.port or 5432,
+            "OPTIONS": {"sslmode": os.getenv("DB_SSLMODE", "prefer")},
+            "CONN_MAX_AGE": int(os.getenv("PIPELINE_DB_CONN_MAX_AGE", "60")),
+        }
     }
-}
+else:
+    DATABASES = {
+        "default": {
+            "ENGINE": "django.db.backends.sqlite3",
+            "NAME": os.getenv("DJANGO_SQLITE_PATH", str(BASE_DIR / "db.sqlite3")),
+        }
+    }
 
 LANGUAGE_CODE = "en-us"
 TIME_ZONE = os.getenv("DJANGO_TIME_ZONE", "UTC")

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import logging
 import os
 import re
 from typing import Any
@@ -10,6 +11,8 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langgraph.graph import END, StateGraph
 
 from .tools import anon_chat_phi, clean_anon, ler_e_segmentar, segmentar_em_blocos_ia
+
+logger = logging.getLogger(__name__)
 
 
 class DocumentPreparationState(TypedDict, total=False):
@@ -25,6 +28,7 @@ class DocumentPreparationState(TypedDict, total=False):
     chunks: list[dict[str, Any]]
     prepared_text: str
     status: str
+    anonymization_skipped: bool
 
 
 _KNOWN_SECTION_TITLES = {
@@ -251,7 +255,38 @@ def preprocess(state: DocumentPreparationState) -> DocumentPreparationState:
     return state
 
 
+def _skip_anonymization() -> bool:
+    """Somente para dado ja anonimizado na origem (ex.: BraTeCA). NUNCA ativar
+    com prontuario real de paciente: sem esse no, o texto segue sem redacao
+    de PHI ate as chamadas de LLM downstream (categorize/normalize/extracao),
+    inclusive as que saem para a API da OpenAI."""
+    return os.getenv("SKIP_ANONYMIZATION", "false").strip().lower() in {"1", "true", "yes", "on"}
+
+
 def anonymize(state: DocumentPreparationState) -> DocumentPreparationState:
+    if _skip_anonymization():
+        logger.warning(
+            "SKIP_ANONYMIZATION ativo - pulando redacao de PHI. Uso valido apenas com dado ja "
+            "anonimizado na origem (ex.: BraTeCA). NAO usar com prontuario real de paciente."
+        )
+        passthrough_blocks: list[dict[str, Any]] = []
+        for bloco in state.get("blocos", []):
+            source_linhas = [str(line) for line in bloco.get("linhas", [])]
+            passthrough_blocks.append(
+                {
+                    "titulo_detectado": bloco.get("titulo_detectado", ""),
+                    "linhas": list(source_linhas),
+                    "source_linhas": source_linhas,
+                    "source_text": "\n".join(source_linhas),
+                }
+            )
+        state["blocos"] = passthrough_blocks
+        state["phi_map"] = {}
+        state["clinical_text"] = "\n".join("\n".join(bloco["linhas"]) for bloco in passthrough_blocks)
+        state["status"] = "anonymized"
+        state["anonymization_skipped"] = True
+        return state
+
     anonymized_blocks: list[dict[str, Any]] = []
     global_phi_map: dict[str, str] = {}
     next_phi_index = 1
